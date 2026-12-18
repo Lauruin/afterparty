@@ -1,10 +1,13 @@
+import { fileURLToPath } from 'node:url'
 import { type Item, type ItemType, loadPack, type PackRuntime } from '@afterparty/pack-schema'
 import { describe, expect, it } from 'vitest'
 import { MODE_CATALOGUE } from './catalogue.ts'
 import { plan, rerollRound } from './plan.ts'
 import type { DirectedRound, DirectorSetup, PlanInput } from './types.ts'
 
-const REAL = loadPack('/workspace/content/examples/bike-gears/pack')
+const REAL = loadPack(
+  fileURLToPath(new URL('../../../../content/examples/bike-gears/pack', import.meta.url)),
+)
 const ALL = new Set(MODE_CATALOGUE.map((m) => m.id))
 const BY_ID = new Map(MODE_CATALOGUE.map((m) => [m.id, m]))
 
