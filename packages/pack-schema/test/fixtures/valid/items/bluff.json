@@ -1,0 +1,22 @@
+[
+  {
+    "id": "bluff-001",
+    "type": "bluff",
+    "conceptIds": ["c-02"],
+    "difficulty": 2,
+    "bloom": "understand",
+    "slideRefs": [3],
+    "evidence": [
+      {
+        "slide": 3,
+        "quote": "Gear ratio = front teeth / rear teeth"
+      }
+    ],
+    "explanation": "Because the slide says so.",
+    "origin": "ai",
+    "prompt": "The gear ratio is front teeth divided by ____ teeth.",
+    "answer": "rear",
+    "acceptedAnswers": ["back"],
+    "aiDecoys": ["middle", "total"]
+  }
+]

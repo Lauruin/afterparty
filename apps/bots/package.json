@@ -1,0 +1,18 @@
+{
+  "name": "@afterparty/bots",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run --passWithNoTests"
+  },
+  "dependencies": {
+    "@afterparty/engine": "workspace:*",
+    "@afterparty/pack-schema": "workspace:*",
+    "@afterparty/registry": "workspace:*",
+    "@colyseus/sdk": "^0.18.10",
+    "playwright-core": "^1.66.0"
+  },
+  "license": "Apache-2.0"
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Where Do You Stand?",
+  "rules": "No right or wrong: move the slider to show your opinion. Then we talk about it.",
+  "itemOf": "Statement {{n}} of {{total}}",
+  "placed_one": "{{count}} of {{total}} placed",
+  "placed_other": "{{count}} of {{total}} placed",
+  "placeHint": "Where do you stand? Use the slider on your phone.",
+  "sliderLabel": "Your position",
+  "lock": "Lock in",
+  "locked": "Locked in",
+  "average": "Room average",
+  "nobody": "Nobody placed an answer.",
+  "talk": "Let's talk:",
+  "next": "The presenter continues with Next (N).",
+  "lookUp": "Look at the big screen!"
+}

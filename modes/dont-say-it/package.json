@@ -1,0 +1,32 @@
+{
+  "name": "@afterparty/mode-dont-say-it",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./meta": "./src/meta.ts",
+    "./server": "./src/server.ts",
+    "./host": "./src/host.tsx",
+    "./controller": "./src/controller.tsx",
+    "./bot": "./src/bot.ts",
+    "./i18n/en": "./src/i18n/en.json",
+    "./i18n/de": "./src/i18n/de.json"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run --passWithNoTests"
+  },
+  "dependencies": {
+    "@afterparty/engine": "workspace:*",
+    "@afterparty/pack-schema": "workspace:*",
+    "@afterparty/theme": "workspace:*",
+    "react": "^19.3.1",
+    "react-i18next": "^18.0.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "vite": "^8.4.3"
+  },
+  "license": "Apache-2.0"
+}

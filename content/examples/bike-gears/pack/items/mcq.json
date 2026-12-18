@@ -1,0 +1,913 @@
+[
+  {
+    "id": "mcq-001",
+    "type": "mcq",
+    "conceptIds": [
+      "c-01"
+    ],
+    "difficulty": 1,
+    "bloom": "remember",
+    "slideRefs": [
+      3
+    ],
+    "evidence": [
+      {
+        "slide": 3,
+        "quote": "Your legs work best at a steady pedalling speed."
+      }
+    ],
+    "explanation": "Legs are most effective at a steady pedalling speed, which is why gears exist.",
+    "origin": "ai",
+    "prompt": "According to the deck, what do your legs work best at?",
+    "options": [
+      "A steady pedalling speed",
+      "The highest possible speed",
+      "A very slow, heavy push",
+      "Short bursts of sprinting"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "mcq-002",
+    "type": "mcq",
+    "conceptIds": [
+      "c-01"
+    ],
+    "difficulty": 2,
+    "bloom": "understand",
+    "slideRefs": [
+      3
+    ],
+    "evidence": [
+      {
+        "slide": 3,
+        "quote": "Gears let you keep that speed on hills, flat roads and descents."
+      }
+    ],
+    "explanation": "Gears let you keep your pedalling speed the same whatever the terrain.",
+    "origin": "ai",
+    "prompt": "What is the main job of gears on hills, flat roads and descents?",
+    "options": [
+      "Making pedalling always easier",
+      "Keeping your pedalling speed steady",
+      "Making the wheel turn faster at all times",
+      "Keeping the wheel speed the same"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "mcq-003",
+    "type": "mcq",
+    "conceptIds": [
+      "c-01"
+    ],
+    "difficulty": 1,
+    "bloom": "remember",
+    "slideRefs": [
+      3
+    ],
+    "evidence": [
+      {
+        "slide": 3,
+        "quote": "A low gear is easy to pedal and gives little speed."
+      }
+    ],
+    "explanation": "A low gear trades speed for easy pedalling.",
+    "origin": "ai",
+    "prompt": "What does a low gear give you?",
+    "options": [
+      "Hard pedalling and much speed",
+      "Easy pedalling and much speed",
+      "Easy pedalling and little speed",
+      "Hard pedalling and little speed"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "mcq-004",
+    "type": "mcq",
+    "conceptIds": [
+      "c-03"
+    ],
+    "difficulty": 1,
+    "bloom": "remember",
+    "slideRefs": [
+      5
+    ],
+    "evidence": [
+      {
+        "slide": 5,
+        "quote": "How fast you pedal, in crank revolutions per minute (rpm)."
+      }
+    ],
+    "explanation": "Cadence counts crank revolutions per minute, so it measures how fast you pedal.",
+    "origin": "ai",
+    "prompt": "What does cadence measure?",
+    "options": [
+      "Wheel diameter in metres",
+      "Chain length in links",
+      "Speed in kilometres per hour",
+      "Crank revolutions per minute"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "mcq-005",
+    "type": "mcq",
+    "conceptIds": [
+      "c-04"
+    ],
+    "difficulty": 1,
+    "bloom": "remember",
+    "slideRefs": [
+      5
+    ],
+    "evidence": [
+      {
+        "slide": 5,
+        "quote": "Chainring teeth divided by cog teeth."
+      }
+    ],
+    "explanation": "Gear ratio is chainring teeth divided by cog teeth.",
+    "origin": "ai",
+    "prompt": "How is the gear ratio calculated?",
+    "options": [
+      "Chainring teeth divided by cog teeth",
+      "Cog teeth divided by chainring teeth",
+      "Chainring teeth plus cog teeth",
+      "Chainring teeth times cadence"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "mcq-006",
+    "type": "mcq",
+    "conceptIds": [
+      "c-02"
+    ],
+    "difficulty": 2,
+    "bloom": "remember",
+    "slideRefs": [
+      5
+    ],
+    "evidence": [
+      {
+        "slide": 5,
+        "quote": "The rear cogs together form the cassette."
+      }
+    ],
+    "explanation": "The rear cogs taken together are called the cassette.",
+    "origin": "ai",
+    "prompt": "Together, the rear cogs form which part?",
+    "options": [
+      "The crank",
+      "The cassette",
+      "The chainring",
+      "The derailleur"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "mcq-007",
+    "type": "mcq",
+    "conceptIds": [
+      "c-05"
+    ],
+    "difficulty": 1,
+    "bloom": "remember",
+    "slideRefs": [
+      6
+    ],
+    "evidence": [
+      {
+        "slide": 6,
+        "quote": "The mechanism that moves the chain from one cog or chainring to the next."
+      }
+    ],
+    "explanation": "A derailleur moves the chain from one cog or chainring to the next.",
+    "origin": "ai",
+    "prompt": "What does a derailleur do?",
+    "options": [
+      "Connects the cranks to the pedals",
+      "Measures your cadence while riding",
+      "Moves the chain between cogs or chainrings",
+      "Keeps the chain from touching the frame"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "mcq-008",
+    "type": "mcq",
+    "conceptIds": [
+      "c-04",
+      "c-06"
+    ],
+    "difficulty": 1,
+    "bloom": "remember",
+    "slideRefs": [
+      8
+    ],
+    "evidence": [
+      {
+        "slide": 8,
+        "quote": "Example: 50 / 20 = 2.50, so one pedal turn rolls"
+      }
+    ],
+    "explanation": "50 divided by 20 is 2.50, as in the table.",
+    "origin": "ai",
+    "prompt": "A bike has a 50-tooth chainring and a 20-tooth cog. What is the gear ratio?",
+    "options": [
+      "0.40",
+      "4.00",
+      "5.25",
+      "2.50"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "mcq-009",
+    "type": "mcq",
+    "conceptIds": [
+      "c-04",
+      "c-06"
+    ],
+    "difficulty": 1,
+    "bloom": "remember",
+    "slideRefs": [
+      8
+    ],
+    "evidence": [
+      {
+        "slide": 8,
+        "quote": "one pedal turn rolls 2.50 x 2.1 = 5.25 m"
+      }
+    ],
+    "explanation": "Distance per pedal turn is ratio times wheel circumference: 2.50 x 2.1 = 5.25 m.",
+    "origin": "ai",
+    "prompt": "A 50-tooth chainring drives a 20-tooth cog on a 2.1 m wheel. How far does one pedal turn roll?",
+    "options": [
+      "5.25 m",
+      "2.50 m",
+      "2.10 m",
+      "4.20 m"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "mcq-010",
+    "type": "mcq",
+    "conceptIds": [
+      "c-04",
+      "c-06"
+    ],
+    "difficulty": 1,
+    "bloom": "remember",
+    "slideRefs": [
+      8
+    ],
+    "evidence": [
+      {
+        "slide": 8,
+        "quote": "Hardest, for descents"
+      }
+    ],
+    "explanation": "The deck marks the biggest chainring with the smallest cog as hardest, for descents.",
+    "origin": "ai",
+    "prompt": "Which gear combination in the table is meant for descents?",
+    "options": [
+      "34-tooth chainring, 34-tooth cog",
+      "50-tooth chainring, 11-tooth cog",
+      "34-tooth chainring, 17-tooth cog",
+      "50-tooth chainring, 20-tooth cog"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "mcq-011",
+    "type": "mcq",
+    "conceptIds": [
+      "c-06"
+    ],
+    "difficulty": 2,
+    "bloom": "understand",
+    "slideRefs": [
+      9
+    ],
+    "evidence": [
+      {
+        "slide": 9,
+        "quote": "48 / 12 ratio 4.00"
+      }
+    ],
+    "explanation": "Speed rises with the ratio: 10.1 km/h at 1.00, 25.2 at 2.50, 40.3 at 4.00.",
+    "origin": "ai",
+    "prompt": "On the chart, how does speed change as the ratio goes from 1.00 to 4.00?",
+    "options": [
+      "It falls from 40.3 to 10.1 km/h",
+      "It stays near 25 km/h",
+      "It rises from 10.1 to 40.3 km/h",
+      "It rises from 10.1 to 25.2 km/h"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "mcq-012",
+    "type": "mcq",
+    "conceptIds": [
+      "c-06"
+    ],
+    "difficulty": 3,
+    "bloom": "analyze",
+    "slideRefs": [
+      9
+    ],
+    "evidence": [
+      {
+        "slide": 9,
+        "quote": "Speed = cadence x ratio x 2.1 m x 60 / 1000"
+      }
+    ],
+    "explanation": "Speed is proportional to the ratio, so a ratio 4 times larger gives about 4 times the speed.",
+    "origin": "ai",
+    "prompt": "At the same cadence the ratio becomes 4 times larger. What happens to speed, using the formula on the chart?",
+    "options": [
+      "Speed is about 2 times higher",
+      "Speed is the same, only effort changes",
+      "Speed is about 16 times higher",
+      "Speed is about 4 times higher"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "mcq-013",
+    "type": "mcq",
+    "conceptIds": [
+      "c-05"
+    ],
+    "difficulty": 2,
+    "bloom": "remember",
+    "slideRefs": [
+      7
+    ],
+    "evidence": [
+      {
+        "slide": 7,
+        "quote": "You press the shifter, which changes the cable tension."
+      }
+    ],
+    "explanation": "The shift starts at the shifter, which changes the cable tension.",
+    "origin": "ai",
+    "prompt": "What is the first thing that happens when you shift to a bigger rear cog?",
+    "options": [
+      "You press the shifter and cable tension changes",
+      "The chain is pushed against the bigger cog",
+      "The rear derailleur moves under the next cog",
+      "The ratio becomes lower and pedalling easier"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "mcq-014",
+    "type": "mcq",
+    "conceptIds": [
+      "c-05"
+    ],
+    "difficulty": 2,
+    "bloom": "remember",
+    "slideRefs": [
+      7
+    ],
+    "evidence": [
+      {
+        "slide": 7,
+        "quote": "Teeth and ramps on the cog lift the chain onto it"
+      }
+    ],
+    "explanation": "Teeth and ramps on the bigger cog lift the chain onto it.",
+    "origin": "ai",
+    "prompt": "What lifts the chain onto the bigger cog?",
+    "options": [
+      "The shifter lever directly",
+      "Teeth and ramps on the cog",
+      "The front derailleur",
+      "The rear derailleur's cable"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "mcq-015",
+    "type": "mcq",
+    "conceptIds": [
+      "c-05",
+      "c-04"
+    ],
+    "difficulty": 1,
+    "bloom": "remember",
+    "slideRefs": [
+      7
+    ],
+    "evidence": [
+      {
+        "slide": 7,
+        "quote": "The ratio is now lower: pedalling is easier, speed per turn is lower."
+      }
+    ],
+    "explanation": "A bigger rear cog lowers the ratio: easier pedalling, less speed per turn.",
+    "origin": "ai",
+    "prompt": "After shifting to a bigger rear cog, how does the ride change?",
+    "options": [
+      "Pedalling is harder and speed per turn is higher",
+      "Pedalling is easier and speed per turn is higher",
+      "Pedalling is easier and speed per turn is lower",
+      "Pedalling is harder and speed per turn is lower"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "mcq-016",
+    "type": "mcq",
+    "conceptIds": [
+      "c-07"
+    ],
+    "difficulty": 1,
+    "bloom": "remember",
+    "slideRefs": [
+      11
+    ],
+    "evidence": [
+      {
+        "slide": 11,
+        "quote": "Shift down to an easier gear before the hill starts."
+      }
+    ],
+    "explanation": "The deck says to shift to an easier gear before the hill starts.",
+    "origin": "ai",
+    "prompt": "When should you shift to an easier gear for a hill?",
+    "options": [
+      "Halfway up the hill",
+      "At the very top",
+      "When you can no longer pedal",
+      "Before the hill starts"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "mcq-017",
+    "type": "mcq",
+    "conceptIds": [
+      "c-07",
+      "c-03"
+    ],
+    "difficulty": 1,
+    "bloom": "remember",
+    "slideRefs": [
+      11
+    ],
+    "evidence": [
+      {
+        "slide": 11,
+        "quote": "Aim for a cadence of about 70 to 90 rpm."
+      }
+    ],
+    "explanation": "The deck suggests a cadence of about 70 to 90 rpm on a hill.",
+    "origin": "ai",
+    "prompt": "What cadence does the deck suggest for a hill?",
+    "options": [
+      "About 70 to 90 rpm",
+      "About 40 to 60 rpm",
+      "About 100 to 120 rpm",
+      "About 130 to 150 rpm"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "mcq-018",
+    "type": "mcq",
+    "conceptIds": [
+      "c-07"
+    ],
+    "difficulty": 2,
+    "bloom": "apply",
+    "slideRefs": [
+      11
+    ],
+    "evidence": [
+      {
+        "slide": 11,
+        "quote": "Ease off the pedals for a moment while the chain moves."
+      }
+    ],
+    "explanation": "Easing off the pedals lets the chain move to the next cog or chainring.",
+    "origin": "ai",
+    "prompt": "You shift gears on a climb. What should you do with the pedals while the chain moves?",
+    "options": [
+      "Pedal harder so the chain jumps across",
+      "Ease off them for a moment",
+      "Stop pedalling completely and coast",
+      "Shift the front derailleur at the same time"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "mcq-019",
+    "type": "mcq",
+    "conceptIds": [
+      "c-07"
+    ],
+    "difficulty": 2,
+    "bloom": "apply",
+    "slideRefs": [
+      11
+    ],
+    "evidence": [
+      {
+        "slide": 11,
+        "quote": "Prefer the middle of the cassette to the extreme cogs."
+      }
+    ],
+    "explanation": "The deck prefers the middle of the cassette to the extreme cogs.",
+    "origin": "ai",
+    "prompt": "On a climb you keep jumping between the biggest and smallest rear cog. Which deck advice are you ignoring?",
+    "options": [
+      "Shift down before the hill starts",
+      "Ease off the pedals while shifting",
+      "Prefer the middle of the cassette",
+      "Aim for about 70 to 90 rpm"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "mcq-020",
+    "type": "mcq",
+    "conceptIds": [
+      "c-08"
+    ],
+    "difficulty": 2,
+    "bloom": "remember",
+    "slideRefs": [
+      6
+    ],
+    "evidence": [
+      {
+        "slide": 6,
+        "quote": "Running the chain at a steep sideways angle"
+      }
+    ],
+    "explanation": "Cross-chaining means running the chain at a steep sideways angle.",
+    "origin": "ai",
+    "prompt": "What is cross-chaining?",
+    "options": [
+      "Shifting both derailleurs at once",
+      "Running the chain without any tension",
+      "Using two chains on one bike",
+      "Running the chain at a steep sideways angle"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "mcq-021",
+    "type": "mcq",
+    "conceptIds": [
+      "c-08"
+    ],
+    "difficulty": 2,
+    "bloom": "remember",
+    "slideRefs": [
+      6
+    ],
+    "evidence": [
+      {
+        "slide": 6,
+        "quote": "such as big chainring with the biggest cog"
+      }
+    ],
+    "explanation": "Big chainring with the biggest cog is the deck's example of cross-chaining.",
+    "origin": "ai",
+    "prompt": "Which combination is an example of cross-chaining?",
+    "options": [
+      "Big chainring with the biggest cog",
+      "Small chainring with the biggest cog",
+      "Big chainring with the smallest cog",
+      "Any chainring with a middle cog"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "mcq-022",
+    "type": "mcq",
+    "conceptIds": [
+      "c-08"
+    ],
+    "difficulty": 2,
+    "bloom": "understand",
+    "slideRefs": [
+      12
+    ],
+    "evidence": [
+      {
+        "slide": 12,
+        "quote": "The chain may drop off when you shift under load."
+      }
+    ],
+    "explanation": "Among the listed reasons: the chain may drop off when you shift under load.",
+    "origin": "ai",
+    "prompt": "Which is a reason to avoid cross-chaining?",
+    "options": [
+      "It lowers your cadence",
+      "The chain may drop off",
+      "It makes the chain too short",
+      "It locks the front derailleur"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "mcq-023",
+    "type": "mcq",
+    "conceptIds": [
+      "c-08"
+    ],
+    "difficulty": 3,
+    "bloom": "apply",
+    "slideRefs": [
+      12
+    ],
+    "evidence": [
+      {
+        "slide": 12,
+        "quote": "Use the small chainring with the bigger cogs, and the big chainring with the smaller cogs."
+      }
+    ],
+    "explanation": "The deck pairs the big chainring with the smaller cogs to avoid cross-chaining.",
+    "origin": "ai",
+    "prompt": "You are on the smallest cogs at the back. Which chainring does the deck recommend?",
+    "options": [
+      "The small chainring",
+      "Whichever one feels quieter",
+      "The big chainring",
+      "Neither, stay in the middle"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "mcq-024",
+    "type": "mcq",
+    "conceptIds": [
+      "c-02"
+    ],
+    "difficulty": 1,
+    "bloom": "remember",
+    "slideRefs": [
+      4
+    ],
+    "evidence": [
+      {
+        "slide": 4,
+        "visual": "Drivetrain diagram: the chain runs between the chainring and the cassette"
+      }
+    ],
+    "explanation": "In the diagram the chain runs from the chainring at the front to the cassette at the rear.",
+    "origin": "ai",
+    "prompt": "Which part in the drivetrain diagram links the chainring to the cassette?",
+    "options": [
+      "The crank",
+      "The front derailleur",
+      "The rear derailleur",
+      "The chain"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "mcq-025",
+    "conceptIds": [
+      "c-04",
+      "c-06"
+    ],
+    "difficulty": 3,
+    "bloom": "apply",
+    "slideRefs": [
+      8
+    ],
+    "evidence": [
+      {
+        "slide": 8,
+        "quote": "one pedal turn rolls 2.50 x 2.1 = 5.25 m"
+      }
+    ],
+    "explanation": "Ratio 46 / 23 = 2.00; 2.00 x 2.1 m = 4.20 m per pedal turn.",
+    "prompt": "With 46 teeth at the front, 23 at the back and a 2.1 m wheel, how far does one pedal turn roll?",
+    "options": [
+      "4.20 m",
+      "2.00 m",
+      "8.40 m",
+      "1.05 m"
+    ],
+    "correctIndex": 0,
+    "type": "mcq",
+    "origin": "ai"
+  },
+  {
+    "id": "mcq-026",
+    "conceptIds": [
+      "c-04"
+    ],
+    "difficulty": 3,
+    "bloom": "apply",
+    "slideRefs": [
+      13
+    ],
+    "evidence": [
+      {
+        "slide": 13,
+        "quote": "Gear ratio = chainring teeth / cog teeth."
+      }
+    ],
+    "explanation": "46 / 23 = 2.00 but 52 / 13 = 4.00. The lower ratio is the easier gear.",
+    "prompt": "Which gear is easier to pedal: 46 teeth on 23, or 52 teeth on 13?",
+    "options": [
+      "46 / 23, ratio 2.00",
+      "52 / 13, ratio 4.00",
+      "46 / 23, ratio 0.50",
+      "52 / 13, ratio 0.25"
+    ],
+    "correctIndex": 0,
+    "type": "mcq",
+    "origin": "ai"
+  },
+  {
+    "id": "mcq-027",
+    "conceptIds": [
+      "c-04",
+      "c-05"
+    ],
+    "difficulty": 3,
+    "bloom": "analyze",
+    "slideRefs": [
+      7,
+      13
+    ],
+    "evidence": [
+      {
+        "slide": 7,
+        "quote": "The ratio is now lower: pedalling is easier, speed per turn is lower."
+      }
+    ],
+    "explanation": "36 / 18 = 2.00 and 36 / 24 = 1.50. A bigger cog lowers the ratio, so pedalling is easier.",
+    "prompt": "You keep a 36-tooth chainring and shift from an 18-tooth to a 24-tooth cog. What happens?",
+    "options": [
+      "Ratio rises from 1.50 to 2.00, harder",
+      "Ratio falls from 2.00 to 1.50, harder",
+      "Ratio stays 2.00, only cadence changes",
+      "Ratio falls from 2.00 to 1.50, easier"
+    ],
+    "correctIndex": 3,
+    "type": "mcq",
+    "origin": "ai"
+  },
+  {
+    "id": "mcq-028",
+    "conceptIds": [
+      "c-06",
+      "c-04"
+    ],
+    "difficulty": 3,
+    "bloom": "apply",
+    "slideRefs": [
+      9
+    ],
+    "evidence": [
+      {
+        "slide": 9,
+        "quote": "Speed = cadence x ratio x 2.1 m x 60 / 1000"
+      }
+    ],
+    "explanation": "80 x 2.00 x 2.1 x 60 / 1000 is about 20.2 km/h.",
+    "prompt": "You pedal at 80 rpm in a gear with ratio 2.00 on a 2.1 m wheel. About how fast do you ride?",
+    "options": [
+      "About 10 km/h",
+      "About 40 km/h",
+      "About 20 km/h",
+      "About 80 km/h"
+    ],
+    "correctIndex": 2,
+    "type": "mcq",
+    "origin": "ai"
+  },
+  {
+    "id": "mcq-029",
+    "conceptIds": [
+      "c-07",
+      "c-08"
+    ],
+    "difficulty": 3,
+    "bloom": "apply",
+    "slideRefs": [
+      11,
+      12
+    ],
+    "evidence": [
+      {
+        "slide": 12,
+        "quote": "Use the small chainring with the bigger cogs"
+      }
+    ],
+    "explanation": "Hills need an easier gear, and the deck pairs the small chainring with the bigger cogs.",
+    "prompt": "You are at the bottom of a steep hill in the big chainring and the smallest cog. What do you do?",
+    "options": [
+      "Stay in this gear and push harder",
+      "Shift only to the biggest cog at the back",
+      "Shift to the small chainring and bigger cogs",
+      "Shift to the big chainring and biggest cog"
+    ],
+    "correctIndex": 2,
+    "type": "mcq",
+    "origin": "ai"
+  },
+  {
+    "id": "mcq-030",
+    "conceptIds": [
+      "c-01",
+      "c-03",
+      "c-07"
+    ],
+    "difficulty": 3,
+    "bloom": "analyze",
+    "slideRefs": [
+      3,
+      11
+    ],
+    "evidence": [
+      {
+        "slide": 11,
+        "quote": "Aim for a cadence of about 70 to 90 rpm."
+      }
+    ],
+    "explanation": "At 50 rpm you are below the steady range; an easier gear brings you back to 70 to 90 rpm.",
+    "prompt": "Your cadence drops to 50 rpm on a climb. What should you do?",
+    "options": [
+      "Shift to a harder gear and stand up",
+      "Keep the gear and push harder",
+      "Shift to an easier gear to reach 70 to 90 rpm",
+      "Jump to the smallest cog at the back"
+    ],
+    "correctIndex": 2,
+    "type": "mcq",
+    "origin": "ai"
+  },
+  {
+    "id": "mcq-031",
+    "conceptIds": [
+      "c-04",
+      "c-06"
+    ],
+    "difficulty": 3,
+    "bloom": "analyze",
+    "slideRefs": [
+      9
+    ],
+    "evidence": [
+      {
+        "slide": 9,
+        "quote": "Speed = cadence x ratio x 2.1 m x 60 / 1000"
+      }
+    ],
+    "explanation": "Ratio 2.00 gives about 20.2 km/h and ratio 3.00 about 30.2 km/h at 80 rpm: about 10 km/h more.",
+    "prompt": "At 80 rpm you shift from 36 / 18 to 36 / 12 on a 2.1 m wheel. About how much faster do you ride?",
+    "options": [
+      "About 3 km/h faster",
+      "About 10 km/h faster",
+      "About 30 km/h faster",
+      "About 50 km/h faster"
+    ],
+    "correctIndex": 1,
+    "type": "mcq",
+    "origin": "ai"
+  },
+  {
+    "id": "mcq-032",
+    "conceptIds": [
+      "c-04"
+    ],
+    "difficulty": 2,
+    "bloom": "apply",
+    "slideRefs": [
+      13
+    ],
+    "evidence": [
+      {
+        "slide": 13,
+        "quote": "Gear ratio = chainring teeth / cog teeth."
+      }
+    ],
+    "explanation": "34 / 20 = 1.70, lower than 50 / 20 = 2.50, so the gear is easier.",
+    "prompt": "You keep a 20-tooth cog and change from a 50-tooth to a 34-tooth chainring. What is the new ratio?",
+    "options": [
+      "0.68",
+      "1.70",
+      "3.70",
+      "2.50"
+    ],
+    "correctIndex": 1,
+    "type": "mcq",
+    "origin": "ai"
+  }
+]

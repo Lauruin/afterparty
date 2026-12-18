@@ -1,0 +1,38 @@
+{
+  "name": "@afterparty/registry",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./server": "./src/server.ts",
+    "./web": "./src/web.ts",
+    "./bots": "./src/bots.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run --passWithNoTests"
+  },
+  "dependencies": {
+    "@afterparty/engine": "workspace:*",
+    "@afterparty/mode-pop-quiz": "workspace:*",
+    "@afterparty/theme": "workspace:*",
+    "react": "^19.3.1",
+    "@afterparty/mode-fork-in-the-road": "workspace:*",
+    "@afterparty/mode-boss-battle": "workspace:*",
+    "@afterparty/mode-label-it": "workspace:*",
+    "@afterparty/mode-put-in-order": "workspace:*",
+    "@afterparty/mode-spot-the-mistake": "workspace:*",
+    "@afterparty/mode-piece-together": "workspace:*",
+    "@afterparty/mode-fake-out": "workspace:*",
+    "@afterparty/mode-sketch-it": "workspace:*",
+    "@afterparty/mode-where-do-you-stand": "workspace:*",
+    "@afterparty/mode-match-up": "workspace:*",
+    "@afterparty/mode-dont-say-it": "workspace:*",
+    "@afterparty/mode-confidently-wrong": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "vite": "^8.4.3"
+  },
+  "license": "Apache-2.0"
+}

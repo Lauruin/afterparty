@@ -1,0 +1,35 @@
+[
+  {
+    "id": "lab-001",
+    "type": "label",
+    "conceptIds": [
+      "c-02"
+    ],
+    "difficulty": 2,
+    "bloom": "remember",
+    "slideRefs": [
+      4
+    ],
+    "evidence": [
+      {
+        "slide": 4,
+        "visual": "Drivetrain diagram with six labelled parts"
+      }
+    ],
+    "explanation": "The chainring and crank are at the front, the chain links to the cassette, and the two derailleurs move the chain.",
+    "origin": "ai",
+    "slide": 4,
+    "hiddenBlockIds": [
+      "p4-b2",
+      "p4-b3",
+      "p4-b4",
+      "p4-b5",
+      "p4-b6",
+      "p4-b7"
+    ],
+    "distractorLabels": [
+      "Shifter",
+      "Cable"
+    ]
+  }
+]

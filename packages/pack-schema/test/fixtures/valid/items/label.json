@@ -1,0 +1,21 @@
+[
+  {
+    "id": "lab-001",
+    "type": "label",
+    "conceptIds": ["c-01"],
+    "difficulty": 3,
+    "bloom": "understand",
+    "slideRefs": [3],
+    "evidence": [
+      {
+        "slide": 3,
+        "visual": "Drivetrain diagram"
+      }
+    ],
+    "explanation": "Because the slide says so.",
+    "origin": "ai",
+    "slide": 3,
+    "hiddenBlockIds": ["p3-b1", "p3-b2", "p3-b3", "p3-b5"],
+    "distractorLabels": ["Bottom bracket"]
+  }
+]

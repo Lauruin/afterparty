@@ -1,0 +1,17 @@
+{
+  "title": "Put in Order",
+  "rules": "Tap the steps in the right order. Almost right still scores.",
+  "taskOf": "Sequence {{n}} of {{total}}",
+  "read": "Read the steps…",
+  "submitted": "{{count}} of {{total}} done",
+  "tapInOrder": "Tap the steps in order",
+  "undo": "Undo",
+  "reset": "Reset",
+  "submit": "Submit",
+  "submittedMe": "Submitted! Waiting for the others…",
+  "lookUp": "Read the steps on the big screen!",
+  "perfect": "Perfect order!",
+  "almost": "{{percent}}% in order",
+  "points": "+{{points}} points",
+  "perfectCount": "{{count}} of {{total}} got it perfect"
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Reihenfolge",
+  "rules": "Tippe die Schritte in der richtigen Reihenfolge. Fast richtig gibt auch Punkte.",
+  "taskOf": "Ablauf {{n}} von {{total}}",
+  "read": "Lies die Schritte …",
+  "submitted": "{{count}} von {{total}} fertig",
+  "tapInOrder": "Tippe die Schritte der Reihe nach",
+  "undo": "Rückgängig",
+  "reset": "Neu anfangen",
+  "submit": "Abschicken",
+  "submittedMe": "Abgeschickt! Warte auf die anderen …",
+  "lookUp": "Lies die Schritte auf dem großen Bildschirm!",
+  "perfect": "Perfekte Reihenfolge!",
+  "almost": "{{percent}} % in der richtigen Reihenfolge",
+  "points": "+{{points}} Punkte",
+  "perfectCount": "{{count}} von {{total}} hatten es perfekt"
+}

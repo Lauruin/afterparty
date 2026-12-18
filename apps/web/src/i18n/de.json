@@ -1,0 +1,1341 @@
+{
+  "common": {
+    "loading": "Lädt …",
+    "language": "Sprache",
+    "back": "Zurück",
+    "retry": "Nochmal versuchen",
+    "appName": "Afterparty"
+  },
+  "join": {
+    "title": "Mach mit bei der Party",
+    "codeLabel": "Raumcode",
+    "codePlaceholder": "ABCD",
+    "nameLabel": "Dein Name",
+    "namePlaceholder": "Name",
+    "button": "Beitreten",
+    "subtitle": "Gib den Code vom großen Bildschirm ein."
+  },
+  "play": {
+    "nameTitle": "Wie heißt du?",
+    "joining": "Trete bei …",
+    "reconnecting": "Verbindung verloren, verbinde neu …",
+    "timeLeft_one": "Noch {{count}} Sekunde",
+    "timeLeft_other": "Noch {{count}} Sekunden",
+    "kicked": "Du wurdest aus diesem Spiel entfernt.",
+    "errorTitle": "Beitreten nicht möglich",
+    "errorLocked": "Dieser Raum ist gesperrt.",
+    "errorNotFound": "Raum nicht gefunden. Prüfe den Code.",
+    "errorName": "Bitte wähle einen anderen Namen.",
+    "errorOther": "Etwas ist schiefgelaufen ({{message}}).",
+    "youreIn": "Du bist dabei!",
+    "waitForHost": "Warte, bis der Host startet …",
+    "reroll": "Neuer Look",
+    "getReady": "Mach dich bereit!",
+    "roundOf": "Runde {{n}} von {{total}}",
+    "roundPoints": "+{{points}} in dieser Runde",
+    "quickRecap": "Kurz-Wiederholung: {{name}}",
+    "rank": "Du bist auf Platz {{rank}} von {{total}}",
+    "finalRank": "Du bist auf Platz {{rank}}!",
+    "thanks": "Danke fürs Mitspielen!",
+    "paused": "Pausiert",
+    "planning": "Die Runden werden geplant …",
+    "lateJoin": "Du steigst bei der nächsten Frage ein.",
+    "score": "Punkte",
+    "lookUp": "Schau auf den großen Bildschirm!",
+    "map": {
+      "next": "Als Nächstes"
+    }
+  },
+  "host": {
+    "noSecret": "Dieser Bildschirm braucht den Host-Schlüssel. Starte die Runde im Studio auf diesem Computer.",
+    "connecting": "Verbinde …",
+    "joinAt": "Mitmachen unter",
+    "code": "Code",
+    "players_one": "{{count}} Person",
+    "players_other": "{{count}} Personen",
+    "waitingForPlayers": "Warte auf Mitspielende …",
+    "begin": "Los geht's",
+    "lock": "Raum sperren",
+    "unlock": "Raum öffnen",
+    "locked": "Raum gesperrt",
+    "loopbackWarning": "Nur localhost verfügbar: Handys können nicht beitreten. Setze PUBLIC_URL oder verbinde dich mit einem Netzwerk.",
+    "planning": "Die Runden werden geplant …",
+    "roundOf": "Runde {{n}} von {{total}}",
+    "quickRecap": "Kurz-Wiederholung",
+    "recapSlide": "Folie {{n}}",
+    "roundResults": "Rundenergebnis",
+    "finalResults": "Endergebnis",
+    "playAgain": "Nochmal spielen",
+    "pause": "Pause",
+    "resume": "Weiter",
+    "next": "Weiter",
+    "skipRound": "Runde überspringen",
+    "soundOn": "Ton an",
+    "soundOff": "Ton aus",
+    "paused": "Pausiert",
+    "modeMissing": "Dieser Modus kann hier nicht angezeigt werden.",
+    "noPoints": "Keine Punkte in dieser Runde",
+    "joinTitle": "Mit dem Handy mitspielen",
+    "category": {
+      "speed": "Tempo-Runde",
+      "slide": "Folien-Runde",
+      "social": "Gruppen-Runde",
+      "creative": "Kreativ-Runde",
+      "coop": "Team-Runde",
+      "breather": "Verschnaufpause"
+    },
+    "map": {
+      "title": "Der Weg bisher",
+      "next": "Als Nächstes: {{mode}}",
+      "done": "geschafft"
+    },
+    "voiceOn": "Stimme an",
+    "voiceOff": "Stimme aus",
+    "voiceVolume": "Lautstärke der Stimme",
+    "levelShort": "Lv {{level}}",
+    "pace": {
+      "value": "Zeit {{value}}",
+      "more": "Mehr Zeit",
+      "less": "Weniger Zeit",
+      "hint": "Zeitlimits {{value}}: mehr Zeit für alle oder weniger. Tasten + und −.",
+      "hintTouch": "Zeitlimits {{value}}: mehr Zeit für alle oder weniger."
+    }
+  },
+  "sprites": {
+    "title": "Sprites",
+    "back": "Studio",
+    "packs": "Sprite-Pakete",
+    "packActions": "Paket-Aktionen",
+    "new": "Neu",
+    "rename": "Umbenennen",
+    "duplicate": "Duplizieren",
+    "delete": "Löschen",
+    "deleteAsk": "„{{name}}“ löschen? Das lässt sich nicht rückgängig machen.",
+    "deleteYes": "Löschen",
+    "cancel": "Abbrechen",
+    "noPacks": "Noch keine Sprite-Pakete. Mit „Neu“ zeichnest du dein erstes.",
+    "noSelection": "Wähle ein Sprite-Paket oder lege eins an, um zu zeichnen.",
+    "meta_one": "{{size}} px, {{count}} Bild",
+    "meta_other": "{{size}} px, {{count}} Bilder",
+    "copyName": "{{name}} Kopie",
+    "canvas": "Zeichenfläche",
+    "fps": "{{fps}} Bilder/s",
+    "fpsLabel": "Animationstempo in Bildern pro Sekunde",
+    "retry": "Erneut versuchen",
+    "status": {
+      "saved": "Gespeichert",
+      "saving": "Speichert…",
+      "pending": "Speichert…",
+      "error": "Fehler, neuer Versuch"
+    },
+    "draft": {
+      "found": "Für dieses Paket gibt es ungespeicherte Änderungen aus einer früheren Sitzung.",
+      "restore": "Wiederherstellen",
+      "discard": "Verwerfen"
+    },
+    "dialog": {
+      "newTitle": "Neues Sprite-Paket",
+      "renameTitle": "Sprite-Paket umbenennen",
+      "newConfirm": "Anlegen",
+      "renameConfirm": "Umbenennen",
+      "name": "Name",
+      "namePlaceholder": "z. B. Roboter",
+      "defaultName": "Meine Sprites",
+      "size": "Größe in Pixeln",
+      "sizeNote": "Die Größe lässt sich nach dem Anlegen nicht mehr ändern. 32 ist ein guter Start."
+    },
+    "tools": {
+      "title": "Zeichenwerkzeuge",
+      "pencil": "Stift",
+      "eraser": "Radierer",
+      "fill": "Füllen",
+      "picker": "Farbe aufnehmen",
+      "line": "Linie",
+      "rect": "Rechteck",
+      "rectFilled": "Gefüllte Rechtecke",
+      "brush": "Pinselgröße {{n}}",
+      "mirror": "Spiegeln: symmetrisch zeichnen",
+      "grid": "Raster anzeigen",
+      "onion": "Zwiebelhaut: vorheriges Bild anzeigen",
+      "swap": "Farben tauschen"
+    },
+    "actions": {
+      "title": "Bild-Aktionen",
+      "undo": "Rückgängig",
+      "redo": "Wiederholen",
+      "flip": "Links-rechts spiegeln",
+      "shiftLeft": "Nach links schieben",
+      "shiftRight": "Nach rechts schieben",
+      "shiftUp": "Nach oben schieben",
+      "shiftDown": "Nach unten schieben",
+      "clear": "Bild leeren"
+    },
+    "palette": {
+      "title": "Farben",
+      "primary": "Farbe 1 (Linksklick)",
+      "secondary": "Farbe 2 (Rechtsklick)",
+      "custom": "Eigene Farbe wählen",
+      "recent": "Zuletzt benutzt",
+      "hint": "Klick: Farbe 1. Rechtsklick oder Umschalt+Klick: Farbe 2."
+    },
+    "anim": {
+      "title": "Animationen",
+      "idle": "Stehen",
+      "walk": "Gehen",
+      "cheer": "Jubeln",
+      "fall": "Fallen",
+      "idleHint": "Stehen: Grundpose, wenn nichts anderes passt.",
+      "walkHint": "Gehen: Bewegung über die Karte.",
+      "cheerHint": "Jubeln: richtige Antwort oder Sieg.",
+      "fallHint": "Fallen: falsche Antwort oder ausgeschieden.",
+      "required": "Pflicht.",
+      "add": "Animation „{{name}}“ hinzufügen",
+      "remove": "Diese Animation entfernen"
+    },
+    "frames": {
+      "title": "Bilder",
+      "frame": "Bild {{n}}",
+      "add": "Leeres Bild hinzufügen",
+      "duplicate": "Bild duplizieren",
+      "moveLeft": "Bild nach links",
+      "moveRight": "Bild nach rechts",
+      "delete": "Bild löschen",
+      "full": "Höchstens {{max}} Bilder pro Animation"
+    },
+    "preview": {
+      "title": "Vorschau",
+      "play": "Abspielen",
+      "pause": "Pause (zeigt das gewählte Bild)",
+      "big": "Vorschau in {{n}}-facher Größe",
+      "small": "Vorschau 1× auf {{bg}}",
+      "frame": "Bild {{n}} von {{total}}",
+      "background": "Vorschau-Hintergrund",
+      "bg": {
+        "checker": "Transparent",
+        "paper": "Papier",
+        "dark": "Dunkel"
+      },
+      "ring": "Ring in der Spielerfarbe",
+      "ringColor": "Ringfarbe",
+      "note": "Im Spiel zeigt der Ring die Farbe jedes Spielers unter dem Sprite."
+    }
+  },
+  "theme": {
+    "names": {
+      "scribble": "Handgezeichnet",
+      "clean": "Schlicht",
+      "neon": "Neon"
+    },
+    "descriptions": {
+      "scribble": "verspielter Skizzen-Look auf warmem Papier",
+      "clean": "flach und modern, gut lesbar am Beamer",
+      "neon": "dunkel mit feinen leuchtenden Linien, für abgedunkelte Räume"
+    }
+  },
+  "studio": {
+    "title": "Studio",
+    "optionsPage": {
+      "intro": {
+        "ai": "Afterparty arbeitet zuerst lokal: Alles auf dieser Seite ist optional, und nichts verlässt diesen Rechner, solange du kein Online-Modell verbindest. Ein Online-Modell erhält die Folienbilder der Präsentation, mit der es arbeitet.",
+        "voice": "Lege fest, wie Fragen vorgelesen werden, pro Sprache.",
+        "players": "Spielende, die sich am Handy angemeldet haben. Hier kannst du Konten entfernen."
+      }
+    },
+    "optionsAi": {
+      "local": {
+        "title": "Lokal (auf diesem Rechner)",
+        "intro": "Läuft auf deinem eigenen Rechner: kostenlos, privat und nach dem Download offline.",
+        "managed": "Eingebautes Modell",
+        "status": {
+          "ready": "Bereit: {{model}} ist geladen und die Laufzeit installiert.",
+          "noActive": "Noch kein Modell ausgewählt.",
+          "notInstalled": "{{model}} ist ausgewählt, aber noch nicht heruntergeladen.",
+          "noBinary": "{{model}} ist ausgewählt, aber die Laufzeit ist noch nicht installiert."
+        },
+        "checking": "Das eingebaute Modell wird geprüft …",
+        "unknown": "Status unbekannt: Der Server hat nicht geantwortet.",
+        "runtime": {
+          "stopped": "Der Modellserver ist gestoppt und startet, wenn eine Erzeugung beginnt.",
+          "starting": "Der Modellserver startet.",
+          "ready": "Der Modellserver läuft.",
+          "failed": "Der Modellserver konnte nicht starten. Details findest du in der Verwaltung."
+        },
+        "manage": "Lokale Modelle verwalten",
+        "servers": "Lokale Server:",
+        "serversHint": "Ollama, LM Studio, llama.cpp oder jede OpenAI-kompatible Adresse fügst du auf derselben Seite hinzu.",
+        "serversLink": "Lokalen Server hinzufügen"
+      },
+      "online": {
+        "title": "Online (API)",
+        "intro": "Verbinde ein gehostetes Modell mit deinem eigenen API-Schlüssel. Die Folienbilder gehen an diesen Anbieter.",
+        "presets": "Anbieter"
+      },
+      "preset": {
+        "anthropic": "Anthropic (Claude)",
+        "openai": "OpenAI",
+        "openrouter": "OpenRouter",
+        "gemini": "Google Gemini",
+        "mistral": "Mistral",
+        "groq": "Groq",
+        "custom": "Andere OpenAI-kompatible"
+      },
+      "form": {
+        "url": "Basis-URL",
+        "model": "Modell",
+        "modelPlaceholder": "Modellname deines Anbieters",
+        "modelOptional": "leer lassen für den Standard",
+        "visionHint": "Gib den Namen eines Modells ein, das Bilder lesen kann (Vision). Die Fragen entstehen aus Folienbildern, ein reines Textmodell funktioniert nicht.",
+        "anthropicModelHint": "Optional. Leer lassen, dann nutzt der Server sein Standard-Claude-Modell.",
+        "anthropicKeyHint": "Anthropic-Schlüssel beginnen mit sk-ant-.",
+        "anthropicKeyShape": "Das sieht nicht nach einem Anthropic-Schlüssel aus (er sollte mit sk-ant- beginnen). Du kannst ihn trotzdem speichern.",
+        "keyOptional": "Gehostete Anbieter brauchen ihn; bei Servern ohne Schlüssel bleibt das Feld leer.",
+        "remember": "Auf diesem Gerät merken",
+        "privacy": "Wird nur in diesem Browser auf diesem Gerät gespeichert: nicht auf einem gemeinsam genutzten Rechner verwenden. Der Schlüssel geht nur an den Afterparty-Server, wenn eine Erzeugung startet, und der Server speichert ihn nicht. Ohne Haken ist der Schlüssel weg, sobald du die Seite verlässt.",
+        "save": "Speichern",
+        "saved": "Gespeichert. Neue Packs starten mit diesem Modell."
+      },
+      "problem": {
+        "key": "Gib einen API-Schlüssel ein (mindestens 8 Zeichen).",
+        "url": "Gib eine gültige Adresse ein, die mit http:// oder https:// beginnt.",
+        "model": "Gib einen Modellnamen ein (nur Buchstaben, Ziffern und . _ : / @ + -)."
+      },
+      "test": {
+        "label": "Ergebnis des Verbindungstests",
+        "button": "Verbindung testen",
+        "busy": "Teste …",
+        "failed": "Der Test konnte nicht laufen. Ist der Afterparty-Server erreichbar?",
+        "auth": "Der Anbieter hat den Schlüssel abgelehnt. Prüfe, ob er stimmt und dieses Modell nutzen darf.",
+        "unreachable": "Diese Adresse ist nicht erreichbar. Prüfe die URL und deine Internetverbindung.",
+        "reachable": "Verbunden.",
+        "models_one": "Der Anbieter listet {{count}} Modell.",
+        "models_other": "Der Anbieter listet {{count}} Modelle.",
+        "noModels": "Keine Modellliste erhalten. Tippe den Modellnamen selbst ein.",
+        "pickModel": "Gib oben ein Modell mit Bildverständnis ein und teste erneut, um Text und Bilder zu prüfen.",
+        "textFailed": "Das Modell hat eine Textanfrage nicht beantwortet. Prüfe den Modellnamen.",
+        "textOk": "Das Modell antwortet (in {{seconds}} s).",
+        "imageYes": "Das Modell kann Bilder lesen.",
+        "imageUnsure": "Das Modell hat eine Bildanfrage beantwortet, aber nicht richtig. Für Folien ist es vielleicht zu schwach.",
+        "imageNo": "Das Modell hat Bilder abgelehnt. Wähle ein Modell mit Bildverständnis.",
+        "imageError": "Der Bildtest ist fehlgeschlagen, ob Bilder gehen, ist also unklar."
+      },
+      "default": {
+        "title": "Standard für neue Packs",
+        "intro": "Die Seite „Erzeugen“ startet mit diesem Modell. Für ein einzelnes Pack kannst du es dort trotzdem ändern.",
+        "choice": {
+          "managed": "Lokal: eingebautes Modell",
+          "ollama": "Lokal: Server",
+          "anthropic": "Online: Anthropic",
+          "openai": "Online: OpenAI-kompatibel"
+        },
+        "engine": "Ein gespeicherter lokaler Server ist ausgewählt",
+        "engineChoice": "Lokaler Server: {{name}}"
+      },
+      "ready": {
+        "ready": "Einsatzbereit.",
+        "keyMissing": "API-Schlüssel fehlt.",
+        "urlInvalid": "Die Adresse ist nicht gültig.",
+        "modelMissing": "Modellname fehlt.",
+        "engineMissing": "Der gespeicherte Server ist nicht mehr da. Wähle ein anderes Modell.",
+        "localChecking": "Das eingebaute Modell wird geprüft …",
+        "noActive": "Noch kein lokales Modell ausgewählt.",
+        "notInstalled": "Das ausgewählte lokale Modell ist noch nicht heruntergeladen.",
+        "noBinary": "Die lokale Laufzeit ist noch nicht installiert."
+      }
+    },
+    "nav": {
+      "label": "Studio-Menü",
+      "home": "Start"
+    },
+    "menu": {
+      "categories": {
+        "create": {
+          "label": "Erstellen",
+          "hint": "Ein neues Quiz aus einer Präsentation erstellen oder eines importieren."
+        },
+        "play": {
+          "label": "Spielen",
+          "hint": "Ein Spiel mit einem erstellten Paket starten oder frühere Sessions ansehen."
+        },
+        "options": {
+          "label": "Optionen",
+          "hint": "KI-Modelle, Vorlesen, Spielerkonten und Figuren."
+        }
+      },
+      "items": {
+        "generate": {
+          "label": "Aus Präsentation erzeugen",
+          "hint": "Folien hochladen und ein KI-Modell das Quiz schreiben lassen."
+        },
+        "import": {
+          "label": "Von anderem Agenten importieren",
+          "hint": "Claude, Codex oder opencode das Paket schreiben lassen und es importieren."
+        },
+        "start": {
+          "label": "Spiel starten",
+          "hint": "Paket wählen, einrichten und den Host-Bildschirm öffnen."
+        },
+        "history": {
+          "label": "Frühere Sessions",
+          "hint": "Berichte der Spiele, die du schon gespielt hast."
+        },
+        "ai": {
+          "label": "KI-Modelle",
+          "hint": "Erst lokal, oder ein Online-Modell per API anbinden."
+        },
+        "voice": {
+          "label": "Vorlesen",
+          "hint": "Den Host-Bildschirm die Fragen vorlesen lassen."
+        },
+        "players": {
+          "label": "Spielerkonten",
+          "hint": "Namen und Konten von Stammspielern."
+        },
+        "characters": {
+          "label": "Figuren",
+          "hint": "Spielerfiguren zeichnen und auswählen."
+        },
+        "review": {
+          "label": "Fragen prüfen",
+          "hint": "Jede Frage ansehen, einzelne abschalten oder einen Text korrigieren."
+        }
+      }
+    },
+    "home": {
+      "heading": "Studio",
+      "intro": "Erstelle ein Quiz, spiele es mit deiner Runde und passe die Optionen an."
+    },
+    "playPage": {
+      "newPack": "Neues Paket",
+      "empty": "Noch keine Pakete. Erstelle dein erstes:",
+      "historyIntro": "Öffne den Bericht eines Spiels, das du schon gespielt hast."
+    },
+    "forbidden": "Das Studio ist nur auf dem Computer verfügbar, auf dem der Server läuft.",
+    "packs": "Pakete",
+    "noPacks": "Noch keine Pakete. Lege ein PDF in content/inbox und nutze den Skill generate-pack.",
+    "itemCount": "{{count}} Fragen",
+    "setup": "Runde einrichten",
+    "auto": "Automatisch",
+    "autoHint": "Der Regisseur wählt Modi und Fragen für dich aus.",
+    "manual": "Runden wählen",
+    "manualHint": "Wähle Modi in Reihenfolge; die Fragen werden automatisch ergänzt.",
+    "duration": "Dauer (Minuten)",
+    "timeScale": "Antwortzeit",
+    "qte": "Timing-Minispiel im Boss-Kampf",
+    "phoneText": "Antworttexte auf den Handys zeigen",
+    "addRound": "Hinzufügen",
+    "remove": "Entfernen",
+    "noRounds": "Noch keine Runden.",
+    "start": "Spiel starten",
+    "starting": "Starte …",
+    "startError": "Start fehlgeschlagen: {{message}}",
+    "started": "Spiel {{code}} ist bereit. Der Host-Bildschirm wurde in einem neuen Tab geöffnet.",
+    "openHost": "Host-Bildschirm öffnen",
+    "joinUrl": "Mitspielende treten bei unter {{url}}",
+    "notEnough": "zu wenige Fragen",
+    "time": {
+      "modeNote": "Folien-Modi (Beschrifte es, Finde den Fehler) bekommen automatisch etwa 1,6× diese Zeit, Reihenfolge und Puzzle-Team etwa 1,3×, alle anderen Modi etwas mehr.",
+      "fast": {
+        "label": "Schnell",
+        "hint": "Schwer: für Gruppen, die den Inhalt gut kennen"
+      },
+      "normal": {
+        "label": "Normal",
+        "hint": "Ausgewogen für die meisten Gruppen"
+      },
+      "relaxed": {
+        "label": "Entspannt",
+        "hint": "Leichter: Neulinge, lange Fragen"
+      },
+      "veryRelaxed": {
+        "label": "Sehr entspannt",
+        "hint": "Am leichtesten: Vorlesen, Barrierefreiheit, gemischte Sprachen"
+      }
+    },
+    "slides": "Nur Fragen zu diesen Folien",
+    "slidesOf": "(Foliensatz hat {{count}} Folien)",
+    "slidesPlaceholder": "z. B. 1-5, 8, 10-12 (leer = alle)",
+    "slidesHint": "Leer lassen, um den ganzen Foliensatz zu nutzen.",
+    "slidesInvalid": "Zahlen und Bereiche wie 1-5, 8 innerhalb des Foliensatzes verwenden.",
+    "heading": "Quiz-Session einrichten",
+    "intro": "Wähle ein Paket und wie gespielt wird, dann starte. Der Host-Bildschirm öffnet sich in einem neuen Tab.",
+    "slideCount_one": "{{count}} Folie",
+    "slideCount_other": "{{count}} Folien",
+    "options": "Spieloptionen",
+    "characters": "Figuren",
+    "charactersStick": "Strichmännchen (Standard)",
+    "charactersNone": "Noch keine Sprite-Pakete.",
+    "charactersDraw": "Sprites zeichnen",
+    "look": "Aussehen",
+    "lookHint": "Für die Leinwand, die Handys und die Fernbedienung. Diese Seite zeigt eine Vorschau.",
+    "summaryAuto": "Automatisch · {{min}} Min.",
+    "summaryManual_one": "{{count}} Runde",
+    "summaryManual_other": "{{count}} Runden",
+    "pastTitle": "Frühere Sitzungen",
+    "pastEmpty": "Noch keine gespeicherten Sitzungen. Sie erscheinen hier nach dem Ende einer Sitzung.",
+    "pastOpen": "Bericht öffnen",
+    "pastLoadError": "Der Bericht konnte nicht geladen werden.",
+    "pastSummary": "{{players}} Spieler · {{rounds}} Runden",
+    "showMap": "Sitzungskarte zwischen den Runden zeigen",
+    "powerUps": "Power-ups: Münzen und ein Laden zwischen den Runden",
+    "allIn": "Alles-oder-nichts-Einsätze in einem Pop-Quiz-Finale",
+    "bets": "High-Stakes-Wetten vor Runden gegeneinander",
+    "adapt": "Kurz-Wiederholung nach einer schwachen Runde und passende Frage einwechseln",
+    "tts": {
+      "title": "Vorlesen",
+      "intro": "Der Host-Bildschirm kann Runden-Intros und Fragen vorlesen. Im Host-Kopf einschalten. Der Text bleibt immer sichtbar. Die Einstellungen werden in diesem Browser gespeichert.",
+      "modesHint": "Fragen werden in den Modi mit Fragetext vorgelesen. Bild-Modi (Beschrifte es, Finde den Fehler, Puzzle-Team) und Geheimwort-Modi (Mal es, Sag es nicht) lesen nur die Runden-Einführung: Dort gibt es keinen Fragetext, oder das Wort muss geheim bleiben.",
+      "serverUrl": "Server für natürliche Stimme (optional)",
+      "serverHint": "Adresse eines lokalen OpenAI-kompatiblen TTS-Servers, z. B. Qwen3-TTS. Leer = nur Roboterstimme. Siehe docs/tts.md.",
+      "urlInvalid": "Gib eine Webadresse mit http:// oder https:// an.",
+      "model": "Server-Modell",
+      "modelHint": "{lang} wird durch en oder de ersetzt, z. B. tts-1-{lang}.",
+      "language": {
+        "en": "Englisch",
+        "de": "Deutsch"
+      },
+      "robotVoice": "Roboterstimme",
+      "serverVoice": "Server-Stimme",
+      "automatic": "Automatisch",
+      "testRobot": "Roboter testen",
+      "testServer": "Server testen",
+      "sample": "Hallo! Das ist die Afterparty-Stimme.",
+      "testOk": "Abgespielt. Falls du nichts gehört hast, prüfe die Lautstärke und den Schalter im Host-Kopf.",
+      "error": {
+        "unconfigured": "Keine Serveradresse eingetragen.",
+        "network": "Der Server ist nicht erreichbar. Läuft er, und erlaubt er Anfragen von dieser Seite (CORS)?",
+        "timeout": "Der Server hat länger als {{seconds}} s für die Antwort gebraucht. Im Spiel liest dann die Roboterstimme.",
+        "http": "Der Server hat mit einem Fehler geantwortet. Prüfe Modell- und Stimmennamen.",
+        "empty": "Der Server hat kein abspielbares Audio geliefert.",
+        "other": "Die Stimme konnte nicht abgespielt werden."
+      }
+    },
+    "createPage": {
+      "generateIntro": "Lade ein Deck hoch und lass ein Modell die Fragen schreiben. Du wählst die Folien, das Modell und worauf es achten soll.",
+      "importIntro": "Lass einen anderen Agenten die Fragen schreiben (Claude Code, Codex, opencode oder ein beliebiger Chat-Agent) und bring das Ergebnis hierher zurück.",
+      "modelLink": "Standard-KI-Modell in den Optionen ändern",
+      "reviewIntro": "Alle Fragen eines Pakets mit Folie und Beleg. Schalte Fragen ab oder korrigiere einen Text; das Original der KI bleibt unverändert."
+    },
+    "import": {
+      "deckTitle": "Deck wählen",
+      "deckIntro": "Der Agent schreibt Fragen zu einem Deck. Wähle ein bereits hochgeladenes oder lade ein neues hoch.",
+      "deckList": "Hochgeladene Decks",
+      "hasQuestions": "hat Fragen",
+      "noDecks": "Noch kein Deck hochgeladen. Lade unten eines hoch, um weiterzumachen.",
+      "replaceWarning": "{{slug}} hat schon Fragen. Der Import ersetzt sie. Deine Änderungen an einzelnen Fragen (ausgeblendet oder geändert) bleiben erhalten.",
+      "uploadNew": "Neues Deck hochladen",
+      "needDeck": "Wähle zuerst ein Deck oder lade eines hoch (Schritt 1).",
+      "filesTitle": "Ergebnis zurückbringen",
+      "filesIntro": "Füge die Dateien hinzu, die der Agent geschrieben hat: pack.json und die Items-Dateien, eine Zip-Datei oder eine kombinierte JSON-Datei. Afterparty prüft sie vor dem Speichern gegen das Deck.",
+      "dropZone": "Dateien hierher ziehen oder tippen zum Auswählen",
+      "chooseFiles": "Dateien wählen",
+      "chooseFolder": "Ordner wählen",
+      "filesHint": "Angenommen werden: pack.json, items/<Typ>.json (oder <Typ>.json), eine kombinierte JSON-Datei oder eine Zip-Datei. Andere Dateien werden übersprungen.",
+      "recognised": "Erkannte Dateien",
+      "ignored": "Übersprungen:",
+      "moreIgnored": "+{{count}} weitere",
+      "problem": {
+        "noFiles": "Keine Pack-Dateien gefunden. Füge pack.json und die Items-Dateien, eine Zip-Datei oder eine kombinierte JSON-Datei hinzu.",
+        "tooManyFiles": "Zu viele Dateien (höchstens {{max}}).",
+        "fileTooBig": "{{name}} ist größer als {{maxMb}} MB.",
+        "totalTooBig": "Die Dateien zusammen sind größer als {{maxMb}} MB.",
+        "zipTooBig": "Die Zip-Datei ist größer als {{maxMb}} MB.",
+        "zipMixed": "Sende entweder eine Zip-Datei oder JSON-Dateien, nicht beides.",
+        "multiZip": "Sende immer nur eine Zip-Datei."
+      },
+      "replaceConfirm": "Ja, die Fragen von {{slug}} ersetzen",
+      "checking": "Prüfe…",
+      "go": "Prüfen und importieren",
+      "requestError": "Import fehlgeschlagen: {{message}}",
+      "success": "{{slug}} ist importiert.",
+      "successTotal_one": "{{count}} Frage ist bereit.",
+      "successTotal_other": "{{count}} Fragen sind bereit.",
+      "warnings_one": "{{count}} Warnung",
+      "warnings_other": "{{count}} Warnungen",
+      "play": "Jetzt spielen",
+      "again": "Noch einen importieren",
+      "failed_one": "Nicht importiert: {{count}} Problem zu beheben.",
+      "failed_other": "Nicht importiert: {{count}} Probleme zu beheben.",
+      "copyErrors": "Fehler für den Agenten kopieren",
+      "errorsCopied": "Kopiert",
+      "failedHint": "Gib die Fehler an den Agenten weiter, lass ihn die Dateien korrigieren und importiere sie dann erneut.",
+      "generalIssues": "Allgemein",
+      "moreIssues": "+{{count}} weitere (der Agent bekommt beim Kopieren die ganze Liste)",
+      "types": {
+        "mcq": "Multiple Choice",
+        "truefalse": "Wahr oder falsch",
+        "oddOneOut": "Außenseiter",
+        "ordering": "Reihenfolge",
+        "matching": "Zuordnen",
+        "term": "Begriffe",
+        "bluff": "Bluff",
+        "misconception": "Irrtümer",
+        "label": "Beschriften",
+        "spotError": "Fehler finden",
+        "puzzle": "Rätsel",
+        "opinion": "Meinungen"
+      }
+    },
+    "agent": {
+      "title": "An einen Agenten übergeben",
+      "intro": "Kopiere den Prompt und gib ihn zusammen mit dem Deck an den Agenten deiner Wahl. Der Prompt enthält alles, was er über das Quiz-Format wissen muss.",
+      "notes": "Hinweise für den Agenten (optional)",
+      "notesPlaceholder": "z. B. Schwerpunkt auf Kapitel 2 und 3, eher leichte Fragen, auf Deutsch schreiben",
+      "notesHint": "Wird am Ende des Prompts angehängt. Bis zu {{max}} Zeichen.",
+      "copy": "Agent-Prompt kopieren",
+      "copied": "Kopiert",
+      "copiedHint": "Der Prompt liegt in deiner Zwischenablage.",
+      "copyFailed": "Der Browser hat das Kopieren blockiert. Öffne die Vorschau unten und kopiere den Text von Hand.",
+      "loadError": "Der Prompt konnte nicht geladen werden: {{message}}",
+      "bundle": "Deck-Paket herunterladen",
+      "bundleHint": "Das Paket ist eine Zip-Datei mit den Folien und ihrem Text, für Agenten, die Dateien lesen.",
+      "preview": "Prompt anzeigen",
+      "howTitle": "So geht's",
+      "how": {
+        "open": "Öffne eine neue Sitzung in Claude Code, Codex, opencode oder einem Chat-Agenten, der Dateien lesen kann.",
+        "paste": "Füge den Prompt ein.",
+        "bundle": "Gib ihm das Deck-Paket (entpackt in seinem Arbeitsordner) oder die PDF.",
+        "save": "Speichere die Dateien, die er schreibt: pack.json und die Items-Dateien.",
+        "back": "Komm hierher zurück und füge sie in Schritt 3 hinzu."
+      }
+    },
+    "gen": {
+      "title": "Neues Paket aus einem Foliensatz",
+      "intro": "Lade eine Präsentation hoch. Afterparty liest die Folien, dann schreibt und prüft ein Modell die Fragen. Du wählst die Folien, das Modell und worauf es achten soll.",
+      "file": "Foliensatz (PDF oder PPTX)",
+      "pickFile": "Datei wählen",
+      "slug": "Paketname (optional)",
+      "upload": "Hochladen und Folien lesen",
+      "uploading": "Wird hochgeladen…",
+      "fileHint": "Bis {{max}}. PPTX braucht LibreOffice auf diesem Rechner; gescannte Folien werden per OCR gelesen.",
+      "tooBig": "Diese Datei ist größer als {{max}}.",
+      "slugInvalid": "Nur Kleinbuchstaben, Ziffern und Bindestriche (max. 40).",
+      "uploadError": "Hochladen fehlgeschlagen: {{message}}",
+      "offline": "Server nicht erreichbar; neuer Versuch läuft.",
+      "waiting": "Hochgeladene Foliensätze ohne Fragen",
+      "setUp": "Fragen einrichten",
+      "useAgent": "Anderen Agenten nutzen",
+      "usePack": "Dieses Paket verwenden",
+      "close": "Schließen",
+      "generateTitle": "Fragen für {{slug}}",
+      "regenerateTitle": "„{{title}}“ neu erzeugen",
+      "regenerateHint": "Ersetzt die Fragen dieses Pakets. Deine Änderungen in overrides.json bleiben; Änderungen an Fragen, die es nicht mehr gibt, werden als verwaist angezeigt.",
+      "slides": "Folien, zu denen Fragen entstehen",
+      "slidesHint": "Leer = alle Folien. Die übrigen Folien werden weiter als Kontext gelesen.",
+      "instructions": "Hinweise für den Generator (optional)",
+      "instructionsPlaceholder": "z. B. Publikum: Erstsemester. Schwerpunkt Folien 4–9. Keine Fragen zu Namen oder Jahreszahlen.",
+      "instructionsHint": "{{used}} / {{max}} Zeichen. Wird mit dem Paket gespeichert und beim Neu-Erzeugen wiederverwendet.",
+      "provider": "Modell",
+      "choice": {
+        "anthropic": {
+          "label": "Cloud (Claude)",
+          "hint": "Beste Qualität. Braucht deinen eigenen Anthropic-API-Schlüssel."
+        },
+        "managed": {
+          "label": "Lokal (verwaltet)",
+          "hint": "Läuft auf diesem Computer mit dem Modell von der Seite Lokale KI."
+        },
+        "ollama": {
+          "label": "Ollama",
+          "hint": "Ein Bildmodell in deinem laufenden Ollama."
+        },
+        "openai": {
+          "label": "Eigener Server",
+          "hint": "Jeder OpenAI-kompatible Server: llama-server, LM Studio, vLLM."
+        },
+        "engine": {
+          "label": "Gespeicherte Engine"
+        }
+      },
+      "apiKey": "Anthropic-API-Schlüssel",
+      "apiKeyHint": "Wird nur mit dieser Anfrage gesendet und nur für diesen einen Auftrag im Speicher des Servers gehalten. Nie auf dem Server gespeichert oder protokolliert.",
+      "apiKeyOptional": "API-Schlüssel (optional)",
+      "model": "Modell",
+      "modelDefault": "claude-sonnet-5-5 (Standard)",
+      "remember": "Schlüssel auf diesem Gerät merken (nur in diesem Browser gespeichert)",
+      "serverUrl": "Serveradresse",
+      "ollamaModelHint": "Braucht ein Bildmodell, z. B. qwen3-vl:8b (ollama pull qwen3-vl:8b).",
+      "customModelHint": "Der Modellname, den der Server erwartet; das Modell muss Bilder verstehen.",
+      "managedReady": "Nutzt das auf der Seite Lokale KI gewählte Modell; Afterparty startet llama-server selbst.",
+      "managedSetup": "Lokale KI öffnen",
+      "problem": {
+        "slides": "Prüfe die Folienauswahl.",
+        "key": "Gib deinen API-Schlüssel ein.",
+        "url": "Gib eine Adresse ein, die mit http:// oder https:// beginnt.",
+        "model": "Gib den Modellnamen ein (ohne Leerzeichen).",
+        "managed": "Noch kein lokales Modell bereit: Richte eins auf der Seite Lokale KI ein.",
+        "instructions": "Die Hinweise sind zu lang.",
+        "engine": "Diese gespeicherte Engine gibt es nicht mehr: Wähle eine andere oder lege sie auf der Seite „Lokale KI“ neu an."
+      },
+      "start": "Fragen erzeugen",
+      "startRegenerate": "Neu erzeugen",
+      "starting": "Wird gestartet…",
+      "startError": "Start fehlgeschlagen: {{message}}",
+      "jobs": "Aufträge",
+      "kind": {
+        "ingest": "Folien lesen: {{slug}}",
+        "generate": "Fragen schreiben: {{slug}}"
+      },
+      "cancel": "Abbrechen",
+      "state": {
+        "queued": "Wartet auf den Auftrag davor",
+        "running": "Läuft",
+        "cancelling": "Wird abgebrochen…",
+        "done": "Fertig",
+        "failed": "Fehlgeschlagen",
+        "cancelled": "Abgebrochen"
+      },
+      "step": {
+        "reading": "Foliensatz wird gelesen…",
+        "page": "Folie {{page}} von {{pages}} wird gelesen",
+        "plan": "Konzepte werden geplant",
+        "draft": "Fragen werden geschrieben",
+        "repair": "Fragen werden repariert",
+        "review": "Fragen werden geprüft",
+        "fix": "Prüfhinweise werden umgesetzt",
+        "write": "Paket wird gespeichert",
+        "batch": "Block {{batch}} von {{batches}}",
+        "items_one": "bisher {{count}} Frage",
+        "items_other": "bisher {{count}} Fragen"
+      },
+      "slow": {
+        "ingest": "Läuft noch: Eine Folie zu lesen oder die Texterkennung zu starten kann ein paar Minuten dauern. „Abbrechen“ stoppt es.",
+        "generate": "Läuft noch: Ein Modell braucht für einen Schritt manchmal ein paar Minuten, ein lokales länger.",
+        "cancel": "Wird nach dem aktuellen Schritt gestoppt…"
+      },
+      "ingestDone_one": "{{count}} Folie aus {{file}} gelesen",
+      "ingestDone_other": "{{count}} Folien aus {{file}} gelesen",
+      "generateDone_one": "{{count}} Frage ({{dropped}} verworfen)",
+      "generateDone_other": "{{count}} Fragen ({{dropped}} verworfen)",
+      "validator": "Prüfung: {{errors}} Fehler, {{warnings}} Warnungen",
+      "error": {
+        "input": "Foliensatz oder Anfrage passen nicht",
+        "inputHint": "Prüfe die Details unten und versuche es erneut.",
+        "auth": "Der API-Schlüssel wurde abgelehnt",
+        "authHint": "Prüfe den Schlüssel (und ob das Konto Guthaben hat) und starte erneut.",
+        "http": "Der Modellserver hat die Anfrage abgelehnt",
+        "httpHint": "Prüfe den Modellnamen und das Protokoll des Servers.",
+        "network": "Der Modellserver ist nicht erreichbar",
+        "networkHint": "Läuft der Server, und stimmt die Adresse?",
+        "timeout": "Das Modell hat zu lange gebraucht",
+        "timeoutHint": "Versuche weniger Folien oder ein schnelleres Modell. Fertige Schritte werden beim nächsten Start wiederverwendet.",
+        "refused": "Das Modell hat die Anfrage abgelehnt",
+        "refusedHint": "Versuche andere Hinweise oder ein anderes Modell.",
+        "bad-response": "Das Modell hat unlesbar geantwortet",
+        "bad-responseHint": "Kleine lokale Modelle tun das manchmal; versuche es erneut oder nimm ein größeres Modell.",
+        "failed": "Ein Schritt ist nach mehreren Versuchen gescheitert",
+        "failedHint": "Starte erneut (fertige Schritte werden wiederverwendet) oder nimm ein größeres Modell.",
+        "internal": "Auf dem Server ist etwas schiefgegangen",
+        "internalHint": "Details stehen im Server-Protokoll."
+      },
+      "engineAdd": "Eine Engine hinzufügen, die du schon betreibst"
+    },
+    "regenerate": "Fragen neu erzeugen",
+    "packBroken": "Dieses Paket lädt nicht ({{error}}). Führe pnpm pack:validate {{slug}} aus.",
+    "localAi": {
+      "link": "Lokale KI: Fragen auf diesem Computer erzeugen",
+      "title": "Lokale KI",
+      "back": "Zurück zum Studio",
+      "heading": "Lokale KI",
+      "intro": "Fragen auf diesem Computer erzeugen: kein API-Schlüssel und nach den Downloads kein Internet nötig. Afterparty lädt ein Vision-Modell und llama-server von llama.cpp herunter und startet ihn, wenn eine Generierung ihn braucht.",
+      "loadError": "Der Status der lokalen KI konnte nicht geladen werden: {{message}}",
+      "cancel": "Abbrechen",
+      "accel": {
+        "metal": "Metal (Apple Silicon)",
+        "vulkan": "Vulkan (GPU)",
+        "cpu": "Nur CPU"
+      },
+      "readiness": {
+        "ready": "Bereit: „Lokal (verwaltet)“ unter Neues Pack nutzt {{name}}.",
+        "noActive": "Wähle ein Modell: herunterladen, dann „Dieses Modell nutzen“ drücken.",
+        "notInstalled": "Das gewählte Modell ist (noch) nicht heruntergeladen.",
+        "noBinary": "Lade unten llama-server herunter (oder setze LLAMA_SERVER_PATH)."
+      },
+      "hw": {
+        "title": "Dieser Computer",
+        "checking": "Hardware wird geprüft …",
+        "ram": "Arbeitsspeicher",
+        "ramValue": "{{total}} ({{free}} gerade frei)",
+        "cpu": "Prozessor",
+        "cpuValue": "{{model}} · {{cores}} Threads",
+        "disk": "Freier Speicherplatz für Modelle",
+        "unknown": "unbekannt",
+        "gpu": "Grafik",
+        "noGpu": "Keine GPU gefunden: Das Modell läuft auf dem Prozessor (langsamer, ein Test dauert Minuten).",
+        "accel": "Passender llama-server-Build",
+        "recommend": "Passt am besten: {{name}}",
+        "recommendNone": "Zu wenig Arbeitsspeicher für ein lokales Vision-Modell (mindestens 5 GB): Nutze die Cloud oder Ollama auf einem stärkeren Computer."
+      },
+      "models": {
+        "title": "Modelle",
+        "intro": "Vision-Modelle, die Folienbilder lesen können (D53), alle unter Apache-2.0. Downloads machen dort weiter, wo sie aufgehört haben, und werden per sha256 geprüft.",
+        "role": {
+          "default": "Standard",
+          "lowRam": "Wenig Speicher",
+          "compare": "Zum Vergleich"
+        },
+        "size": "Download {{size}}",
+        "sizeApprox": "Download etwa {{size}}",
+        "ram": "Braucht {{ram}} Speicher",
+        "germanLabel": "Deutsch",
+        "german": {
+          "good": "gut",
+          "ok": "brauchbar",
+          "weak": "schwach",
+          "notRated": "noch nicht bewertet"
+        },
+        "tooBig": "Wahrscheinlich zu groß für den Speicher dieses Computers.",
+        "recommended": "Empfohlen",
+        "download": "Herunterladen",
+        "resume": "Fortsetzen ({{done}} von {{total}})",
+        "delete": "Löschen",
+        "deleteConfirm": "{{name}} ({{size}}) von diesem Computer löschen?",
+        "use": "Dieses Modell nutzen",
+        "active": "In Benutzung",
+        "busy": "Ein anderer Download läuft gerade.",
+        "folder": "Modellordner: {{dir}} (änderbar mit MODELS_DIR)"
+      },
+      "task": {
+        "resolving": "Dateien werden gesucht …",
+        "downloading": "{{file}}: {{done}} von {{total}}",
+        "extracting": "Wird entpackt …",
+        "cancelled": "Download pausiert: Du kannst ihn jederzeit fortsetzen.",
+        "error": {
+          "http": "Der Download-Server hat die Datei verweigert.",
+          "network": "Keine Verbindung zum Download-Server.",
+          "checksum": "Die Datei war beschädigt (Prüfsumme falsch) und wurde gelöscht. Versuch es noch einmal.",
+          "size": "Der Download ist unvollständig. Versuch es noch einmal, um ihn fortzusetzen.",
+          "resolve": "Die Datei konnte nicht gefunden oder geprüft werden.",
+          "disk": "Nicht genug Speicherplatz.",
+          "internal": "Der Download ist fehlgeschlagen."
+        }
+      },
+      "runtime": {
+        "title": "Modell-Server (llama-server)",
+        "intro": "llama-server von llama.cpp (MIT) führt das Modell auf diesem Computer aus. Afterparty startet ihn, wenn eine Generierung oder ein Test ihn braucht, und beendet ihn mit Afterparty.",
+        "binary": {
+          "env": "Nutzt den llama-server aus LLAMA_SERVER_PATH: {{path}}",
+          "path": "Nutzt den llama-server aus dem PATH: {{path}}",
+          "downloaded": "Nutzt den heruntergeladenen llama-server ({{variant}}, Release {{tag}}).",
+          "none": "llama-server ist noch nicht installiert."
+        },
+        "variant": "Build zum Herunterladen (llama.cpp-Release {{tag}})",
+        "noVariant": "Für dieses System gibt es keinen fertigen llama-server: Installiere llama.cpp selbst und setze LLAMA_SERVER_PATH.",
+        "download": "llama-server herunterladen",
+        "redownload": "Neu herunterladen",
+        "status": {
+          "stopped": "Gestoppt",
+          "starting": "Startet (Modell wird geladen) …",
+          "ready": "Läuft (Port {{port}})",
+          "failed": "Fehlgeschlagen: {{error}}"
+        },
+        "start": "Jetzt starten",
+        "stop": "Stoppen",
+        "log": "Server-Log"
+      },
+      "test": {
+        "title": "Mit meinem Foliensatz testen",
+        "intro": "Schreibt mit dem genutzten Modell 5 Fragen zu einigen Folien eines Packs, damit du es vor einer ganzen Generierung beurteilen kannst. Das Pack bleibt unverändert.",
+        "pack": "Pack",
+        "noPacks": "Noch keine Packs: Lege eins unter „Neues Pack aus einem Foliensatz“ an.",
+        "run": "5 Testfragen schreiben",
+        "running": "{{name}} schreibt Fragen … Auf einem Prozessor ohne GPU dauert das einige Minuten.",
+        "cancelled": "Test abgebrochen.",
+        "result_one": "{{count}} Frage zu den Folien {{slides}} aus „{{pack}}“ von {{name}}:",
+        "result_other": "{{count}} Fragen zu den Folien {{slides}} aus „{{pack}}“ von {{name}}:",
+        "none": "Keine Frage hat die Prüfungen bestanden. Versuch ein anderes Modell oder ein Pack mit mehr Text auf den Folien.",
+        "dropped_one": "{{count}} weitere Frage hat die Prüfungen nicht bestanden.",
+        "dropped_other": "{{count}} weitere Fragen haben die Prüfungen nicht bestanden.",
+        "slides": "Folien {{slides}}",
+        "true": "Wahr",
+        "false": "Falsch",
+        "notReady": "Richte zuerst ein Modell ein (Abschnitte 2 und 3).",
+        "engine": "Modellquelle",
+        "builtIn": "Eingebautes Modell (heruntergeladen)"
+      },
+      "ollama": {
+        "title": "Ollama (Alternative)",
+        "intro": "Du nutzt schon Ollama? Seine Vision-Modelle funktionieren auch, über „Ollama“ unter Neues Pack.",
+        "check": "Erneut prüfen",
+        "checking": "Ollama wird gesucht …",
+        "unreachable": "Ollama läuft nicht unter {{url}}.",
+        "none": "Ollama läuft, hat aber kein Vision-Modell. Beispiel: ollama pull qwen3-vl:8b",
+        "use": "Unter Neues Pack nutzen",
+        "used": "Für Neues Pack gewählt"
+      },
+      "engines": {
+        "title": "Eine Engine nutzen, die schon läuft",
+        "intro": "Du betreibst schon Ollama, llama.cpp (llama-server), LM Studio oder einen anderen OpenAI-kompatiblen Server wie Janas? Speichere ihn hier und wähle ihn beim Erzeugen von Fragen oder beim Test mit deinem Foliensatz. Es wird nichts heruntergeladen.",
+        "resultLabel": "Testergebnis",
+        "add": "Engine hinzufügen",
+        "editing": "„{{name}}“ bearbeiten",
+        "type": "Art der Engine",
+        "kind": {
+          "ollama": "Ollama",
+          "llamacpp": "llama.cpp-Server",
+          "lmstudio": "LM Studio",
+          "other": "Andere (OpenAI-kompatibel, z. B. Janas)"
+        },
+        "name": "Name",
+        "namePlaceholder": "z. B. Ollama auf meinem Laptop",
+        "nameHint": "Wird angezeigt, wenn du ein Modell für die Erzeugung wählst.",
+        "address": "Adresse",
+        "addressHint": {
+          "ollama": "Wo Ollama läuft, meist http://localhost:11434.",
+          "llamacpp": "Wo llama-server läuft, meist http://localhost:8080.",
+          "lmstudio": "Der lokale Server von LM Studio, meist http://localhost:1234.",
+          "other": "Die Adresse der API samt /v1, z. B. http://localhost:8000/v1."
+        },
+        "key": "API-Schlüssel (optional)",
+        "keyHint": "Nur nötig, wenn die Engine einen verlangt. Er bleibt auf dem Afterparty-Server und wird nie wieder angezeigt.",
+        "keyKept": "Ein Schlüssel ist gespeichert. Leer lassen, um ihn zu behalten, oder einen neuen eintippen.",
+        "clearKey": "Gespeicherten Schlüssel entfernen",
+        "keySaved": "Schlüssel gespeichert",
+        "model": "Modell",
+        "modelHint": "Wähle nach „Verbindung testen“ eins aus der Liste oder tippe den Namen. Es muss Bilder sehen können.",
+        "pick": "Modelle dieser Engine",
+        "test": "Verbindung testen",
+        "testing": "Teste…",
+        "testingHint": "Die Engine wird gefragt. Die erste Antwort kann eine Minute dauern, während sie das Modell lädt.",
+        "save": "Engine speichern",
+        "saveChanges": "Änderungen speichern",
+        "cancelEdit": "Abbrechen",
+        "saved": "„{{name}}“ ist gespeichert. Du kannst sie jetzt für eine Erzeugung und für „Mit meinem Foliensatz testen“ wählen.",
+        "edit": "Bearbeiten",
+        "delete": "Entfernen",
+        "deleteConfirm": "Die gespeicherte Engine „{{name}}“ entfernen? Die Engine selbst bleibt unberührt.",
+        "privacy": "Adresse und Schlüssel gehen an den Afterparty-Server, der die Engine von dort aus anspricht. Nur das Studio kann gespeicherte Engines nutzen.",
+        "problem": {
+          "name": "Gib einen Namen ein (höchstens 40 Zeichen).",
+          "nameTaken": "Eine andere Engine hat schon diesen Namen.",
+          "url": "Gib eine Adresse mit http:// oder https:// ein (ohne Benutzername und Passwort).",
+          "model": "Gib den Modellnamen ein (ohne Leerzeichen)."
+        },
+        "result": {
+          "models_one": "Verbunden: Die Engine bietet {{count}} Modell an.",
+          "models_other": "Verbunden: Die Engine bietet {{count}} Modelle an.",
+          "noModels": "Verbunden, aber die Engine listet keine Modelle. Tippe den Modellnamen selbst.",
+          "noList": "Verbunden, aber die Modellliste war nicht lesbar.",
+          "pickModel": "Wähle oder tippe ein Modell und teste dann noch einmal, um Text und Bilder zu prüfen.",
+          "text": "Das Modell hat eine Textanfrage in {{seconds}} s beantwortet.",
+          "vision": {
+            "yes": "Das Modell kann Bilder sehen und deshalb Fragen aus deinen Folien schreiben.",
+            "unsure": "Das Modell hat geantwortet, aber ein einfaches rotes Bild nicht erkannt. Vielleicht sieht es keine Bilder; Fragen aus Folien brauchen ein Vision-Modell.",
+            "no": "Die Engine hat das Bild abgelehnt: Dieses Modell kann keine Bilder sehen und deshalb keine Fragen aus Folien schreiben.",
+            "error": "Die Bildprüfung wurde nicht fertig."
+          }
+        },
+        "error": {
+          "network": "Die Engine ist nicht erreichbar.",
+          "timeout": "Die Engine hat nicht rechtzeitig geantwortet.",
+          "auth": "Die Engine hat den Schlüssel abgelehnt.",
+          "http": "Die Engine hat mit einem Fehler geantwortet.",
+          "bad-response": "Die Antwort sah nicht aus wie die einer Engine."
+        }
+      }
+    },
+    "accounts": {
+      "title": "Spieler-Konten",
+      "intro": "Freiwillige Konten behalten Level und Freischaltungen über Handys hinweg. Lösche hier ein Konto, wenn sein Name unpassend ist.",
+      "count_one": "{{count}} Konto",
+      "count_other": "{{count}} Konten",
+      "empty": "Noch keine Konten.",
+      "row": "Level {{level}} · seit {{date}}",
+      "delete": "Löschen",
+      "deleteAsk": "„{{name}}“ endgültig löschen?",
+      "deleteYes": "Ja, löschen",
+      "deleteNo": "Behalten",
+      "loadError": "Die Konten konnten nicht geladen werden."
+    },
+    "items": {
+      "title": "Fragen",
+      "review": "Fragen prüfen",
+      "hint": "Abgeschaltete Fragen kommen in der nächsten Sitzung nicht vor. Änderungen werden neben dem Paket gespeichert; die KI-Ausgabe bleibt unverändert.",
+      "slide": "Folie {{n}}",
+      "slideAlt": "Folie {{n}}",
+      "explanation": "Erklärung",
+      "disabled": "Abgeschaltet",
+      "edited": "Bearbeitet",
+      "disabledCount_one": "{{count}} abgeschaltet",
+      "disabledCount_other": "{{count}} abgeschaltet",
+      "disable": "Abschalten",
+      "enable": "Einschalten",
+      "edit": "Text bearbeiten",
+      "reset": "Änderungen zurücknehmen",
+      "save": "Speichern",
+      "cancel": "Abbrechen",
+      "saveError": "Speichern fehlgeschlagen: {{message}}",
+      "fields": {
+        "prompt": "Frage",
+        "statement": "Aussage",
+        "word": "Wort",
+        "answer": "Antwort",
+        "truth": "Die Wahrheit",
+        "reason": "Begründung",
+        "leftLabel": "Linke Beschriftung",
+        "rightLabel": "Rechte Beschriftung",
+        "discussionPrompt": "Diskussionsfrage",
+        "hint": "Hinweis",
+        "explanation": "Erklärung"
+      }
+    },
+    "plan": {
+      "title": "Vorschau des Ablaufs",
+      "show": "Ablauf zeigen",
+      "again": "Anderes Beispiel",
+      "hint": "Sieh, welche Runden die Regie mit diesen Einstellungen wählen würde und warum. Abgeschaltete Fragen fehlen.",
+      "summary": "{{rounds}} Runden, etwa {{minutes}} Min. Ein Beispiel: Die echte Sitzung wählt eigene Reihenfolge und Fragen.",
+      "items_one": "{{count}} Frage",
+      "items_other": "{{count}} Fragen",
+      "minutes_one": "{{count}} Min.",
+      "minutes_other": "{{count}} Min.",
+      "error": "Keine Vorschau: {{message}}"
+    }
+  },
+  "runtime": {
+    "noRounds": "Nicht genug Inhalt für diese Einstellung. Probiere im Studio eine andere."
+  },
+  "director": {
+    "reason": {
+      "opener": "Aufwärmen: {{n}} leichte Fragen zu {{conceptNames}}",
+      "slide": "Folienrunde zu „{{slideTitle}}“",
+      "social": "Gemeinschaftsrunde: {{n}} Aufgaben zu {{conceptNames}}",
+      "creative": "Kreativrunde: {{n}} Aufgaben zu {{conceptNames}}",
+      "speed": "Tempo-Runde: {{n}} Fragen zu {{conceptNames}}",
+      "breather": "Verschnaufpause: {{n}} Aufgaben",
+      "finale": "Finale: {{n}} der schwersten Fragen",
+      "main": "{{n}} Aufgaben zu {{conceptNames}}",
+      "manual": "{{n}} Aufgaben zu {{conceptNames}}"
+    },
+    "warning": {
+      "limitedVariety": "Nur ein Spielmodus passt zu diesem Paket, alle Runden sehen ähnlich aus.",
+      "slotDropped": "Eine Runde „{{arg}}“ entfiel (zu wenige Fragen).",
+      "notEnoughItems": "Zu wenige Fragen für {{arg}}.",
+      "noRounds": "Es konnte keine Runde geplant werden.",
+      "overBudget": "Der Ablauf ist länger als die gewünschte Zeit ({{arg}} s).",
+      "underBudget": "Der Ablauf ist kürzer als die gewünschte Zeit ({{arg}} s).",
+      "unknownMode": "Unbekannter Spielmodus {{arg}}.",
+      "notImplemented": "{{arg}} ist noch nicht verfügbar.",
+      "disabledMode": "{{arg}} ist abgeschaltet.",
+      "tooFewPlayers": "Zu wenige Spielende für {{arg}}.",
+      "tooManyPlayers": "Zu viele Spielende für {{arg}}.",
+      "sameModeTwice": "{{arg}} zweimal hintereinander.",
+      "tooManyRounds": "Viele Runden {{arg}}.",
+      "unknownItem": "Unbekannte Frage {{arg}}.",
+      "itemReused": "Frage {{arg}} kommt doppelt vor.",
+      "wrongItemType": "Frage {{arg}} passt nicht zur Runde.",
+      "tooFewItems": "Wenige Fragen für {{arg}}.",
+      "tooManyItems": "Viele Fragen für {{arg}}."
+    }
+  },
+  "routes": {
+    "codeParam": "Raumcode: {{code}}",
+    "remote": {
+      "title": "Präsentations-Fernbedienung"
+    },
+    "devTheme": {
+      "title": "Theme-Spielwiese"
+    },
+    "notFound": {
+      "title": "Seite nicht gefunden"
+    }
+  },
+  "log": {
+    "show": "Logs anzeigen",
+    "hide": "Logs ausblenden",
+    "copy": "Logs kopieren",
+    "copied": "Kopiert!",
+    "empty": "Noch keine Ereignisse."
+  },
+  "feedback": {
+    "title": "Wie war's? Gib Feedback",
+    "rating": "Bewertung",
+    "stars_one": "{{count}} Stern",
+    "stars_other": "{{count}} Sterne",
+    "placeholder": "Zu schnell? Unklare Frage? Lieblingsrunde?",
+    "send": "Feedback senden",
+    "thanks": "Danke! Die Leitung kann es lesen.",
+    "edit": "Feedback ändern"
+  },
+  "report": {
+    "open": "Bericht & Feedback",
+    "title": "Sitzungsbericht",
+    "copy": "Bericht + Logs kopieren",
+    "copied": "Kopiert!",
+    "close": "Schließen",
+    "overview": "{{players}} Spieler · {{answers}} Antworten · {{correct}} richtig · {{noAnswer}} Zeit abgelaufen",
+    "rounds": "Runden",
+    "mode": "Modus",
+    "correct": "Richtig",
+    "noAnswer": "Keine Antwort",
+    "skipped": "übersprungen",
+    "problems": "Fragen zum Anschauen",
+    "noAnswerCount_one": "{{count}} ohne Antwort",
+    "noAnswerCount_other": "{{count}} ohne Antwort",
+    "feedback_one": "Feedback ({{count}})",
+    "feedback_other": "Feedback ({{count}})",
+    "noFeedback": "Noch kein Feedback. Die Spieler können es jetzt am Handy schreiben.",
+    "misconceptions": "Häufige falsche Antworten",
+    "fooling": "Die besten Fake-Antworten",
+    "heatmap": "Konzept-Heatmap",
+    "followUps": "Folien zum Wiederholen",
+    "wrongShare": "{{share}} falsch beantwortet",
+    "fooledCount_one": "{{count}} Spieler getäuscht ({{share}})",
+    "fooledCount_other": "{{count}} Spieler getäuscht ({{share}})",
+    "kind": {
+      "lie": "Lüge eines Spielers",
+      "decoy": "KI-Köder",
+      "entry": "Eintrag eines Spielers",
+      "seed": "KI-Eintrag"
+    },
+    "concept": "Konzept",
+    "roundShort": "R{{n}}",
+    "all": "Gesamt",
+    "heatLegend": "Richtige Antworten pro Konzept und Runde. ▼ unter 40 %, ● 40–69 %, ▲ ab 70 %. Ohne Antwort zählt als nicht richtig.",
+    "slideN": "Folie {{n}}",
+    "wrongOption_one": "„{{text}}“: {{count}} Spieler ({{share}})",
+    "wrongOption_other": "„{{text}}“: {{count}} Spieler ({{share}})",
+    "calibration": "Sicherheit vs. Trefferquote (Alles oder nichts)",
+    "calibrationLine": "Durchschnittlicher Einsatz {{avg}}× · {{accuracy}} % richtig bei {{count}} Antworten",
+    "calibrationLevel": "{{n}}×: {{accuracy}} % richtig ({{count}})"
+  },
+  "remote": {
+    "title": "Fernbedienung",
+    "noSecret": "Diesem Link fehlt der Schlüssel. Drück auf dem Host-Bildschirm in der Pause R und scanne den QR-Code.",
+    "pause": "Pause",
+    "resume": "Weiter",
+    "next": "Nächste",
+    "skipRound": "Runde überspringen",
+    "buzz": "BUZZ! Verbotenes Wort",
+    "moderation_one": "Einträge prüfen ({{count}})",
+    "moderation_other": "Einträge prüfen ({{count}})",
+    "noEntries": "Hier erscheinen die Texte der Spieler, während sie schreiben.",
+    "hide": "Ausblenden",
+    "hidden": "Ausgeblendet",
+    "players_one": "Spieler ({{count}})",
+    "players_other": "Spieler ({{count}})",
+    "kick": "Entfernen",
+    "kickConfirm": "Wirklich entfernen",
+    "cancel": "Abbrechen",
+    "phase": {
+      "lobby": "Lobby",
+      "planning": "Planung",
+      "round-intro": "Rundenstart",
+      "round-results": "Rundenergebnis",
+      "final": "Endergebnis",
+      "ended": "Beendet",
+      "bets": "High-Stakes-Wetten",
+      "map": "Karte",
+      "shop": "Laden"
+    },
+    "qrTitle": "Fernbedienung",
+    "qrHint": "Mit dem Handy scannen, um das Spiel zu steuern. R zum Ausblenden.",
+    "removeFace": "Zeichnung entfernen",
+    "pace": {
+      "title": "Antwortzeit",
+      "hint": "Ändert den laufenden Timer und alle weiteren Fragen."
+    }
+  },
+  "teams": {
+    "name": "Team {{n}}",
+    "yours": "Diese Runde spielst du im Team:"
+  },
+  "face": {
+    "open": "Selbst malen",
+    "title_face": "Mal dein Gesicht (oder irgendwas, das du bist)!",
+    "title_body": "Mal deine ganze Figur!",
+    "undo": "Rückgängig",
+    "clear": "Löschen",
+    "color0": "Schwarz",
+    "color1": "Orange",
+    "color2": "Blau",
+    "width0": "Dünner Stift",
+    "width1": "Mittlerer Stift",
+    "width2": "Dicker Stift",
+    "cancel": "Abbrechen",
+    "remove": "Meine Zeichnung entfernen",
+    "kind": "Was malst du?",
+    "kind_face": "Nur das Gesicht",
+    "kind_body": "Ganze Figur",
+    "hint_face": "Es ersetzt den Kopf deines Strichmännchens. Der gestrichelte Kreis ist nur eine Hilfe. Bleib freundlich.",
+    "hint_body": "Es ersetzt dein ganzes Strichmännchen. Die gestrichelte Figur ist nur eine Hilfe. Bleib freundlich.",
+    "save_face": "Dieses Gesicht nehmen",
+    "save_body": "Diese Figur nehmen"
+  },
+  "powerUp": {
+    "used": "benutzt",
+    "fifty-fifty": {
+      "name": "Fifty-fifty",
+      "desc": "Blendet bei jeder Frage mit 4 Antworten zwei falsche aus, nur auf deinem Handy."
+    },
+    "shield": {
+      "name": "Schild",
+      "desc": "Rettet deine Serie, wenn du einmal danebenliegst."
+    },
+    "double": {
+      "name": "Doppelt",
+      "desc": "Deine nächste richtige Antwort zählt doppelt."
+    }
+  },
+  "shop": {
+    "title": "Power-up-Laden",
+    "coins_one": "{{count}} Münze",
+    "coins_other": "{{count}} Münzen",
+    "forNext": "Für die nächste Runde: {{mode}}",
+    "buy": "Kaufen",
+    "price_one": "{{count}} Münze",
+    "price_other": "{{count}} Münzen",
+    "skip": "Überspringen, Münzen sparen",
+    "notInMode": "Wirkt nicht bei {{mode}}",
+    "tooExpensive": "Nicht genug Münzen",
+    "bought": "Gekauft: {{name}}",
+    "boughtHint": "Es wirkt nur in der nächsten Runde.",
+    "skipped": "Übersprungen. Deine Münzen bleiben gespart.",
+    "cantAfford": "Diesmal reichen die Münzen nicht.",
+    "earnHint": "1 Münze pro 100 Punkte, die du in einer Runde holst.",
+    "open": "Der Power-up-Laden hat offen",
+    "ready": "{{ready}} von {{total}} fertig",
+    "hostHint": "Kauf auf dem Handy ein Power-up für die nächste Runde oder überspring.",
+    "roundCoins_one": "+{{count}} Münze",
+    "roundCoins_other": "+{{count}} Münzen"
+  },
+  "bets": {
+    "title": "High Stakes",
+    "step_open": "Macht eure Einsätze!",
+    "step_call": "Mitgehen oder aussteigen?",
+    "hint_open": "Setze einen Teil deiner Punkte auf dich selbst. Die beste Rundenwertung unter allen, die noch dabei sind, gewinnt den Pot.",
+    "hint_call": "Unter dem höchsten Einsatz? Geh mit oder steig aus.",
+    "pot": "Pot",
+    "points_one": "{{count}} Punkt",
+    "points_other": "{{count}} Punkte",
+    "decided": "{{ready}} von {{total}} entschieden",
+    "tier_10": "10 %",
+    "tier_25": "25 %",
+    "tier_50": "50 %",
+    "tier_100": "Alles",
+    "fold": "Aussteigen",
+    "folded": "ausgestiegen",
+    "thinking": "überlegt…",
+    "more": "+{{count}} weitere",
+    "youHave": "Du hast {{points}} Punkte",
+    "forMode": "Setz auf dich in {{mode}}",
+    "stake": "setzt {{stake}}",
+    "callTitle": "Der höchste Einsatz ist {{tier}}",
+    "call": "Mitgehen +{{extra}}",
+    "callTotal": "insgesamt {{total}}",
+    "foldLose": "Aussteigen, meine {{stake}} sind weg",
+    "locked": "Du setzt {{tier}}: {{stake}} Punkte",
+    "lockedHint": "Die Einsätze gehen ab, sobald die Wetten schließen. Gewinne die Runde und hol dir den Pot.",
+    "youFolded": "Du bist ausgestiegen",
+    "youFoldedLost": "Du bist ausgestiegen. Deine {{stake}} bleiben im Pot.",
+    "out": "Noch keine Punkte zum Setzen",
+    "outHint": "Schau auf den Tisch auf der Leinwand.",
+    "wonPot": "{{name}} gewinnt den Pot +{{points}}",
+    "youWon": "Du gewinnst den Pot +{{points}}",
+    "youLost": "Einsatz verloren −{{points}}",
+    "returned": "Einsatz zurück +{{points}}",
+    "allReturned": "Niemand gewinnt einen Pot: Einsätze zurück"
+  },
+  "cosmetics": {
+    "title": "Garderobe",
+    "colors": "Farbe",
+    "accessories": "Zubehör",
+    "level": "Level {{level}}",
+    "nextUnlock": "Als Nächstes: {{name}} ab Level {{level}}",
+    "allUnlocked": "Alles freigeschaltet!",
+    "reset": "Profil zurücksetzen",
+    "resetAsk": "Level und Freischaltungen auf diesem Gerät löschen?",
+    "resetYes": "Ja, zurücksetzen",
+    "resetNo": "Behalten",
+    "xpGained": "+{{xp}} XP",
+    "levelUp": "Level up!",
+    "xpToNext": "{{into}} / {{span}} XP bis zum nächsten Level",
+    "unlocked": "Neu freigeschaltet",
+    "open": "Garderobe",
+    "color": {
+      "orange": "Orange",
+      "sky": "Himmelblau",
+      "green": "Grün",
+      "pink": "Rosa",
+      "red": "Zinnoberrot",
+      "blue": "Blau"
+    },
+    "accessory": {
+      "cap": "Kappe",
+      "beanie": "Mütze",
+      "glasses": "Brille",
+      "bow": "Schleife",
+      "headphones": "Kopfhörer",
+      "crown": "Krone",
+      "party-hat": "Partyhut",
+      "scarf": "Schal",
+      "mustache": "Schnurrbart",
+      "flower": "Blume",
+      "antenna": "Antenne",
+      "bandana": "Bandana",
+      "cat-ears": "Katzenohren",
+      "eyepatch": "Augenklappe",
+      "monocle": "Monokel",
+      "top-hat": "Zylinder",
+      "halo": "Heiligenschein",
+      "star": "Stern"
+    }
+  },
+  "account": {
+    "open": "Anmelden / Konto erstellen",
+    "badge": "Konto: {{name}}",
+    "title": "Dein Konto",
+    "intro": "Freiwillig: Dein Level und deine freigeschalteten Looks gibt es dann auf jedem Handy. Keine E-Mail nötig. Spielen geht immer auch ohne Konto.",
+    "close": "Schließen",
+    "tab": {
+      "login": "Anmelden",
+      "register": "Neues Konto",
+      "import": "Importieren"
+    },
+    "username": "Name",
+    "usernameHint": "2 bis 16 Zeichen. Andere sehen ihn nur, wenn du auch so spielst.",
+    "password": "Passwort",
+    "passwordPlaceholder": "mindestens 8 Zeichen",
+    "passwordHint": "Mindestens 8 Zeichen. Es gibt kein Zurücksetzen per E-Mail, also gut merken.",
+    "passwordRepeat": "Passwort wiederholen",
+    "passwordMismatch": "Die beiden Passwörter sind nicht gleich.",
+    "showPassword": "Passwort anzeigen",
+    "login": "Anmelden",
+    "register": "Konto erstellen",
+    "busy": "Einen Moment …",
+    "bringDevice": "Mein Level {{level}} von diesem Handy mitnehmen (nur einmal)",
+    "loggedInAs": "Angemeldet als {{name}}",
+    "unlockedCount": "{{count}} von {{total}} Looks freigeschaltet",
+    "export": "Konto exportieren",
+    "exportHint": "Lädt eine Datei herunter, mit der du dein Konto auf einen anderen Afterparty-Server mitnimmst. Dein Passwort steht darin nur als unumkehrbarer Hash (nicht lesbar).",
+    "exported": "Datei heruntergeladen.",
+    "changePassword": "Passwort ändern",
+    "currentPassword": "Aktuelles Passwort",
+    "newPassword": "Neues Passwort",
+    "passwordChanged": "Passwort geändert. Andere Handys mit diesem Konto sind abgemeldet.",
+    "logout": "Abmelden",
+    "delete": "Konto löschen",
+    "deleteAsk": "Das Konto „{{name}}“ mit Level und Freischaltungen endgültig löschen? Gib zur Bestätigung dein Passwort ein.",
+    "deleteYes": "Endgültig löschen",
+    "cancel": "Abbrechen",
+    "importIntro": "Hol ein Konto von einem anderen Afterparty-Server: Wähle die exportierte Datei und gib ihr Passwort ein.",
+    "importFile": "Konto-Datei",
+    "importNewName": "Neuer Name auf diesem Server",
+    "importButton": "Konto importieren",
+    "privacy": "Dieser Server speichert nur deinen Namen, dein Passwort als unumkehrbaren Hash (nicht lesbar), dein Level und deinen Look.",
+    "error": {
+      "wrong-credentials": "Name oder Passwort ist falsch.",
+      "wrong-password": "Das Passwort ist falsch.",
+      "username-invalid": "Wähle einen Namen mit 2 bis 16 Zeichen und ohne Schimpfwörter.",
+      "username-taken": "Dieser Name ist schon vergeben. Wähle einen anderen.",
+      "password-short": "Das Passwort braucht mindestens 8 Zeichen.",
+      "password-long": "Das Passwort ist zu lang (höchstens 200 Zeichen).",
+      "rate-limited": "Zu viele Versuche. Warte eine Minute und versuch es dann noch einmal.",
+      "not-logged-in": "Du wurdest abgemeldet. Bitte melde dich neu an.",
+      "invalid-file": "Das ist keine Afterparty-Konto-Datei.",
+      "file-too-large": "Diese Datei ist zu groß für eine Konto-Datei.",
+      "offline": "Keine Verbindung zum Server. Versuch es noch einmal.",
+      "other": "Etwas ist schiefgelaufen. Versuch es noch einmal."
+    },
+    "importChoose": "Datei auswählen"
+  }
+}

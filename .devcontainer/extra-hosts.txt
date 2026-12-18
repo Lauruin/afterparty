@@ -1,0 +1,20 @@
+# Extra hostnames allowed for BOTH the dev container and the Docker sidecar (nested containers).
+# One per line. Restart the containers after editing.
+# Already built in: GitHub, npm, Anthropic/Azure; sidecar also: Docker Hub, ghcr.io.
+
+# opencode / pi (model catalog, updates, optional providers)
+opencode.ai
+models.dev
+openrouter.ai
+
+# Python / JS package managers
+pypi.org
+files.pythonhosted.org
+registry.yarnpkg.com
+
+# Hermes Agent: installer/updates, and Nous Portal (portal hosts are a guess; check
+# `hermes setup` / firewall warnings and correct if needed)
+hermes-agent.nousresearch.com
+hermes-assets.nousresearch.com
+portal.nousresearch.com
+inference-api.nousresearch.com

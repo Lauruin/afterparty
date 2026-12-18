@@ -1,0 +1,22 @@
+[
+  {
+    "id": "odd-001",
+    "type": "oddOneOut",
+    "conceptIds": ["c-01"],
+    "difficulty": 2,
+    "bloom": "understand",
+    "slideRefs": [3],
+    "evidence": [
+      {
+        "slide": 3,
+        "visual": "Labelled drivetrain"
+      }
+    ],
+    "explanation": "Because the slide says so.",
+    "origin": "ai",
+    "prompt": "Which one is not part of the drivetrain?",
+    "options": ["Chainring", "Cassette", "Chain", "Saddle"],
+    "oddIndex": 3,
+    "reason": "The saddle does not transmit power."
+  }
+]

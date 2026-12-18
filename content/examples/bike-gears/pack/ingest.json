@@ -1,0 +1,1461 @@
+{
+  "schemaVersion": 1,
+  "sourceFile": "deck.pdf",
+  "pdfSha256": "8c3f492a3f25a4072b4ce04f438824b4e39b41396c017bba562b94d210f2954a",
+  "pageCount": 14,
+  "createdAt": "2026-12-15T13:14:40.138Z",
+  "deckPalette": [
+    "#1c64c4",
+    "#d3dde8",
+    "#c0c0c1",
+    "#8cb4e4",
+    "#8e8e91",
+    "#6a6a6c"
+  ],
+  "pages": [
+    {
+      "index": 1,
+      "width": 960,
+      "height": 540,
+      "image": "slides/001.png",
+      "imageSmall": "slides/001.webp",
+      "hasTextLayer": true,
+      "dupOf": null,
+      "text": "How bicycle gears work\nA 10-minute introduction to the drivetrain\nExample deck, CC0",
+      "blocks": [
+        {
+          "id": "p1-b1",
+          "text": "How bicycle gears work",
+          "bbox": [
+            0.0833,
+            0.3544,
+            0.6378,
+            0.112
+          ],
+          "fontSize": 0.112
+        },
+        {
+          "id": "p1-b2",
+          "text": "A 10-minute introduction to the drivetrain",
+          "bbox": [
+            0.0833,
+            0.54,
+            0.4877,
+            0.0539
+          ],
+          "fontSize": 0.0539
+        },
+        {
+          "id": "p1-b3",
+          "text": "Example deck, CC0",
+          "bbox": [
+            0.0833,
+            0.8622,
+            0.1473,
+            0.0332
+          ],
+          "fontSize": 0.0332
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "width": 960,
+      "height": 540,
+      "image": "slides/002.png",
+      "imageSmall": "slides/002.webp",
+      "hasTextLayer": true,
+      "dupOf": null,
+      "text": "Agenda\nWhy bicycles have gears\nThe parts of the drivetrain\nKey terms: cadence, gear ratio, cog, derailleur\nWhat happens when you shift\nGear ratios and speed\nChoosing a gear and avoiding cross-chaining\n2 / 14",
+      "blocks": [
+        {
+          "id": "p2-b1",
+          "text": "Agenda",
+          "bbox": [
+            0.0625,
+            0.0974,
+            0.1375,
+            0.0747
+          ],
+          "fontSize": 0.0747
+        },
+        {
+          "id": "p2-b2",
+          "text": "Why bicycles have gears",
+          "bbox": [
+            0.0875,
+            0.2748,
+            0.2765,
+            0.0498
+          ],
+          "fontSize": 0.0498
+        },
+        {
+          "id": "p2-b3",
+          "text": "The parts of the drivetrain",
+          "bbox": [
+            0.0875,
+            0.3622,
+            0.2848,
+            0.0498
+          ],
+          "fontSize": 0.0498
+        },
+        {
+          "id": "p2-b4",
+          "text": "Key terms: cadence, gear ratio, cog, derailleur",
+          "bbox": [
+            0.0875,
+            0.4496,
+            0.5113,
+            0.0498
+          ],
+          "fontSize": 0.0498
+        },
+        {
+          "id": "p2-b5",
+          "text": "What happens when you shift",
+          "bbox": [
+            0.0875,
+            0.537,
+            0.328,
+            0.0498
+          ],
+          "fontSize": 0.0498
+        },
+        {
+          "id": "p2-b6",
+          "text": "Gear ratios and speed",
+          "bbox": [
+            0.0875,
+            0.6244,
+            0.2473,
+            0.0498
+          ],
+          "fontSize": 0.0498
+        },
+        {
+          "id": "p2-b7",
+          "text": "Choosing a gear and avoiding cross-chaining",
+          "bbox": [
+            0.0875,
+            0.7119,
+            0.5002,
+            0.0498
+          ],
+          "fontSize": 0.0498
+        },
+        {
+          "id": "p2-b8",
+          "text": "2 / 14",
+          "bbox": [
+            0.8854,
+            0.9359,
+            0.0365,
+            0.029
+          ],
+          "fontSize": 0.029
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "width": 960,
+      "height": 540,
+      "image": "slides/003.png",
+      "imageSmall": "slides/003.webp",
+      "hasTextLayer": true,
+      "dupOf": null,
+      "text": "Why do bicycles have gears?\nYour legs work best at a steady pedalling speed.\nGears let you keep that speed on hills, flat roads and descents.\nA low gear is easy to pedal and gives little speed.\nA high gear is harder to pedal and gives more speed per pedal turn.\n3 / 14",
+      "blocks": [
+        {
+          "id": "p3-b1",
+          "text": "Why do bicycles have gears?",
+          "bbox": [
+            0.0625,
+            0.0974,
+            0.5231,
+            0.0747
+          ],
+          "fontSize": 0.0747
+        },
+        {
+          "id": "p3-b2",
+          "text": "Your legs work best at a steady pedalling speed.",
+          "bbox": [
+            0.0875,
+            0.2748,
+            0.5378,
+            0.0498
+          ],
+          "fontSize": 0.0498
+        },
+        {
+          "id": "p3-b3",
+          "text": "Gears let you keep that speed on hills, flat roads and descents.",
+          "bbox": [
+            0.0875,
+            0.3622,
+            0.6976,
+            0.0498
+          ],
+          "fontSize": 0.0498
+        },
+        {
+          "id": "p3-b4",
+          "text": "A low gear is easy to pedal and gives little speed.",
+          "bbox": [
+            0.0875,
+            0.4496,
+            0.5461,
+            0.0498
+          ],
+          "fontSize": 0.0498
+        },
+        {
+          "id": "p3-b5",
+          "text": "A high gear is harder to pedal and gives more speed per pedal turn.",
+          "bbox": [
+            0.0875,
+            0.537,
+            0.749,
+            0.0498
+          ],
+          "fontSize": 0.0498
+        },
+        {
+          "id": "p3-b6",
+          "text": "3 / 14",
+          "bbox": [
+            0.8854,
+            0.9359,
+            0.0365,
+            0.029
+          ],
+          "fontSize": 0.029
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "width": 960,
+      "height": 540,
+      "image": "slides/004.png",
+      "imageSmall": "slides/004.webp",
+      "hasTextLayer": true,
+      "dupOf": null,
+      "text": "The drivetrain\nFront derailleur\nChainring\nChain\nCassette\nCrank\nRear derailleur\nSide view, drive side, simplified\n4 / 14",
+      "blocks": [
+        {
+          "id": "p4-b1",
+          "text": "The drivetrain",
+          "bbox": [
+            0.0625,
+            0.0974,
+            0.248,
+            0.0747
+          ],
+          "fontSize": 0.0747
+        },
+        {
+          "id": "p4-b2",
+          "text": "Front derailleur",
+          "bbox": [
+            0.2813,
+            0.2848,
+            0.1375,
+            0.0373
+          ],
+          "fontSize": 0.0373
+        },
+        {
+          "id": "p4-b3",
+          "text": "Chainring",
+          "bbox": [
+            0.1042,
+            0.3681,
+            0.0875,
+            0.0373
+          ],
+          "fontSize": 0.0373
+        },
+        {
+          "id": "p4-b4",
+          "text": "Chain",
+          "bbox": [
+            0.5208,
+            0.3681,
+            0.0521,
+            0.0373
+          ],
+          "fontSize": 0.0373
+        },
+        {
+          "id": "p4-b5",
+          "text": "Cassette",
+          "bbox": [
+            0.8021,
+            0.4052,
+            0.0782,
+            0.0373
+          ],
+          "fontSize": 0.0373
+        },
+        {
+          "id": "p4-b6",
+          "text": "Crank",
+          "bbox": [
+            0.1146,
+            0.7385,
+            0.0531,
+            0.0373
+          ],
+          "fontSize": 0.0373
+        },
+        {
+          "id": "p4-b7",
+          "text": "Rear derailleur",
+          "bbox": [
+            0.8021,
+            0.7663,
+            0.1313,
+            0.0373
+          ],
+          "fontSize": 0.0373
+        },
+        {
+          "id": "p4-b8",
+          "text": "Side view, drive side, simplified",
+          "bbox": [
+            0.0625,
+            0.8933,
+            0.2018,
+            0.029
+          ],
+          "fontSize": 0.029
+        },
+        {
+          "id": "p4-b9",
+          "text": "4 / 14",
+          "bbox": [
+            0.8854,
+            0.9359,
+            0.0365,
+            0.029
+          ],
+          "fontSize": 0.029
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "width": 960,
+      "height": 540,
+      "image": "slides/005.png",
+      "imageSmall": "slides/005.webp",
+      "hasTextLayer": true,
+      "dupOf": null,
+      "text": "Key terms (1)\nCadence How fast you pedal, in crank revolutions per minute (rpm).\nGear ratio Chainring teeth divided by cog teeth. It tells how far the wheel turns per pedal turn.\nSprocket / cog A toothed wheel that the chain runs on. The rear cogs together form the cassette.\n5 / 14",
+      "blocks": [
+        {
+          "id": "p5-b1",
+          "text": "Key terms (1)",
+          "bbox": [
+            0.0625,
+            0.0974,
+            0.2376,
+            0.0747
+          ],
+          "fontSize": 0.0747
+        },
+        {
+          "id": "p5-b2",
+          "text": "Cadence How fast you pedal, in crank revolutions per minute (rpm).",
+          "bbox": [
+            0.0875,
+            0.2785,
+            0.5338,
+            0.1037
+          ],
+          "fontSize": 0.0456
+        },
+        {
+          "id": "p5-b3",
+          "text": "Gear ratio Chainring teeth divided by cog teeth. It tells how far the wheel turns per pedal turn.",
+          "bbox": [
+            0.0875,
+            0.4822,
+            0.7596,
+            0.1037
+          ],
+          "fontSize": 0.0456
+        },
+        {
+          "id": "p5-b4",
+          "text": "Sprocket / cog A toothed wheel that the chain runs on. The rear cogs together form the cassette.",
+          "bbox": [
+            0.0875,
+            0.6859,
+            0.7492,
+            0.1037
+          ],
+          "fontSize": 0.0456
+        },
+        {
+          "id": "p5-b5",
+          "text": "5 / 14",
+          "bbox": [
+            0.8854,
+            0.9359,
+            0.0365,
+            0.029
+          ],
+          "fontSize": 0.029
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "width": 960,
+      "height": 540,
+      "image": "slides/006.png",
+      "imageSmall": "slides/006.webp",
+      "hasTextLayer": true,
+      "dupOf": null,
+      "text": "Key terms (2)\nDerailleur The mechanism that moves the chain from one cog or chainring to the next.\nCross-chaining Running the chain at a steep sideways angle, such as big chainring with the biggest cog.\nChainring A toothed wheel on the crank at the front. Most road and mountain bikes have one to three.\n6 / 14",
+      "blocks": [
+        {
+          "id": "p6-b1",
+          "text": "Key terms (2)",
+          "bbox": [
+            0.0625,
+            0.0974,
+            0.2376,
+            0.0747
+          ],
+          "fontSize": 0.0747
+        },
+        {
+          "id": "p6-b2",
+          "text": "Derailleur The mechanism that moves the chain from one cog or chainring to the next.",
+          "bbox": [
+            0.0875,
+            0.2785,
+            0.6971,
+            0.1037
+          ],
+          "fontSize": 0.0456
+        },
+        {
+          "id": "p6-b3",
+          "text": "Cross-chaining Running the chain at a steep sideways angle, such as big chainring with the biggest cog.",
+          "bbox": [
+            0.0875,
+            0.4822,
+            0.8164,
+            0.1037
+          ],
+          "fontSize": 0.0456
+        },
+        {
+          "id": "p6-b4",
+          "text": "Chainring A toothed wheel on the crank at the front. Most road and mountain bikes have one to three.",
+          "bbox": [
+            0.0875,
+            0.6859,
+            0.7805,
+            0.1519
+          ],
+          "fontSize": 0.0442
+        },
+        {
+          "id": "p6-b5",
+          "text": "6 / 14",
+          "bbox": [
+            0.8854,
+            0.9359,
+            0.0365,
+            0.029
+          ],
+          "fontSize": 0.029
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "width": 960,
+      "height": 540,
+      "image": "slides/007.png",
+      "imageSmall": "slides/007.webp",
+      "hasTextLayer": true,
+      "dupOf": null,
+      "text": "Shifting to a bigger rear cog\n1\nYou press the shifter, which changes the cable tension.\n2\nThe rear derailleur moves sideways under the next bigger cog.\n3\nThe chain is pushed against the side of the bigger cog.\n4\nTeeth and ramps on the cog lift the chain onto it while you keep pedalling.\n5\nThe ratio is now lower: pedalling is easier, speed per turn is lower.\n7 / 14",
+      "blocks": [
+        {
+          "id": "p7-b1",
+          "text": "Shifting to a bigger rear cog",
+          "bbox": [
+            0.0625,
+            0.0974,
+            0.5001,
+            0.0747
+          ],
+          "fontSize": 0.0747
+        },
+        {
+          "id": "p7-b2",
+          "text": "1",
+          "bbox": [
+            0.077,
+            0.2874,
+            0.0127,
+            0.0456
+          ],
+          "fontSize": 0.0456
+        },
+        {
+          "id": "p7-b3",
+          "text": "You press the shifter, which changes the cable tension.",
+          "bbox": [
+            0.125,
+            0.2891,
+            0.535,
+            0.0436
+          ],
+          "fontSize": 0.0436
+        },
+        {
+          "id": "p7-b4",
+          "text": "2",
+          "bbox": [
+            0.077,
+            0.4096,
+            0.0127,
+            0.0456
+          ],
+          "fontSize": 0.0456
+        },
+        {
+          "id": "p7-b5",
+          "text": "The rear derailleur moves sideways under the next bigger cog.",
+          "bbox": [
+            0.125,
+            0.4113,
+            0.6055,
+            0.0436
+          ],
+          "fontSize": 0.0436
+        },
+        {
+          "id": "p7-b6",
+          "text": "3",
+          "bbox": [
+            0.077,
+            0.5319,
+            0.0127,
+            0.0456
+          ],
+          "fontSize": 0.0456
+        },
+        {
+          "id": "p7-b7",
+          "text": "The chain is pushed against the side of the bigger cog.",
+          "bbox": [
+            0.125,
+            0.5335,
+            0.5302,
+            0.0436
+          ],
+          "fontSize": 0.0436
+        },
+        {
+          "id": "p7-b8",
+          "text": "4",
+          "bbox": [
+            0.077,
+            0.6541,
+            0.0127,
+            0.0456
+          ],
+          "fontSize": 0.0456
+        },
+        {
+          "id": "p7-b9",
+          "text": "Teeth and ramps on the cog lift the chain onto it while you keep pedalling.",
+          "bbox": [
+            0.125,
+            0.6557,
+            0.7125,
+            0.0436
+          ],
+          "fontSize": 0.0436
+        },
+        {
+          "id": "p7-b10",
+          "text": "5",
+          "bbox": [
+            0.077,
+            0.7763,
+            0.0127,
+            0.0456
+          ],
+          "fontSize": 0.0456
+        },
+        {
+          "id": "p7-b11",
+          "text": "The ratio is now lower: pedalling is easier, speed per turn is lower.",
+          "bbox": [
+            0.125,
+            0.778,
+            0.6395,
+            0.0436
+          ],
+          "fontSize": 0.0436
+        },
+        {
+          "id": "p7-b12",
+          "text": "7 / 14",
+          "bbox": [
+            0.8854,
+            0.9359,
+            0.0365,
+            0.029
+          ],
+          "fontSize": 0.029
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "width": 960,
+      "height": 540,
+      "image": "slides/008.png",
+      "imageSmall": "slides/008.webp",
+      "hasTextLayer": true,
+      "dupOf": null,
+      "text": "Gear ratio: chainring teeth / cog teeth\nChainring\nCog\nRatio\nMetres per pedal turn\nTypical use\n34 teeth\n34 teeth\n1.00\n2.10\nEasiest, for steep hills\n34 teeth\n17 teeth\n2.00\n4.20\nEasy cruising\n50 teeth\n20 teeth\n2.50\n5.25\nFlat road\n50 teeth\n11 teeth\n4.55\n9.55\nHardest, for descents\nWheel circumference 2.1 m. Example: 50 / 20 = 2.50, so one pedal turn rolls 2.50 x 2.1 = 5.25 m.\n8 / 14",
+      "blocks": [
+        {
+          "id": "p8-b1",
+          "text": "Gear ratio: chainring teeth / cog teeth",
+          "bbox": [
+            0.0625,
+            0.0974,
+            0.6668,
+            0.0747
+          ],
+          "fontSize": 0.0747
+        },
+        {
+          "id": "p8-b2",
+          "text": "Chainring",
+          "bbox": [
+            0.075,
+            0.3089,
+            0.0875,
+            0.0373
+          ],
+          "fontSize": 0.0373
+        },
+        {
+          "id": "p8-b3",
+          "text": "Cog",
+          "bbox": [
+            0.2104,
+            0.3089,
+            0.0365,
+            0.0373
+          ],
+          "fontSize": 0.0373
+        },
+        {
+          "id": "p8-b4",
+          "text": "Ratio",
+          "bbox": [
+            0.3146,
+            0.3089,
+            0.0469,
+            0.0373
+          ],
+          "fontSize": 0.0373
+        },
+        {
+          "id": "p8-b5",
+          "text": "Metres per pedal turn",
+          "bbox": [
+            0.4292,
+            0.3089,
+            0.1907,
+            0.0373
+          ],
+          "fontSize": 0.0373
+        },
+        {
+          "id": "p8-b6",
+          "text": "Typical use",
+          "bbox": [
+            0.6479,
+            0.3089,
+            0.1021,
+            0.0373
+          ],
+          "fontSize": 0.0373
+        },
+        {
+          "id": "p8-b7",
+          "text": "34 teeth",
+          "bbox": [
+            0.075,
+            0.4052,
+            0.0678,
+            0.0373
+          ],
+          "fontSize": 0.0373
+        },
+        {
+          "id": "p8-b8",
+          "text": "34 teeth",
+          "bbox": [
+            0.2104,
+            0.4052,
+            0.0678,
+            0.0373
+          ],
+          "fontSize": 0.0373
+        },
+        {
+          "id": "p8-b9",
+          "text": "1.00",
+          "bbox": [
+            0.3146,
+            0.4052,
+            0.0365,
+            0.0373
+          ],
+          "fontSize": 0.0373
+        },
+        {
+          "id": "p8-b10",
+          "text": "2.10",
+          "bbox": [
+            0.4292,
+            0.4052,
+            0.0365,
+            0.0373
+          ],
+          "fontSize": 0.0373
+        },
+        {
+          "id": "p8-b11",
+          "text": "Easiest, for steep hills",
+          "bbox": [
+            0.6479,
+            0.4052,
+            0.1824,
+            0.0373
+          ],
+          "fontSize": 0.0373
+        },
+        {
+          "id": "p8-b12",
+          "text": "34 teeth",
+          "bbox": [
+            0.075,
+            0.5015,
+            0.0678,
+            0.0373
+          ],
+          "fontSize": 0.0373
+        },
+        {
+          "id": "p8-b13",
+          "text": "17 teeth",
+          "bbox": [
+            0.2104,
+            0.5015,
+            0.0678,
+            0.0373
+          ],
+          "fontSize": 0.0373
+        },
+        {
+          "id": "p8-b14",
+          "text": "2.00",
+          "bbox": [
+            0.3146,
+            0.5015,
+            0.0365,
+            0.0373
+          ],
+          "fontSize": 0.0373
+        },
+        {
+          "id": "p8-b15",
+          "text": "4.20",
+          "bbox": [
+            0.4292,
+            0.5015,
+            0.0365,
+            0.0373
+          ],
+          "fontSize": 0.0373
+        },
+        {
+          "id": "p8-b16",
+          "text": "Easy cruising",
+          "bbox": [
+            0.6479,
+            0.5015,
+            0.1115,
+            0.0373
+          ],
+          "fontSize": 0.0373
+        },
+        {
+          "id": "p8-b17",
+          "text": "50 teeth",
+          "bbox": [
+            0.075,
+            0.5978,
+            0.0678,
+            0.0373
+          ],
+          "fontSize": 0.0373
+        },
+        {
+          "id": "p8-b18",
+          "text": "20 teeth",
+          "bbox": [
+            0.2104,
+            0.5978,
+            0.0678,
+            0.0373
+          ],
+          "fontSize": 0.0373
+        },
+        {
+          "id": "p8-b19",
+          "text": "2.50",
+          "bbox": [
+            0.3146,
+            0.5978,
+            0.0365,
+            0.0373
+          ],
+          "fontSize": 0.0373
+        },
+        {
+          "id": "p8-b20",
+          "text": "5.25",
+          "bbox": [
+            0.4292,
+            0.5978,
+            0.0365,
+            0.0373
+          ],
+          "fontSize": 0.0373
+        },
+        {
+          "id": "p8-b21",
+          "text": "Flat road",
+          "bbox": [
+            0.6479,
+            0.5978,
+            0.074,
+            0.0373
+          ],
+          "fontSize": 0.0373
+        },
+        {
+          "id": "p8-b22",
+          "text": "50 teeth",
+          "bbox": [
+            0.075,
+            0.6941,
+            0.0678,
+            0.0373
+          ],
+          "fontSize": 0.0373
+        },
+        {
+          "id": "p8-b23",
+          "text": "11 teeth",
+          "bbox": [
+            0.2104,
+            0.6941,
+            0.0678,
+            0.0373
+          ],
+          "fontSize": 0.0373
+        },
+        {
+          "id": "p8-b24",
+          "text": "4.55",
+          "bbox": [
+            0.3146,
+            0.6941,
+            0.0365,
+            0.0373
+          ],
+          "fontSize": 0.0373
+        },
+        {
+          "id": "p8-b25",
+          "text": "9.55",
+          "bbox": [
+            0.4292,
+            0.6941,
+            0.0365,
+            0.0373
+          ],
+          "fontSize": 0.0373
+        },
+        {
+          "id": "p8-b26",
+          "text": "Hardest, for descents",
+          "bbox": [
+            0.6479,
+            0.6941,
+            0.1782,
+            0.0373
+          ],
+          "fontSize": 0.0373
+        },
+        {
+          "id": "p8-b27",
+          "text": "Wheel circumference 2.1 m. Example: 50 / 20 = 2.50, so one pedal turn rolls 2.50 x 2.1 = 5.25 m.",
+          "bbox": [
+            0.0625,
+            0.8033,
+            0.8035,
+            0.0373
+          ],
+          "fontSize": 0.0373
+        },
+        {
+          "id": "p8-b28",
+          "text": "8 / 14",
+          "bbox": [
+            0.8854,
+            0.9359,
+            0.0365,
+            0.029
+          ],
+          "fontSize": 0.029
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "width": 960,
+      "height": 540,
+      "image": "slides/009.png",
+      "imageSmall": "slides/009.webp",
+      "hasTextLayer": true,
+      "dupOf": null,
+      "text": "Speed at 80 rpm in three gears\nSpeed (km/h) 50\n40.3\n40\n30\n25.2\n20\n10.1\n10\n0\n34 / 34 ratio 1.00 Speed = cadence x ratio x 2.1 m x 60 / 1000\n50 / 20 ratio 2.50\n48 / 12 ratio 4.00\nChainring / cog teeth\n9 / 14",
+      "blocks": [
+        {
+          "id": "p9-b1",
+          "text": "Speed at 80 rpm in three gears",
+          "bbox": [
+            0.0625,
+            0.0974,
+            0.546,
+            0.0747
+          ],
+          "fontSize": 0.0747
+        },
+        {
+          "id": "p9-b2",
+          "text": "Speed (km/h) 50",
+          "bbox": [
+            0.0625,
+            0.2511,
+            0.1047,
+            0.0787
+          ],
+          "fontSize": 0.0311
+        },
+        {
+          "id": "p9-b3",
+          "text": "40.3",
+          "bbox": [
+            0.7422,
+            0.3704,
+            0.0365,
+            0.0373
+          ],
+          "fontSize": 0.0373
+        },
+        {
+          "id": "p9-b4",
+          "text": "40",
+          "bbox": [
+            0.1275,
+            0.4044,
+            0.0162,
+            0.029
+          ],
+          "fontSize": 0.029
+        },
+        {
+          "id": "p9-b5",
+          "text": "30",
+          "bbox": [
+            0.1275,
+            0.5081,
+            0.0162,
+            0.029
+          ],
+          "fontSize": 0.029
+        },
+        {
+          "id": "p9-b6",
+          "text": "25.2",
+          "bbox": [
+            0.5026,
+            0.5272,
+            0.0365,
+            0.0373
+          ],
+          "fontSize": 0.0373
+        },
+        {
+          "id": "p9-b7",
+          "text": "20",
+          "bbox": [
+            0.1275,
+            0.6119,
+            0.0162,
+            0.029
+          ],
+          "fontSize": 0.029
+        },
+        {
+          "id": "p9-b8",
+          "text": "10.1",
+          "bbox": [
+            0.263,
+            0.684,
+            0.0365,
+            0.0373
+          ],
+          "fontSize": 0.0373
+        },
+        {
+          "id": "p9-b9",
+          "text": "10",
+          "bbox": [
+            0.1275,
+            0.7156,
+            0.0162,
+            0.029
+          ],
+          "fontSize": 0.029
+        },
+        {
+          "id": "p9-b10",
+          "text": "0",
+          "bbox": [
+            0.1356,
+            0.8193,
+            0.0081,
+            0.029
+          ],
+          "fontSize": 0.029
+        },
+        {
+          "id": "p9-b11",
+          "text": "34 / 34 ratio 1.00 Speed = cadence x ratio x 2.1 m x 60 / 1000",
+          "bbox": [
+            0.0625,
+            0.8474,
+            0.2858,
+            0.112
+          ],
+          "fontSize": 0.0304
+        },
+        {
+          "id": "p9-b12",
+          "text": "50 / 20 ratio 2.50",
+          "bbox": [
+            0.4905,
+            0.8474,
+            0.0608,
+            0.0657
+          ],
+          "fontSize": 0.0311
+        },
+        {
+          "id": "p9-b13",
+          "text": "48 / 12 ratio 4.00",
+          "bbox": [
+            0.7301,
+            0.8474,
+            0.0608,
+            0.0657
+          ],
+          "fontSize": 0.0311
+        },
+        {
+          "id": "p9-b14",
+          "text": "Chainring / cog teeth",
+          "bbox": [
+            0.5833,
+            0.9304,
+            0.1346,
+            0.029
+          ],
+          "fontSize": 0.029
+        },
+        {
+          "id": "p9-b15",
+          "text": "9 / 14",
+          "bbox": [
+            0.8854,
+            0.9359,
+            0.0365,
+            0.029
+          ],
+          "fontSize": 0.029
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "width": 960,
+      "height": 540,
+      "image": "slides/010.png",
+      "imageSmall": "slides/010.webp",
+      "hasTextLayer": true,
+      "dupOf": 11,
+      "text": "Picking a gear on a hill\nShift down to an easier gear before the hill starts.\nAim for a cadence of about 70 to 90 rpm.\n10 / 14",
+      "blocks": [
+        {
+          "id": "p10-b1",
+          "text": "Picking a gear on a hill",
+          "bbox": [
+            0.0625,
+            0.0974,
+            0.4064,
+            0.0747
+          ],
+          "fontSize": 0.0747
+        },
+        {
+          "id": "p10-b2",
+          "text": "Shift down to an easier gear before the hill starts.",
+          "bbox": [
+            0.0875,
+            0.2748,
+            0.5433,
+            0.0498
+          ],
+          "fontSize": 0.0498
+        },
+        {
+          "id": "p10-b3",
+          "text": "Aim for a cadence of about 70 to 90 rpm.",
+          "bbox": [
+            0.0875,
+            0.3622,
+            0.453,
+            0.0498
+          ],
+          "fontSize": 0.0498
+        },
+        {
+          "id": "p10-b4",
+          "text": "10 / 14",
+          "bbox": [
+            0.8854,
+            0.9359,
+            0.0446,
+            0.029
+          ],
+          "fontSize": 0.029
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "width": 960,
+      "height": 540,
+      "image": "slides/011.png",
+      "imageSmall": "slides/011.webp",
+      "hasTextLayer": true,
+      "dupOf": null,
+      "text": "Picking a gear on a hill\nShift down to an easier gear before the hill starts.\nAim for a cadence of about 70 to 90 rpm.\nEase off the pedals for a moment while the chain moves.\nPrefer the middle of the cassette to the extreme cogs.\n11 / 14",
+      "blocks": [
+        {
+          "id": "p11-b1",
+          "text": "Picking a gear on a hill",
+          "bbox": [
+            0.0625,
+            0.0974,
+            0.4064,
+            0.0747
+          ],
+          "fontSize": 0.0747
+        },
+        {
+          "id": "p11-b2",
+          "text": "Shift down to an easier gear before the hill starts.",
+          "bbox": [
+            0.0875,
+            0.2748,
+            0.5433,
+            0.0498
+          ],
+          "fontSize": 0.0498
+        },
+        {
+          "id": "p11-b3",
+          "text": "Aim for a cadence of about 70 to 90 rpm.",
+          "bbox": [
+            0.0875,
+            0.3622,
+            0.453,
+            0.0498
+          ],
+          "fontSize": 0.0498
+        },
+        {
+          "id": "p11-b4",
+          "text": "Ease off the pedals for a moment while the chain moves.",
+          "bbox": [
+            0.0875,
+            0.4496,
+            0.6281,
+            0.0498
+          ],
+          "fontSize": 0.0498
+        },
+        {
+          "id": "p11-b5",
+          "text": "Prefer the middle of the cassette to the extreme cogs.",
+          "bbox": [
+            0.0875,
+            0.537,
+            0.5934,
+            0.0498
+          ],
+          "fontSize": 0.0498
+        },
+        {
+          "id": "p11-b6",
+          "text": "11 / 14",
+          "bbox": [
+            0.8854,
+            0.9359,
+            0.0446,
+            0.029
+          ],
+          "fontSize": 0.029
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "width": 960,
+      "height": 540,
+      "image": "slides/012.png",
+      "imageSmall": "slides/012.webp",
+      "hasTextLayer": true,
+      "dupOf": null,
+      "text": "Recommendation: avoid cross-chaining\nUse the small chainring with the bigger cogs, and the big chainring with the smaller cogs.\nWhy?\nThe chain runs at a sideways angle, which causes extra wear.\nIt is noisier and can rub on the front derailleur.\nThe chain may drop off when you shift under load.\nTrade-off: you give up a few overlapping gears, but you lose no useful range.\n12 / 14",
+      "blocks": [
+        {
+          "id": "p12-b1",
+          "text": "Recommendation: avoid cross-chaining",
+          "bbox": [
+            0.0625,
+            0.0974,
+            0.7126,
+            0.0747
+          ],
+          "fontSize": 0.0747
+        },
+        {
+          "id": "p12-b2",
+          "text": "Use the small chainring with the bigger cogs, and the big chainring with the smaller cogs.",
+          "bbox": [
+            0.0792,
+            0.2663,
+            0.7992,
+            0.0373
+          ],
+          "fontSize": 0.0373
+        },
+        {
+          "id": "p12-b3",
+          "text": "Why?",
+          "bbox": [
+            0.0625,
+            0.3822,
+            0.0681,
+            0.0498
+          ],
+          "fontSize": 0.0498
+        },
+        {
+          "id": "p12-b4",
+          "text": "The chain runs at a sideways angle, which causes extra wear.",
+          "bbox": [
+            0.0875,
+            0.4667,
+            0.572,
+            0.0415
+          ],
+          "fontSize": 0.0415
+        },
+        {
+          "id": "p12-b5",
+          "text": "It is noisier and can rub on the front derailleur.",
+          "bbox": [
+            0.0875,
+            0.537,
+            0.4238,
+            0.0415
+          ],
+          "fontSize": 0.0415
+        },
+        {
+          "id": "p12-b6",
+          "text": "The chain may drop off when you shift under load.",
+          "bbox": [
+            0.0875,
+            0.6074,
+            0.462,
+            0.0415
+          ],
+          "fontSize": 0.0415
+        },
+        {
+          "id": "p12-b7",
+          "text": "Trade-off: you give up a few overlapping gears, but you lose no useful range.",
+          "bbox": [
+            0.0875,
+            0.6778,
+            0.7087,
+            0.0415
+          ],
+          "fontSize": 0.0415
+        },
+        {
+          "id": "p12-b8",
+          "text": "12 / 14",
+          "bbox": [
+            0.8854,
+            0.9359,
+            0.0446,
+            0.029
+          ],
+          "fontSize": 0.029
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "width": 960,
+      "height": 540,
+      "image": "slides/013.png",
+      "imageSmall": "slides/013.webp",
+      "hasTextLayer": true,
+      "dupOf": null,
+      "text": "Summary\nGear ratio = chainring teeth / cog teeth.\nA bigger rear cog gives a lower ratio: easier pedalling, less speed.\nKeep a steady cadence and shift before you need to.\nAvoid cross-chaining to protect the chain and keep shifting smooth.\n13 / 14",
+      "blocks": [
+        {
+          "id": "p13-b1",
+          "text": "Summary",
+          "bbox": [
+            0.0625,
+            0.0974,
+            0.1709,
+            0.0747
+          ],
+          "fontSize": 0.0747
+        },
+        {
+          "id": "p13-b2",
+          "text": "Gear ratio = chainring teeth / cog teeth.",
+          "bbox": [
+            0.0875,
+            0.2748,
+            0.4343,
+            0.0498
+          ],
+          "fontSize": 0.0498
+        },
+        {
+          "id": "p13-b3",
+          "text": "A bigger rear cog gives a lower ratio: easier pedalling, less speed.",
+          "bbox": [
+            0.0875,
+            0.3622,
+            0.7295,
+            0.0498
+          ],
+          "fontSize": 0.0498
+        },
+        {
+          "id": "p13-b4",
+          "text": "Keep a steady cadence and shift before you need to.",
+          "bbox": [
+            0.0875,
+            0.4496,
+            0.5851,
+            0.0498
+          ],
+          "fontSize": 0.0498
+        },
+        {
+          "id": "p13-b5",
+          "text": "Avoid cross-chaining to protect the chain and keep shifting smooth.",
+          "bbox": [
+            0.0875,
+            0.537,
+            0.742,
+            0.0498
+          ],
+          "fontSize": 0.0498
+        },
+        {
+          "id": "p13-b6",
+          "text": "13 / 14",
+          "bbox": [
+            0.8854,
+            0.9359,
+            0.0446,
+            0.029
+          ],
+          "fontSize": 0.029
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "width": 960,
+      "height": 540,
+      "image": "slides/014.png",
+      "imageSmall": "slides/014.webp",
+      "hasTextLayer": true,
+      "dupOf": null,
+      "text": "Questions?",
+      "blocks": [
+        {
+          "id": "p14-b1",
+          "text": "Questions?",
+          "bbox": [
+            0.0833,
+            0.437,
+            0.3438,
+            0.1244
+          ],
+          "fontSize": 0.1244
+        }
+      ]
+    }
+  ]
+}

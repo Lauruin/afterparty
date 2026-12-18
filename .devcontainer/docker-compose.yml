@@ -1,0 +1,109 @@
+services:
+  dev:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      # Toggle optional agents in .devcontainer/.env (copy .env.example). 1 = install, 0 = skip.
+      args:
+        INSTALL_OPENCODE: ${INSTALL_OPENCODE:-1}
+        INSTALL_PI: ${INSTALL_PI:-1}
+        INSTALL_T3: ${INSTALL_T3:-1}
+        INSTALL_HERMES: ${INSTALL_HERMES:-1}
+    command: sleep infinity
+    init: true
+    cap_add: [NET_ADMIN]
+    security_opt: ["label=disable"]
+    pids_limit: 4096
+    mem_limit: 8g
+    cpus: 4
+    ports:
+      # Afterparty: Vite web (5173) and Colyseus server (2567). Bound to all interfaces so
+      # phones on the LAN can join. Use "127.0.0.1:5173:5173" to restrict to this machine.
+      - "5173:5173"
+      - "2567:2567"
+    environment:
+      DOCKER_HOST: tcp://dind:2375
+    volumes:
+      - ..:/workspace:cached
+      # Agent state. Explicit volume names are shared across all projects from this template,
+      # so you log in once. Rename them below if you want per-project state.
+      - claude-config:/home/node/.claude
+      - opencode-config:/home/node/.config/opencode
+      - opencode-data:/home/node/.local/share/opencode
+      - pi-data:/home/node/.pi
+      - t3-data:/home/node/.t3
+      - hermes-data:/home/node/.hermes
+      - bashhistory:/commandhistory
+    depends_on:
+      dind:
+        condition: service_healthy
+    networks: [harness]
+
+  dind:
+    build:
+      context: .
+      dockerfile: Dockerfile.dind
+    privileged: true
+    security_opt: ["label=disable"]
+    environment:
+      # Empty: docker:dind would otherwise force TLS on 2376 and leave 2375 closed.
+      DOCKER_TLS_CERTDIR: ""
+      # Lets the sidecar firewall allow dockerd -> mirror (see init-dind-firewall.sh).
+      REGISTRY_MIRROR_PORT: "5000"
+    command:
+      - --host=tcp://0.0.0.0:2375
+      - --host=unix:///var/run/docker.sock
+      - --registry-mirror=http://mirror:5000
+      # Allowlist DNS forwarder (dnsmasq on docker0, started by init-dind-firewall.sh).
+      - --dns=172.17.0.1
+    depends_on:
+      mirror:
+        condition: service_started
+    volumes:
+      - dind-storage:/var/lib/docker
+      - ..:/workspace
+    ports:
+      # Ports published by nested containers, reachable from the host's loopback only.
+      # Running several projects at once? Set a different DIND_PORT_RANGE in .devcontainer/.env.
+      - "127.0.0.1:${DIND_PORT_RANGE:-31040-31059}:${DIND_PORT_RANGE:-31040-31059}"
+    healthcheck:
+      test: ["CMD-SHELL", "test -f /run/firewall-ready && docker info >/dev/null 2>&1"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+      start_period: 15s
+    networks: [harness]
+
+  # Pull-through cache for Docker Hub: Docker Hub's IPs rotate and blobs redirect to CDN
+  # hosts, which a hostname->IP firewall allowlist can't track.
+  mirror:
+    image: registry:2
+    restart: unless-stopped
+    environment:
+      REGISTRY_PROXY_REMOTEURL: https://registry-1.docker.io
+    volumes:
+      - registry-mirror:/var/lib/registry
+    networks: [harness]
+
+volumes:
+  claude-config:
+    name: agent-claude-config
+  opencode-config:
+    name: agent-opencode-config
+  opencode-data:
+    name: agent-opencode-data
+  pi-data:
+    name: agent-pi-data
+  t3-data:
+    name: agent-t3-data
+  hermes-data:
+    name: agent-hermes-data
+  bashhistory:
+    name: agent-bashhistory
+  # Per-project (default compose naming): image layers should not leak between projects.
+  dind-storage:
+  registry-mirror:
+
+networks:
+  harness:
+    driver: bridge

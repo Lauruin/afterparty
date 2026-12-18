@@ -1,0 +1,23 @@
+[
+  {
+    "id": "err-001",
+    "type": "spotError",
+    "conceptIds": ["c-02"],
+    "difficulty": 3,
+    "bloom": "understand",
+    "slideRefs": [3],
+    "evidence": [
+      {
+        "slide": 3,
+        "quote": "Gear ratio = front teeth / rear teeth"
+      }
+    ],
+    "explanation": "Because the slide says so.",
+    "origin": "ai",
+    "slide": 3,
+    "targetBlockId": "p3-b7",
+    "original": "Gear ratio = front teeth / rear teeth",
+    "altered": "Gear ratio = rear teeth / front teeth",
+    "decoyBlockIds": ["p3-b1", "p3-b2", "p3-b3"]
+  }
+]

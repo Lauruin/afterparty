@@ -1,0 +1,40 @@
+{
+  "name": "@afterparty/web",
+  "private": true,
+  "type": "module",
+  "license": "Apache-2.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run --passWithNoTests",
+    "check:size": "node scripts/check-bundle-size.mjs"
+  },
+  "dependencies": {
+    "@afterparty/engine": "workspace:*",
+    "@colyseus/sdk": "^0.18.10",
+    "howler": "^2.2.4",
+    "i18next": "^27.2.12",
+    "motion": "^15.0.2",
+    "perfect-freehand": "^1.2.3",
+    "phaser": "^4.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-i18next": "^18.0.3",
+    "react-router": "^8.5.4",
+    "roughjs": "^4.6.6",
+    "uqr": "^0.1.3",
+    "zustand": "^5.1.0",
+    "@afterparty/theme": "workspace:*",
+    "@afterparty/registry": "workspace:*",
+    "@afterparty/pack-schema": "workspace:*",
+    "@afterparty/sprites": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/howler": "^2.2.13",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "vite": "^8.4.3"
+  }
+}

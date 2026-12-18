@@ -1,0 +1,41 @@
+name: Bug report
+description: Something in Afterparty does not work as expected
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, what happened instead?
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where?
+      options:
+        [
+          Host screen,
+          Phone controller,
+          Studio,
+          Pack generation / ingest,
+          Server / deployment,
+          Other,
+        ]
+    validations:
+      required: true
+  - type: input
+    id: mode
+    attributes:
+      label: Game mode (if any)
+      placeholder: pop-quiz
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: On the host screen use "Report & feedback" then "Copy report + logs". Remove anything private.
+  - type: input
+    id: env
+    attributes:
+      label: Environment
+      description: Afterparty version or commit, browser and phone model, how it is hosted (laptop LAN, Docker).

@@ -1,0 +1,56 @@
+[
+  {
+    "id": "op-001",
+    "type": "opinion",
+    "conceptIds": [
+      "c-08"
+    ],
+    "difficulty": 2,
+    "bloom": "evaluate",
+    "slideRefs": [
+      12
+    ],
+    "evidence": [
+      {
+        "slide": 12,
+        "quote": "Trade-off: you give up a few overlapping gears, but you lose no useful range."
+      }
+    ],
+    "explanation": "The deck weighs a few lost overlapping gears against chain wear, noise and dropped chains.",
+    "origin": "ai",
+    "statement": "Giving up a few overlapping gears is worth it to avoid cross-chaining.",
+    "leftLabel": "Strongly disagree",
+    "rightLabel": "Strongly agree",
+    "discussionPrompt": "Would you keep every gear available or protect the chain? Why?"
+  },
+  {
+    "id": "op-002",
+    "type": "opinion",
+    "conceptIds": [
+      "c-07",
+      "c-03"
+    ],
+    "difficulty": 2,
+    "bloom": "evaluate",
+    "slideRefs": [
+      11,
+      3
+    ],
+    "evidence": [
+      {
+        "slide": 11,
+        "quote": "Aim for a cadence of about 70 to 90 rpm."
+      },
+      {
+        "slide": 3,
+        "quote": "Your legs work best at a steady pedalling speed."
+      }
+    ],
+    "explanation": "The deck advises shifting early to keep a steady cadence.",
+    "origin": "ai",
+    "statement": "Keeping a steady 70 to 90 rpm matters more than riding in the fastest gear you can push.",
+    "leftLabel": "Fastest gear",
+    "rightLabel": "Steady cadence",
+    "discussionPrompt": "Do you chase speed or a comfortable cadence? What happens to your legs on a long ride?"
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "title": "Label It",
+  "rules": "Labels on the slide are hidden. Put each label back in its numbered box.",
+  "taskOf": "Slide {{n}} of {{total}}",
+  "study": "Take a good look…",
+  "submitted": "{{count}} of {{total}} done",
+  "pickChip": "1. Tap a label",
+  "pickSlot": "2. Tap its number",
+  "submit": "Submit",
+  "submittedMe": "Submitted! Waiting for the others…",
+  "lookUp": "Study the slide on the big screen!",
+  "result": "{{right}} of {{total}} right",
+  "points": "+{{points}} points",
+  "allRight": "Perfect!",
+  "correctPerSlot": "{{count}} right",
+  "close": "Close"
+}

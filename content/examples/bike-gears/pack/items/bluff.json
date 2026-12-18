@@ -1,0 +1,284 @@
+[
+  {
+    "id": "bluff-001",
+    "type": "bluff",
+    "conceptIds": [
+      "c-02"
+    ],
+    "difficulty": 2,
+    "bloom": "remember",
+    "slideRefs": [
+      6
+    ],
+    "evidence": [
+      {
+        "slide": 6,
+        "quote": "Most road and mountain bikes have one to three."
+      }
+    ],
+    "explanation": "Most road and mountain bikes have one to three chainrings.",
+    "origin": "ai",
+    "prompt": "Most road and mountain bikes have one to ____ chainrings.",
+    "answer": "three",
+    "acceptedAnswers": [
+      "3"
+    ],
+    "aiDecoys": [
+      "two",
+      "four",
+      "five"
+    ]
+  },
+  {
+    "id": "bluff-002",
+    "type": "bluff",
+    "conceptIds": [
+      "c-04",
+      "c-06"
+    ],
+    "difficulty": 3,
+    "bloom": "apply",
+    "slideRefs": [
+      8
+    ],
+    "evidence": [
+      {
+        "slide": 8,
+        "visual": "Table row 50 teeth / 11 teeth: ratio 4.55, 9.55 metres per pedal turn"
+      }
+    ],
+    "explanation": "The 50 / 11 gear rolls 9.55 m per pedal turn.",
+    "origin": "ai",
+    "prompt": "The 50 / 11 gear rolls the bike ____ metres per pedal turn.",
+    "answer": "9.55",
+    "acceptedAnswers": [
+      "9.55 m"
+    ],
+    "aiDecoys": [
+      "7.80",
+      "11.20",
+      "8.35"
+    ]
+  },
+  {
+    "id": "bluff-003",
+    "type": "bluff",
+    "conceptIds": [
+      "c-04",
+      "c-06"
+    ],
+    "difficulty": 2,
+    "bloom": "apply",
+    "slideRefs": [
+      8
+    ],
+    "evidence": [
+      {
+        "slide": 8,
+        "visual": "Table row 50 teeth / 11 teeth: ratio 4.55"
+      }
+    ],
+    "explanation": "50 divided by 11 is about 4.55.",
+    "origin": "ai",
+    "prompt": "The gear ratio of a 50-tooth chainring and an 11-tooth cog is ____.",
+    "answer": "4.55",
+    "acceptedAnswers": [
+      "4.545",
+      "4.5",
+      "4,55"
+    ],
+    "aiDecoys": [
+      "3.85",
+      "5.20",
+      "6.10"
+    ]
+  },
+  {
+    "id": "bluff-004",
+    "type": "bluff",
+    "conceptIds": [
+      "c-08"
+    ],
+    "difficulty": 2,
+    "bloom": "remember",
+    "slideRefs": [
+      12
+    ],
+    "evidence": [
+      {
+        "slide": 12,
+        "quote": "It is noisier and can rub on the front derailleur."
+      }
+    ],
+    "explanation": "Cross-chaining is noisier and can rub on the front derailleur.",
+    "origin": "ai",
+    "prompt": "Cross-chaining is noisier and can rub on the ____.",
+    "answer": "front derailleur",
+    "acceptedAnswers": [
+      "derailleur",
+      "the front derailleur"
+    ],
+    "aiDecoys": [
+      "frame",
+      "rear wheel",
+      "chainstay"
+    ]
+  },
+  {
+    "id": "bluff-005",
+    "type": "bluff",
+    "conceptIds": [
+      "c-08"
+    ],
+    "difficulty": 2,
+    "bloom": "remember",
+    "slideRefs": [
+      12
+    ],
+    "evidence": [
+      {
+        "slide": 12,
+        "quote": "you lose no useful range"
+      }
+    ],
+    "explanation": "The deck says you give up some overlapping gears but lose no useful range.",
+    "origin": "ai",
+    "prompt": "If you avoid cross-chaining, you give up a few overlapping gears but lose no useful ____.",
+    "answer": "range",
+    "acceptedAnswers": [
+      "gear range"
+    ],
+    "aiDecoys": [
+      "speed",
+      "comfort",
+      "power"
+    ]
+  },
+  {
+    "id": "bluff-006",
+    "type": "bluff",
+    "conceptIds": [
+      "c-04",
+      "c-06"
+    ],
+    "difficulty": 2,
+    "bloom": "remember",
+    "slideRefs": [
+      8
+    ],
+    "evidence": [
+      {
+        "slide": 8,
+        "quote": "Easy cruising"
+      }
+    ],
+    "explanation": "The 34 / 17 gear is listed as easy cruising.",
+    "origin": "ai",
+    "prompt": "The 34 / 17 gear on the table is typically used for easy ____.",
+    "answer": "cruising",
+    "acceptedAnswers": [],
+    "aiDecoys": [
+      "climbing",
+      "sprinting",
+      "coasting"
+    ]
+  },
+  {
+    "id": "bluff-007",
+    "type": "bluff",
+    "conceptIds": [
+      "c-06",
+      "c-03",
+      "c-07"
+    ],
+    "difficulty": 2,
+    "bloom": "remember",
+    "slideRefs": [
+      9
+    ],
+    "evidence": [
+      {
+        "slide": 9,
+        "quote": "Speed at 80 rpm in three gears"
+      }
+    ],
+    "explanation": "The speed chart is calculated at 80 rpm.",
+    "origin": "ai",
+    "prompt": "The speed chart in the deck is calculated at a cadence of ____ rpm.",
+    "answer": "80",
+    "acceptedAnswers": [
+      "80 rpm",
+      "eighty"
+    ],
+    "aiDecoys": [
+      "60",
+      "90",
+      "100"
+    ]
+  },
+  {
+    "id": "bluff-008",
+    "type": "bluff",
+    "conceptIds": [
+      "c-04",
+      "c-06"
+    ],
+    "difficulty": 2,
+    "bloom": "apply",
+    "slideRefs": [
+      8
+    ],
+    "evidence": [
+      {
+        "slide": 8,
+        "visual": "Table row 34 teeth / 34 teeth: ratio 1.00, 2.10 metres per pedal turn"
+      }
+    ],
+    "explanation": "The 34 / 34 gear has ratio 1.00, so one pedal turn rolls 1.00 x 2.1 = 2.10 m.",
+    "origin": "ai",
+    "prompt": "In the easiest gear (34 / 34), one pedal turn rolls the bike ____ m.",
+    "answer": "2.10",
+    "acceptedAnswers": [
+      "2.1",
+      "2.1 m",
+      "2.10 m"
+    ],
+    "aiDecoys": [
+      "1.00",
+      "3.40",
+      "1.75"
+    ]
+  },
+  {
+    "id": "bluff-009",
+    "type": "bluff",
+    "conceptIds": [
+      "c-06"
+    ],
+    "difficulty": 2,
+    "bloom": "remember",
+    "slideRefs": [
+      9
+    ],
+    "evidence": [
+      {
+        "slide": 9,
+        "visual": "Bar chart: the 48 / 12 bar is labelled 40.3 km/h"
+      }
+    ],
+    "explanation": "At 80 rpm the 48 / 12 gear (ratio 4.00) gives 40.3 km/h.",
+    "origin": "ai",
+    "prompt": "At 80 rpm the 48 / 12 gear takes you to about ____ km/h.",
+    "answer": "40.3",
+    "acceptedAnswers": [
+      "40",
+      "40.3 km/h",
+      "40.32"
+    ],
+    "aiDecoys": [
+      "32.8",
+      "46.1",
+      "28.5"
+    ]
+  }
+]

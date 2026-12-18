@@ -1,0 +1,40 @@
+name: New game mode proposal
+description: Propose a game mode for the catalogue
+labels: [new-mode]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Read [docs/game-modes.md](../blob/main/docs/game-modes.md) first. A mode turns pack items into a round on the shared screen with phones as controllers. Do not reuse other products' names.
+  - type: input
+    id: name
+    attributes:
+      label: Working name
+    validations:
+      required: true
+  - type: textarea
+    id: pitch
+    attributes:
+      label: One-sentence pitch and how a round plays out
+    validations:
+      required: true
+  - type: textarea
+    id: items
+    attributes:
+      label: Which pack item types does it use?
+      description: Existing types (mcq, truefalse, ...) or a new one. A new type needs a pack-format change.
+  - type: textarea
+    id: room
+    attributes:
+      label: How does it work for 3 players and for 100?
+  - type: textarea
+    id: secrets
+    attributes:
+      label: What must stay hidden until the reveal?
+      description: Correct answers, other players' answers, drawing words, authors.
+  - type: checkboxes
+    id: build
+    attributes:
+      label: Contribution
+      options:
+        - label: I want to implement it myself (using the new-game-mode skill)

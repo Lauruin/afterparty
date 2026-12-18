@@ -1,0 +1,16 @@
+{
+  "title": "Wo stehst du?",
+  "rules": "Kein Richtig oder Falsch: Schieb den Regler auf deine Meinung. Dann reden wir darüber.",
+  "itemOf": "Aussage {{n}} von {{total}}",
+  "placed_one": "{{count}} von {{total}} platziert",
+  "placed_other": "{{count}} von {{total}} platziert",
+  "placeHint": "Wo stehst du? Nutze den Regler auf deinem Handy.",
+  "sliderLabel": "Deine Position",
+  "lock": "Festlegen",
+  "locked": "Festgelegt",
+  "average": "Durchschnitt im Raum",
+  "nobody": "Niemand hat sich platziert.",
+  "talk": "Lasst uns reden:",
+  "next": "Die Leitung macht mit Weiter (N) weiter.",
+  "lookUp": "Schau auf die große Leinwand!"
+}

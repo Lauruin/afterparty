@@ -1,0 +1,122 @@
+[
+  {
+    "id": "err-001",
+    "type": "spotError",
+    "conceptIds": [
+      "c-04",
+      "c-06"
+    ],
+    "difficulty": 2,
+    "bloom": "analyze",
+    "slideRefs": [
+      8
+    ],
+    "evidence": [
+      {
+        "slide": 8,
+        "quote": "Easiest, for steep hills"
+      }
+    ],
+    "explanation": "The 34 / 34 gear has the lowest ratio, so it is the easiest, not the hardest.",
+    "origin": "ai",
+    "slide": 8,
+    "targetBlockId": "p8-b11",
+    "original": "Easiest, for steep hills",
+    "altered": "Hardest, for steep hills",
+    "decoyBlockIds": [
+      "p8-b16",
+      "p8-b21",
+      "p8-b26"
+    ]
+  },
+  {
+    "id": "err-002",
+    "type": "spotError",
+    "conceptIds": [
+      "c-06"
+    ],
+    "difficulty": 3,
+    "bloom": "analyze",
+    "slideRefs": [
+      9
+    ],
+    "evidence": [
+      {
+        "slide": 9,
+        "visual": "Bar chart: the 48 / 12 bar is labelled 40.3 km/h"
+      }
+    ],
+    "explanation": "The 48 / 12 bar is the tallest, above 40 km/h, so 30.3 is wrong.",
+    "origin": "ai",
+    "slide": 9,
+    "targetBlockId": "p9-b3",
+    "original": "40.3",
+    "altered": "30.3",
+    "decoyBlockIds": [
+      "p9-b6",
+      "p9-b8",
+      "p9-b7"
+    ]
+  },
+  {
+    "id": "err-003",
+    "type": "spotError",
+    "conceptIds": [
+      "c-04",
+      "c-06"
+    ],
+    "difficulty": 3,
+    "bloom": "apply",
+    "slideRefs": [
+      8
+    ],
+    "evidence": [
+      {
+        "slide": 8,
+        "visual": "Table row 50 teeth / 11 teeth: ratio 4.55, 9.55 metres per pedal turn"
+      }
+    ],
+    "explanation": "50 / 11 is about 4.55; x 2.1 m is about 9.55 m per pedal turn. 6.55 is far too low for the hardest gear.",
+    "origin": "ai",
+    "slide": 8,
+    "targetBlockId": "p8-b25",
+    "original": "9.55",
+    "altered": "6.55",
+    "decoyBlockIds": [
+      "p8-b10",
+      "p8-b15",
+      "p8-b20",
+      "p8-b24"
+    ]
+  },
+  {
+    "id": "err-004",
+    "type": "spotError",
+    "conceptIds": [
+      "c-02"
+    ],
+    "difficulty": 2,
+    "bloom": "analyze",
+    "slideRefs": [
+      4
+    ],
+    "evidence": [
+      {
+        "slide": 4,
+        "visual": "Drivetrain diagram: the cassette is the set of rear cogs at the back wheel"
+      }
+    ],
+    "explanation": "The label points at the rear cogs, which form the cassette, not the chainring at the pedals.",
+    "origin": "ai",
+    "slide": 4,
+    "targetBlockId": "p4-b5",
+    "original": "Cassette",
+    "altered": "Chainring",
+    "decoyBlockIds": [
+      "p4-b3",
+      "p4-b4",
+      "p4-b6",
+      "p4-b2"
+    ]
+  }
+]

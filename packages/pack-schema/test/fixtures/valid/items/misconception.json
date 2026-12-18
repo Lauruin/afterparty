@@ -1,0 +1,21 @@
+[
+  {
+    "id": "mis-001",
+    "type": "misconception",
+    "conceptIds": ["c-02"],
+    "difficulty": 3,
+    "bloom": "understand",
+    "slideRefs": [2],
+    "evidence": [
+      {
+        "slide": 2,
+        "quote": "A smaller rear sprocket gives a higher gear ratio"
+      }
+    ],
+    "explanation": "Because the slide says so.",
+    "origin": "ai",
+    "prompt": "A smaller rear sprocket makes pedalling easier.",
+    "truth": "A smaller rear sprocket is a higher gear: harder to pedal, faster.",
+    "seeds": ["Smaller means easier.", "Smaller means slower.", "It only changes chain tension."]
+  }
+]

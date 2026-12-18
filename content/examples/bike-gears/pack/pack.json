@@ -1,0 +1,269 @@
+{
+  "schemaVersion": 1,
+  "meta": {
+    "slug": "bike-gears",
+    "title": "How bicycle gears work",
+    "language": "en",
+    "sourceFile": "deck.pdf",
+    "pdfSha256": "8c3f492a3f25a4072b4ce04f438824b4e39b41396c017bba562b94d210f2954a",
+    "createdAt": "2026-12-15T13:23:11.997Z",
+    "generator": {
+      "by": "claude-code",
+      "model": "claude-sonnet-5-5",
+      "guideVersion": 1
+    }
+  },
+  "concepts": [
+    {
+      "id": "c-01",
+      "name": "Why bicycles have gears",
+      "summary": "Legs work best at a steady pedalling speed; gears keep it steady on hills, flats and descents.",
+      "importance": 2,
+      "slides": [
+        3
+      ]
+    },
+    {
+      "id": "c-02",
+      "name": "Parts of the drivetrain",
+      "summary": "Chainring, crank, chain, cassette (rear cogs) and the two derailleurs.",
+      "importance": 2,
+      "slides": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "c-03",
+      "name": "Cadence",
+      "summary": "How fast you pedal, in crank revolutions per minute (rpm).",
+      "importance": 2,
+      "slides": [
+        5,
+        11
+      ]
+    },
+    {
+      "id": "c-04",
+      "name": "Gear ratio",
+      "summary": "Chainring teeth divided by cog teeth; says how far the wheel turns per pedal turn.",
+      "importance": 3,
+      "slides": [
+        5,
+        8,
+        13
+      ]
+    },
+    {
+      "id": "c-05",
+      "name": "Derailleurs and shifting",
+      "summary": "Shifter, cable and rear derailleur move the chain onto the next cog; the ratio changes.",
+      "importance": 2,
+      "slides": [
+        6,
+        7
+      ]
+    },
+    {
+      "id": "c-06",
+      "name": "Ratio, distance and speed",
+      "summary": "Metres per pedal turn and speed grow with the ratio (table and chart).",
+      "importance": 3,
+      "slides": [
+        8,
+        9
+      ]
+    },
+    {
+      "id": "c-07",
+      "name": "Choosing a gear on a hill",
+      "summary": "Shift early, aim for 70 to 90 rpm, ease off while shifting, use the middle cogs.",
+      "importance": 2,
+      "slides": [
+        11,
+        13
+      ]
+    },
+    {
+      "id": "c-08",
+      "name": "Avoiding cross-chaining",
+      "summary": "A steep chain angle wears the chain and is noisy; pair the small chainring with big cogs.",
+      "importance": 2,
+      "slides": [
+        6,
+        12,
+        13
+      ]
+    }
+  ],
+  "slides": [
+    {
+      "index": 1,
+      "kind": "title",
+      "title": "How bicycle gears work",
+      "include": false,
+      "conceptIds": []
+    },
+    {
+      "index": 2,
+      "kind": "agenda",
+      "title": "Agenda",
+      "include": false,
+      "conceptIds": []
+    },
+    {
+      "index": 3,
+      "kind": "text",
+      "title": "Why do bicycles have gears?",
+      "include": true,
+      "conceptIds": [
+        "c-01",
+        "c-03"
+      ]
+    },
+    {
+      "index": 4,
+      "kind": "diagram",
+      "title": "The drivetrain",
+      "include": true,
+      "conceptIds": [
+        "c-02"
+      ]
+    },
+    {
+      "index": 5,
+      "kind": "text",
+      "title": "Key terms (1)",
+      "include": true,
+      "conceptIds": [
+        "c-03",
+        "c-04",
+        "c-02"
+      ]
+    },
+    {
+      "index": 6,
+      "kind": "text",
+      "title": "Key terms (2)",
+      "include": true,
+      "conceptIds": [
+        "c-05",
+        "c-08",
+        "c-02"
+      ]
+    },
+    {
+      "index": 7,
+      "kind": "text",
+      "title": "Shifting to a bigger rear cog",
+      "include": true,
+      "conceptIds": [
+        "c-05"
+      ]
+    },
+    {
+      "index": 8,
+      "kind": "table",
+      "title": "Gear ratio: chainring teeth / cog teeth",
+      "include": true,
+      "conceptIds": [
+        "c-04",
+        "c-06"
+      ]
+    },
+    {
+      "index": 9,
+      "kind": "chart",
+      "title": "Speed at 80 rpm in three gears",
+      "include": true,
+      "conceptIds": [
+        "c-06"
+      ]
+    },
+    {
+      "index": 10,
+      "kind": "text",
+      "title": "Picking a gear on a hill",
+      "include": false,
+      "conceptIds": [
+        "c-07"
+      ]
+    },
+    {
+      "index": 11,
+      "kind": "text",
+      "title": "Picking a gear on a hill",
+      "include": true,
+      "conceptIds": [
+        "c-07",
+        "c-03"
+      ]
+    },
+    {
+      "index": 12,
+      "kind": "text",
+      "title": "Recommendation: avoid cross-chaining",
+      "include": true,
+      "conceptIds": [
+        "c-08"
+      ]
+    },
+    {
+      "index": 13,
+      "kind": "text",
+      "title": "Summary",
+      "include": true,
+      "conceptIds": [
+        "c-04",
+        "c-07",
+        "c-08"
+      ]
+    },
+    {
+      "index": 14,
+      "kind": "closing",
+      "title": "Questions?",
+      "include": false,
+      "conceptIds": []
+    }
+  ],
+  "directorHints": {
+    "deckSummary": "A 10-minute introduction to bicycle gears: why they exist, the drivetrain parts, cadence and gear ratio, how shifting works, how ratio sets distance and speed, and how to pick a gear and avoid cross-chaining.",
+    "audienceGuess": "Beginners and casual cyclists with no technical background",
+    "suggestedArc": [
+      {
+        "modeId": "pop-quiz",
+        "reason": "Warm-up on why gears exist and the key terms"
+      },
+      {
+        "modeId": "label-it",
+        "reason": "Slide 4 is a clear labelled drivetrain diagram (single item: one round)"
+      },
+      {
+        "modeId": "put-in-order",
+        "reason": "Slide 7 is a five-step shifting process (single item: one round)"
+      },
+      {
+        "modeId": "dont-say-it",
+        "reason": "15 terms of mostly concrete bike parts are easy to explain and draw"
+      },
+      {
+        "modeId": "spot-the-mistake",
+        "reason": "Slides 8 and 9 have numbers that can be altered"
+      },
+      {
+        "modeId": "fake-out",
+        "reason": "Surprising numbers from the table"
+      },
+      {
+        "modeId": "confidently-wrong",
+        "reason": "Why-questions on each concept"
+      },
+      {
+        "modeId": "where-do-you-stand",
+        "reason": "Cross-chaining trade-off to end on a debate"
+      }
+    ]
+  }
+}

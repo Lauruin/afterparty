@@ -1,0 +1,17 @@
+{
+  "title": "Spot the Mistake",
+  "rules": "One of the marked boxes on the slide was changed. Which one is wrong?",
+  "taskOf": "Slide {{n}} of {{total}}",
+  "question": "Which marked box is wrong?",
+  "picked": "{{count}} of {{total}} picked",
+  "lookUp": "Find the mistake on the big screen!",
+  "locked": "Locked in",
+  "correct": "You found it!",
+  "wrong": "Not that one",
+  "noAnswer": "No answer",
+  "points": "+{{points}} points",
+  "itWas": "It was {{letter}}. Correct: “{{original}}”",
+  "close": "Close",
+  "firedShield": "Your shield kept the streak",
+  "firedDouble": "Double points!"
+}

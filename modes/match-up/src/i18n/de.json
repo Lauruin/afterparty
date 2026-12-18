@@ -1,0 +1,15 @@
+{
+  "title": "Zuordnen",
+  "rules": "Verbinde jeden Begriff mit seinem Gegenstück. Jedes richtige Paar zählt.",
+  "itemOf": "Runde {{n}} von {{total}}",
+  "submitted_one": "{{count}} von {{total}} fertig",
+  "submitted_other": "{{count}} von {{total}} fertig",
+  "hint": "Tippe links einen Begriff, dann rechts sein Gegenstück. Nochmal tippen zum Lösen.",
+  "submit": "Fertig",
+  "locked": "Eingeloggt",
+  "waiting": "Warte auf die anderen …",
+  "result": "{{correct}} von {{total}} Paaren richtig",
+  "points": "+{{points}} Punkte",
+  "correctCount": "{{count}} richtig",
+  "lookUp": "Schau auf die große Leinwand!"
+}

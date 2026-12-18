@@ -1,0 +1,34 @@
+[
+  {
+    "id": "ord-001",
+    "type": "ordering",
+    "conceptIds": [
+      "c-05"
+    ],
+    "difficulty": 2,
+    "bloom": "understand",
+    "slideRefs": [
+      7
+    ],
+    "evidence": [
+      {
+        "slide": 7,
+        "quote": "You press the shifter, which changes the cable tension."
+      },
+      {
+        "slide": 7,
+        "quote": "The ratio is now lower: pedalling is easier, speed per turn is lower."
+      }
+    ],
+    "explanation": "Shifting starts at the shifter, moves the derailleur, then lifts the chain; the ratio ends up lower.",
+    "origin": "ai",
+    "prompt": "Put the steps of shifting to a bigger rear cog in order.",
+    "steps": [
+      "You press the shifter, changing cable tension",
+      "The rear derailleur moves under the next bigger cog",
+      "The chain is pushed against the bigger cog",
+      "Teeth and ramps lift the chain onto the cog",
+      "The ratio is now lower: pedalling is easier"
+    ]
+  }
+]

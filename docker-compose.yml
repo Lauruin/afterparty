@@ -1,0 +1,51 @@
+# Afterparty behind Caddy. Copy .env.example to .env and edit, then: docker compose up -d   (pulls the published image; add --build to build from source)
+# Domain with HTTPS: SITE_ADDRESS=party.example.com PUBLIC_URL=https://party.example.com
+# LAN only:          CADDYFILE=./Caddyfile.lan PUBLIC_URL=http://192.168.1.20
+services:
+  afterparty:
+    image: ghcr.io/lauruin/afterparty:latest
+    build:
+      context: .
+      args:
+        WITH_LIBREOFFICE: ${WITH_LIBREOFFICE:-0}
+    restart: unless-stopped
+    environment:
+      PUBLIC_URL: ${PUBLIC_URL:?set PUBLIC_URL to the address phones open}
+      # Behind a proxy the Studio is only reachable with this password (HTTP Basic, any user name).
+      STUDIO_PASSWORD: ${STUDIO_PASSWORD:?set STUDIO_PASSWORD, the Studio is locked without it}
+      LOG_LEVEL: ${LOG_LEVEL:-info}
+      # Caddy reaches the app over the compose network: believe its X-Forwarded-For (rate limits
+      # per real client). Safe because port 2567 is only exposed to that network, never published.
+      TRUST_PROXY: ${TRUST_PROXY:-private}
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      LLAMA_SERVER_PATH: ${LLAMA_SERVER_PATH:-}
+      SOFFICE_PATH: ${SOFFICE_PATH:-}
+    volumes:
+      - content:/data/content
+      - models:/data/models
+    expose:
+      - "2567"
+
+  caddy:
+    image: caddy:2
+    restart: unless-stopped
+    depends_on:
+      afterparty:
+        condition: service_healthy
+    environment:
+      SITE_ADDRESS: ${SITE_ADDRESS:-localhost}
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    volumes:
+      - ${CADDYFILE:-./Caddyfile}:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+
+volumes:
+  content:
+  models:
+  caddy_data:
+  caddy_config:

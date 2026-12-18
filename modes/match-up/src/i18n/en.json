@@ -1,0 +1,15 @@
+{
+  "title": "Match Up",
+  "rules": "Connect each term with its partner. Every correct pair counts.",
+  "itemOf": "Set {{n}} of {{total}}",
+  "submitted_one": "{{count}} of {{total}} done",
+  "submitted_other": "{{count}} of {{total}} done",
+  "hint": "Tap a term on the left, then its partner on the right. Tap again to undo.",
+  "submit": "Done",
+  "locked": "Locked in",
+  "waiting": "Waiting for the others…",
+  "result": "{{correct}} of {{total}} pairs right",
+  "points": "+{{points}} points",
+  "correctCount": "{{count}} got it",
+  "lookUp": "Look at the big screen!"
+}

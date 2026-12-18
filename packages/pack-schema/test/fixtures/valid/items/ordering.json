@@ -1,0 +1,20 @@
+[
+  {
+    "id": "ord-001",
+    "type": "ordering",
+    "conceptIds": ["c-01"],
+    "difficulty": 2,
+    "bloom": "understand",
+    "slideRefs": [2],
+    "evidence": [
+      {
+        "slide": 2,
+        "quote": "The chain pulls the cassette"
+      }
+    ],
+    "explanation": "Because the slide says so.",
+    "origin": "ai",
+    "prompt": "Order the power flow.",
+    "steps": ["Pedalling", "Chainring turns", "Chain pulls", "Wheel turns"]
+  }
+]

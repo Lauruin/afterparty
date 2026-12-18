@@ -1,0 +1,25 @@
+**/node_modules
+**/dist
+.git
+.cache
+# .claude/skills and docs/question-writing-guide.md are read by the generator at runtime
+.claude/*
+!.claude/skills
+.devcontainer
+.playwright-browsers
+coverage
+playtest-output
+test-results
+playwright-report
+*.log
+.env
+.env.*
+# presenter data lives in a volume, never in the image
+content/inbox
+content/packs
+content/sessions
+content/accounts.json*
+plan
+map
+# local AI models (T7.10): GBs, downloaded at runtime into MODELS_DIR
+models

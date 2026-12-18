@@ -1,0 +1,17 @@
+# LAN variant: no domain. Plain HTTP on port 80 for phones on the same Wi-Fi, plus HTTPS on 443
+# with Caddy's own local CA (browsers warn until the CA root is trusted; Wake Lock needs HTTPS).
+# Use with CADDYFILE=./Caddyfile.lan and PUBLIC_URL=http://<laptop LAN IP>.
+# The Studio sends the Studio password and, for cloud generation, your API key: it only runs
+# over HTTPS, so /studio on port 80 redirects to port 443.
+:80 {
+	encode zstd gzip
+	@studio path /studio /studio/*
+	redir @studio https://{host}{uri} 308
+	reverse_proxy afterparty:2567
+}
+
+:443 {
+	tls internal
+	encode zstd gzip
+	reverse_proxy afterparty:2567
+}

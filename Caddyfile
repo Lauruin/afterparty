@@ -1,0 +1,7 @@
+# Public site with automatic HTTPS (Let's Encrypt). Set SITE_ADDRESS to your domain, e.g.
+# SITE_ADDRESS=party.example.com in .env. DNS must point at this machine, ports 80 and 443 open.
+# WebSocket upgrades (Colyseus at /matchmake and the room sockets) pass through reverse_proxy as is.
+{$SITE_ADDRESS} {
+	encode zstd gzip
+	reverse_proxy afterparty:2567
+}

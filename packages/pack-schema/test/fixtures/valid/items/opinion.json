@@ -1,0 +1,22 @@
+[
+  {
+    "id": "op-001",
+    "type": "opinion",
+    "conceptIds": ["c-02"],
+    "difficulty": 3,
+    "bloom": "understand",
+    "slideRefs": [2],
+    "evidence": [
+      {
+        "slide": 2,
+        "quote": "A smaller rear sprocket gives a higher gear ratio"
+      }
+    ],
+    "explanation": "Because the slide says so.",
+    "origin": "ai",
+    "statement": "More gears are always better.",
+    "leftLabel": "Disagree",
+    "rightLabel": "Agree",
+    "discussionPrompt": "When would fewer gears be an advantage?"
+  }
+]

@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "sourceFile": "bike-gears.pdf",
+  "pdfSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "pageCount": 4,
+  "createdAt": "2026-01-01T00:00:00Z",
+  "deckPalette": ["#1b4965", "#fca311"],
+  "pages": [
+    {
+      "index": 1,
+      "width": 1280,
+      "height": 720,
+      "image": "slides/001.png",
+      "imageSmall": "slides/001.webp",
+      "hasTextLayer": true,
+      "dupOf": null,
+      "text": "Bicycle gears",
+      "blocks": [
+        {
+          "id": "p1-b1",
+          "text": "Bicycle gears",
+          "bbox": [0.1, 0.4, 0.8, 0.1],
+          "fontSize": 0.03
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "width": 1280,
+      "height": 720,
+      "image": "slides/002.png",
+      "imageSmall": "slides/002.webp",
+      "hasTextLayer": true,
+      "dupOf": null,
+      "text": "How gears work\nA smaller rear sprocket gives a higher gear ratio\nPedalling turns the chainring\nThe chain pulls the cassette",
+      "blocks": [
+        {
+          "id": "p2-b1",
+          "text": "How gears work",
+          "bbox": [0.1, 0.05, 0.8, 0.1],
+          "fontSize": 0.03
+        },
+        {
+          "id": "p2-b2",
+          "text": "A smaller rear sprocket gives a higher gear ratio",
+          "bbox": [0.1, 0.25, 0.8, 0.1],
+          "fontSize": 0.03
+        },
+        {
+          "id": "p2-b3",
+          "text": "Pedalling turns the chainring",
+          "bbox": [0.1, 0.45, 0.8, 0.1],
+          "fontSize": 0.03
+        },
+        {
+          "id": "p2-b4",
+          "text": "The chain pulls the cassette",
+          "bbox": [0.1, 0.6, 0.8, 0.1],
+          "fontSize": 0.03
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "width": 1280,
+      "height": 720,
+      "image": "slides/003.png",
+      "imageSmall": "slides/003.webp",
+      "hasTextLayer": true,
+      "dupOf": null,
+      "text": "Chainring\nCassette\nDerailleur\nChain\nCrank\nRear wheel\nGear ratio = front teeth / rear teeth",
+      "blocks": [
+        {
+          "id": "p3-b1",
+          "text": "Chainring",
+          "bbox": [0.05, 0.1, 0.15, 0.06],
+          "fontSize": 0.03
+        },
+        {
+          "id": "p3-b2",
+          "text": "Cassette",
+          "bbox": [0.7, 0.1, 0.15, 0.06],
+          "fontSize": 0.03
+        },
+        {
+          "id": "p3-b3",
+          "text": "Derailleur",
+          "bbox": [0.7, 0.3, 0.15, 0.06],
+          "fontSize": 0.03
+        },
+        {
+          "id": "p3-b4",
+          "text": "Chain",
+          "bbox": [0.4, 0.5, 0.15, 0.06],
+          "fontSize": 0.03
+        },
+        {
+          "id": "p3-b5",
+          "text": "Crank",
+          "bbox": [0.05, 0.3, 0.15, 0.06],
+          "fontSize": 0.03
+        },
+        {
+          "id": "p3-b6",
+          "text": "Rear wheel",
+          "bbox": [0.7, 0.7, 0.15, 0.06],
+          "fontSize": 0.03
+        },
+        {
+          "id": "p3-b7",
+          "text": "Gear ratio = front teeth / rear teeth",
+          "bbox": [0.1, 0.88, 0.6, 0.06],
+          "fontSize": 0.03
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "width": 1280,
+      "height": 720,
+      "image": "slides/004.png",
+      "imageSmall": "slides/004.webp",
+      "hasTextLayer": false,
+      "dupOf": null,
+      "text": "",
+      "blocks": []
+    }
+  ]
+}

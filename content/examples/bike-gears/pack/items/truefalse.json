@@ -1,0 +1,270 @@
+[
+  {
+    "id": "tf-001",
+    "type": "truefalse",
+    "conceptIds": [
+      "c-01"
+    ],
+    "difficulty": 1,
+    "bloom": "remember",
+    "slideRefs": [
+      3
+    ],
+    "evidence": [
+      {
+        "slide": 3,
+        "quote": "A high gear is harder to pedal and gives more speed per pedal turn."
+      }
+    ],
+    "explanation": "A high gear needs more effort but gives more speed per pedal turn.",
+    "origin": "ai",
+    "statement": "A high gear is harder to pedal but gives more speed per pedal turn.",
+    "isTrue": true
+  },
+  {
+    "id": "tf-002",
+    "type": "truefalse",
+    "conceptIds": [
+      "c-04"
+    ],
+    "difficulty": 2,
+    "bloom": "understand",
+    "slideRefs": [
+      5
+    ],
+    "evidence": [
+      {
+        "slide": 5,
+        "quote": "Chainring teeth divided by cog teeth."
+      }
+    ],
+    "explanation": "The ratio is chainring teeth divided by cog teeth, not the other way round.",
+    "origin": "ai",
+    "statement": "The gear ratio is cog teeth divided by chainring teeth.",
+    "isTrue": false
+  },
+  {
+    "id": "tf-003",
+    "type": "truefalse",
+    "conceptIds": [
+      "c-03"
+    ],
+    "difficulty": 1,
+    "bloom": "remember",
+    "slideRefs": [
+      5
+    ],
+    "evidence": [
+      {
+        "slide": 5,
+        "quote": "How fast you pedal, in crank revolutions per minute (rpm)."
+      }
+    ],
+    "explanation": "Cadence is how fast you pedal, in crank revolutions per minute.",
+    "origin": "ai",
+    "statement": "Cadence is measured in crank revolutions per minute.",
+    "isTrue": true
+  },
+  {
+    "id": "tf-004",
+    "type": "truefalse",
+    "conceptIds": [
+      "c-02"
+    ],
+    "difficulty": 1,
+    "bloom": "remember",
+    "slideRefs": [
+      5
+    ],
+    "evidence": [
+      {
+        "slide": 5,
+        "quote": "The rear cogs together form the cassette."
+      }
+    ],
+    "explanation": "The cassette is the set of rear cogs, not chainrings at the front.",
+    "origin": "ai",
+    "statement": "The cassette is the set of chainrings at the front of the bike.",
+    "isTrue": false
+  },
+  {
+    "id": "tf-005",
+    "type": "truefalse",
+    "conceptIds": [
+      "c-05",
+      "c-04"
+    ],
+    "difficulty": 2,
+    "bloom": "understand",
+    "slideRefs": [
+      13
+    ],
+    "evidence": [
+      {
+        "slide": 13,
+        "quote": "A bigger rear cog gives a lower ratio"
+      }
+    ],
+    "explanation": "More teeth on the cog lowers chainring/cog, so the ratio drops.",
+    "origin": "ai",
+    "statement": "A bigger rear cog gives a lower gear ratio.",
+    "isTrue": true
+  },
+  {
+    "id": "tf-006",
+    "type": "truefalse",
+    "conceptIds": [
+      "c-04",
+      "c-06"
+    ],
+    "difficulty": 2,
+    "bloom": "understand",
+    "slideRefs": [
+      9
+    ],
+    "evidence": [
+      {
+        "slide": 9,
+        "quote": "50 / 20 ratio 2.50"
+      }
+    ],
+    "explanation": "The 50 / 20 gear gives 25.2 km/h and the 48 / 12 gear gives 40.3 km/h.",
+    "origin": "ai",
+    "statement": "On the chart, the 50 / 20 gear is faster than the 48 / 12 gear.",
+    "isTrue": false
+  },
+  {
+    "id": "tf-007",
+    "type": "truefalse",
+    "conceptIds": [
+      "c-07"
+    ],
+    "difficulty": 1,
+    "bloom": "remember",
+    "slideRefs": [
+      11
+    ],
+    "evidence": [
+      {
+        "slide": 11,
+        "quote": "Shift down to an easier gear before the hill starts."
+      }
+    ],
+    "explanation": "The deck says to shift down before the hill starts.",
+    "origin": "ai",
+    "statement": "You should shift to an easier gear before a hill starts.",
+    "isTrue": true
+  },
+  {
+    "id": "tf-008",
+    "type": "truefalse",
+    "conceptIds": [
+      "c-08"
+    ],
+    "difficulty": 2,
+    "bloom": "understand",
+    "slideRefs": [
+      12
+    ],
+    "evidence": [
+      {
+        "slide": 12,
+        "quote": "It is noisier and can rub on the front derailleur."
+      }
+    ],
+    "explanation": "Cross-chaining is noisier and can rub on the front derailleur.",
+    "origin": "ai",
+    "statement": "Cross-chaining makes the chain run more quietly.",
+    "isTrue": false
+  },
+  {
+    "id": "tf-009",
+    "type": "truefalse",
+    "conceptIds": [
+      "c-04"
+    ],
+    "difficulty": 2,
+    "bloom": "apply",
+    "slideRefs": [
+      13
+    ],
+    "evidence": [
+      {
+        "slide": 13,
+        "quote": "Gear ratio = chainring teeth / cog teeth."
+      }
+    ],
+    "explanation": "36 / 18 = 2.00, so the statement is true.",
+    "origin": "ai",
+    "statement": "A 36-tooth chainring on an 18-tooth cog gives a gear ratio of 2.00.",
+    "isTrue": true
+  },
+  {
+    "id": "tf-010",
+    "type": "truefalse",
+    "conceptIds": [
+      "c-04",
+      "c-06"
+    ],
+    "difficulty": 3,
+    "bloom": "apply",
+    "slideRefs": [
+      8
+    ],
+    "evidence": [
+      {
+        "slide": 8,
+        "quote": "one pedal turn rolls 2.50 x 2.1 = 5.25 m"
+      }
+    ],
+    "explanation": "Distance per pedal turn is ratio x 2.1 m: 3.00 x 2.1 = 6.30 m, not 3.00 m.",
+    "origin": "ai",
+    "statement": "With a ratio of 3.00 and a 2.1 m wheel, one pedal turn rolls the bike 3.00 m.",
+    "isTrue": false
+  },
+  {
+    "id": "tf-011",
+    "type": "truefalse",
+    "conceptIds": [
+      "c-06",
+      "c-04"
+    ],
+    "difficulty": 2,
+    "bloom": "analyze",
+    "slideRefs": [
+      9
+    ],
+    "evidence": [
+      {
+        "slide": 9,
+        "quote": "Speed = cadence x ratio x 2.1 m x 60 / 1000"
+      }
+    ],
+    "explanation": "Speed is proportional to the ratio, so ratio 3.00 is faster than ratio 1.50 at the same cadence.",
+    "origin": "ai",
+    "statement": "At the same cadence, a gear with ratio 3.00 and one with ratio 1.50 give the same speed.",
+    "isTrue": false
+  },
+  {
+    "id": "tf-012",
+    "type": "truefalse",
+    "conceptIds": [
+      "c-04"
+    ],
+    "difficulty": 3,
+    "bloom": "apply",
+    "slideRefs": [
+      13
+    ],
+    "evidence": [
+      {
+        "slide": 13,
+        "quote": "Gear ratio = chainring teeth / cog teeth."
+      }
+    ],
+    "explanation": "52 / 13 = 4.00 and 46 / 23 = 2.00, so 52 / 13 is the higher ratio.",
+    "origin": "ai",
+    "statement": "A 52-tooth chainring on a 13-tooth cog gives a higher ratio than 46 teeth on 23.",
+    "isTrue": true
+  }
+]

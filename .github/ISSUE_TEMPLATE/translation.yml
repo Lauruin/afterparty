@@ -1,0 +1,31 @@
+name: Translation
+description: Add a language or fix a translation
+labels: [translation]
+body:
+  - type: input
+    id: language
+    attributes:
+      label: Language
+      description: English and German exist (UI and generated content).
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Type
+      options: [New language, Wrong or unclear text, Missing text (shows a key like mode.x.y)]
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Where and what
+      description: Screen, mode, the current text and your suggestion. UI strings live in apps/web/src/i18n/ and modes/<id>/src/i18n/.
+    validations:
+      required: true
+  - type: checkboxes
+    id: build
+    attributes:
+      label: Contribution
+      options:
+        - label: I can open a pull request with the translation

@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "meta": {
+    "slug": "valid",
+    "title": "Bicycle gears",
+    "language": "en",
+    "sourceFile": "bike-gears.pdf",
+    "pdfSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "createdAt": "2026-01-02T00:00:00Z",
+    "generator": {
+      "by": "claude-code",
+      "guideVersion": 1
+    }
+  },
+  "concepts": [
+    {
+      "id": "c-01",
+      "name": "Drivetrain",
+      "summary": "Chainring, chain and cassette move the bike.",
+      "importance": 3,
+      "slides": [2, 3]
+    },
+    {
+      "id": "c-02",
+      "name": "Gear ratio",
+      "summary": "Front teeth divided by rear teeth.",
+      "importance": 2,
+      "slides": [2, 3]
+    },
+    {
+      "id": "c-03",
+      "name": "Overview",
+      "summary": "The picture of the whole bike.",
+      "importance": 1,
+      "slides": [4]
+    }
+  ],
+  "slides": [
+    {
+      "index": 1,
+      "kind": "title",
+      "title": "Bicycle gears",
+      "include": false,
+      "conceptIds": []
+    },
+    {
+      "index": 2,
+      "kind": "text",
+      "title": "How gears work",
+      "include": true,
+      "conceptIds": ["c-01", "c-02"]
+    },
+    {
+      "index": 3,
+      "kind": "diagram",
+      "include": true,
+      "conceptIds": ["c-01", "c-02"]
+    },
+    {
+      "index": 4,
+      "kind": "image",
+      "include": true,
+      "conceptIds": ["c-03"]
+    }
+  ],
+  "directorHints": {
+    "deckSummary": "A short deck about how bicycle gears work.",
+    "suggestedArc": [
+      {
+        "modeId": "popquiz",
+        "reason": "warm up"
+      },
+      {
+        "modeId": "bluff",
+        "reason": "surprising facts"
+      },
+      {
+        "modeId": "label",
+        "reason": "diagram on slide 3"
+      }
+    ]
+  }
+}

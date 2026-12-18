@@ -1,0 +1,43 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      # pnpm version comes from "packageManager" in package.json
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - name: Lint, typecheck, unit tests
+        run: pnpm check
+      - name: Build
+        run: pnpm build
+      - name: Install Chromium for the playtest
+        run: pnpm exec playwright install --with-deps chromium
+      - name: Playtest on the example pack
+        run: pnpm playtest --out playtest-output/ci
+      - name: Upload playtest screenshots
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playtest-screenshots
+          path: playtest-output/
+          if-no-files-found: ignore
+          retention-days: 14

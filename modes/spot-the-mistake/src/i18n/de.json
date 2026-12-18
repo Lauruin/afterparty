@@ -1,0 +1,17 @@
+{
+  "title": "Finde den Fehler",
+  "rules": "Eines der markierten Felder auf der Folie wurde verändert. Welches ist falsch?",
+  "taskOf": "Folie {{n}} von {{total}}",
+  "question": "Welches markierte Feld ist falsch?",
+  "picked": "{{count}} von {{total}} haben gewählt",
+  "lookUp": "Finde den Fehler auf dem großen Bildschirm!",
+  "locked": "Eingeloggt",
+  "correct": "Gefunden!",
+  "wrong": "Das war es nicht",
+  "noAnswer": "Keine Antwort",
+  "points": "+{{points}} Punkte",
+  "itWas": "Es war {{letter}}. Richtig: „{{original}}“",
+  "close": "Schließen",
+  "firedShield": "Dein Schild hat die Serie gerettet",
+  "firedDouble": "Doppelte Punkte!"
+}

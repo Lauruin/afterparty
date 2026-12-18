@@ -1,0 +1,8 @@
+FROM docker:27-dind
+
+RUN apk add --no-cache bash iptables ip6tables bind-tools curl jq iproute2 dnsmasq ipset
+
+COPY firewall-common.sh init-dind-firewall.sh dind-entrypoint.sh /usr/local/bin/
+RUN chmod 0755 /usr/local/bin/firewall-common.sh /usr/local/bin/init-dind-firewall.sh /usr/local/bin/dind-entrypoint.sh
+
+ENTRYPOINT ["dind-entrypoint.sh"]

@@ -1,0 +1,26 @@
+# Afterparty, one container, no build, no clone needed.
+#
+#   curl -fsSLO https://raw.githubusercontent.com/Lauruin/afterparty/main/compose.quickstart.yml
+#   PUBLIC_URL=http://<your-LAN-IP>:2567 STUDIO_PASSWORD=<pick-one> docker compose -f compose.quickstart.yml up -d
+#
+# Then open http://localhost:2567/studio (any user name, the password above).
+# For HTTPS with a domain (Caddy) use docker-compose.yml from the repo instead, see docs/deploy.md.
+services:
+  afterparty:
+    image: ghcr.io/lauruin/afterparty:latest
+    restart: unless-stopped
+    ports:
+      - "2567:2567"
+    environment:
+      # Address phones open (shown in the QR code), e.g. http://192.168.1.20:2567
+      PUBLIC_URL: ${PUBLIC_URL:?set PUBLIC_URL to http://<your-LAN-IP>:2567}
+      STUDIO_PASSWORD: ${STUDIO_PASSWORD:?set STUDIO_PASSWORD, the Studio is locked without it}
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+    volumes:
+      - content:/data/content
+      - models:/data/models
+
+volumes:
+  content:
+  models:

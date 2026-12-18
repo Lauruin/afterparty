@@ -1,0 +1,8 @@
+packages:
+  - apps/*
+  - packages/*
+  - modes/*
+allowBuilds:
+  esbuild: true
+  msgpackr-extract: true
+  tesseract.js: false

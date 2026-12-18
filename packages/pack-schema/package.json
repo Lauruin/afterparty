@@ -1,0 +1,20 @@
+{
+  "name": "@afterparty/pack-schema",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./slide-range": "./src/slide-range.ts",
+    "./slug": "./src/slug.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "emit-schema": "tsx scripts/emit-json-schema.ts",
+    "test": "vitest run --passWithNoTests"
+  },
+  "dependencies": {
+    "zod": "^4.6.7"
+  },
+  "license": "Apache-2.0"
+}

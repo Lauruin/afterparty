@@ -1,0 +1,23 @@
+[
+  {
+    "id": "term-001",
+    "type": "term",
+    "conceptIds": ["c-01"],
+    "difficulty": 2,
+    "bloom": "understand",
+    "slideRefs": [3],
+    "evidence": [
+      {
+        "slide": 3,
+        "visual": "Labelled drivetrain"
+      }
+    ],
+    "explanation": "Because the slide says so.",
+    "origin": "ai",
+    "word": "Derailleur",
+    "acceptedAnswers": ["Rear derailleur"],
+    "taboo": ["gear", "shift", "chain"],
+    "drawability": 2,
+    "hint": "Shifts the chain"
+  }
+]

@@ -1,0 +1,10 @@
+Afterparty
+Copyright 2026 The Afterparty authors
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Third-party material shipped in this repository:
+- Patrick Hand font (SIL Open Font License 1.1), see assets/CREDITS.md and
+  assets/third-party/patrick-hand/OFL.txt.
+- Npm dependencies keep their own licenses (all permissive, audited in
+  plan/license-audit.md).

@@ -1,0 +1,38 @@
+{
+  "name": "agentic-base",
+  "dockerComposeFile": "docker-compose.yml",
+  "service": "dev",
+  "workspaceFolder": "/workspace",
+  "shutdownAction": "stopCompose",
+  "remoteUser": "node",
+  "updateRemoteUserUID": true,
+  "hostRequirements": { "cpus": 2, "memory": "3gb" },
+  "remoteEnv": {
+    "ANTHROPIC_FOUNDRY_API_KEY": "${localEnv:claudeFRESH_foundrykey}",
+    // TODO: check token scope. gh prefers GH_TOKEN over `gh auth login`.
+    // "GH_TOKEN": "${localEnv:OPENCODE_GITLAB_TOKEN}",
+    "ANTHROPIC_API_KEY": "${localEnv:ANTHROPIC_API_KEY}",
+    "CLOUD_ML_REGION": "${localEnv:CLOUD_ML_REGION}",
+    "NODE_OPTIONS": "--max-old-space-size=4096",
+    "HISTFILE": "/commandhistory/.bash_history",
+    "CLAUDE_CONFIG_DIR": "/home/node/.claude",
+    "CLAUDE_CODE_USE_FOUNDRY": "1",
+    "ANTHROPIC_FOUNDRY_BASE_URL": "https://schulungen-resource.services.ai.azure.com/anthropic",
+    "ANTHROPIC_DEFAULT_OPUS_MODEL": "claude-opus-5-5",
+    "ANTHROPIC_DEFAULT_SONNET_MODEL": "claude-sonnet-5-5",
+    "ANTHROPIC_DEFAULT_HAIKU_MODEL": "claude-haiku-4-5",
+    "CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS": "1"
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": ["anthropic.claude-code"]
+    }
+  },
+  "features": {
+    "ghcr.io/devcontainers/features/github-cli:1": {}
+  },
+  // Comment out or edit the pieces below: install-skills.sh = third-party skills,
+  // the two `claude plugin` commands = skill-creator.
+  "postCreateCommand": "sudo /usr/local/bin/container-setup.sh && /workspace/.devcontainer/install-skills.sh && (claude plugin marketplace add anthropics/claude-plugins-official || true) && (claude plugin install skill-creator@claude-plugins-official --scope user || true)",
+  "postStartCommand": "sudo /usr/local/bin/container-setup.sh"
+}

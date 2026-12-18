@@ -1,0 +1,110 @@
+[
+  {
+    "id": "mat-001",
+    "type": "matching",
+    "conceptIds": [
+      "c-03",
+      "c-04",
+      "c-05",
+      "c-08",
+      "c-02"
+    ],
+    "difficulty": 2,
+    "bloom": "understand",
+    "slideRefs": [
+      5,
+      6
+    ],
+    "evidence": [
+      {
+        "slide": 5,
+        "quote": "How fast you pedal, in crank revolutions per minute (rpm)."
+      },
+      {
+        "slide": 6,
+        "quote": "Running the chain at a steep sideways angle"
+      },
+      {
+        "slide": 6,
+        "quote": "The mechanism that moves the chain from one cog or chainring to the next."
+      }
+    ],
+    "explanation": "Each term is defined on the key-terms slides.",
+    "origin": "ai",
+    "prompt": "Match each term with its definition.",
+    "pairs": [
+      {
+        "left": "Cadence",
+        "right": "Crank turns per minute"
+      },
+      {
+        "left": "Gear ratio",
+        "right": "Chainring teeth / cog teeth"
+      },
+      {
+        "left": "Cassette",
+        "right": "All rear cogs together"
+      },
+      {
+        "left": "Derailleur",
+        "right": "Changes cogs or chainrings"
+      },
+      {
+        "left": "Cross-chaining",
+        "right": "Chain at a steep sideways angle"
+      }
+    ]
+  },
+  {
+    "id": "mat-002",
+    "type": "matching",
+    "conceptIds": [
+      "c-04",
+      "c-06"
+    ],
+    "difficulty": 2,
+    "bloom": "apply",
+    "slideRefs": [
+      8
+    ],
+    "evidence": [
+      {
+        "slide": 8,
+        "quote": "Easiest, for steep hills"
+      },
+      {
+        "slide": 8,
+        "quote": "Hardest, for descents"
+      },
+      {
+        "slide": 8,
+        "quote": "Easy cruising"
+      },
+      {
+        "slide": 8,
+        "quote": "Flat road"
+      }
+    ],
+    "explanation": "The table gives each chainring/cog pair a typical use, from easiest to hardest.",
+    "origin": "ai",
+    "prompt": "Match each gear combination with its typical use.",
+    "pairs": [
+      {
+        "left": "34 teeth / 34 teeth",
+        "right": "Easiest, for steep hills"
+      },
+      {
+        "left": "34 teeth / 17 teeth",
+        "right": "Easy cruising"
+      },
+      {
+        "left": "50 teeth / 20 teeth",
+        "right": "Flat road"
+      },
+      {
+        "left": "50 teeth / 11 teeth",
+        "right": "Hardest, for descents"
+      }
+    ]
+  }
+]

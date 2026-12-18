@@ -1,0 +1,494 @@
+[
+  {
+    "id": "term-001",
+    "type": "term",
+    "conceptIds": [
+      "c-03"
+    ],
+    "difficulty": 1,
+    "bloom": "remember",
+    "slideRefs": [
+      5
+    ],
+    "evidence": [
+      {
+        "slide": 5,
+        "quote": "How fast you pedal, in crank revolutions per minute (rpm)."
+      }
+    ],
+    "explanation": "How fast you pedal, in crank revolutions per minute.",
+    "origin": "ai",
+    "word": "Cadence",
+    "acceptedAnswers": [
+      "cadence"
+    ],
+    "taboo": [
+      "pedal",
+      "rpm",
+      "revolutions",
+      "speed",
+      "minute"
+    ],
+    "drawability": 1
+  },
+  {
+    "id": "term-002",
+    "type": "term",
+    "conceptIds": [
+      "c-04"
+    ],
+    "difficulty": 1,
+    "bloom": "remember",
+    "slideRefs": [
+      5
+    ],
+    "evidence": [
+      {
+        "slide": 5,
+        "quote": "Chainring teeth divided by cog teeth."
+      }
+    ],
+    "explanation": "Chainring teeth divided by cog teeth.",
+    "origin": "ai",
+    "word": "Gear ratio",
+    "acceptedAnswers": [
+      "ratio",
+      "gear ratios",
+      "the ratio"
+    ],
+    "taboo": [
+      "teeth",
+      "chainring",
+      "cog",
+      "divided",
+      "wheel"
+    ],
+    "drawability": 1
+  },
+  {
+    "id": "term-003",
+    "type": "term",
+    "conceptIds": [
+      "c-02"
+    ],
+    "difficulty": 1,
+    "bloom": "remember",
+    "slideRefs": [
+      6
+    ],
+    "evidence": [
+      {
+        "slide": 6,
+        "quote": "A toothed wheel on the crank at the front."
+      }
+    ],
+    "explanation": "A toothed wheel on the crank at the front.",
+    "origin": "ai",
+    "word": "Chainring",
+    "acceptedAnswers": [
+      "chain ring",
+      "chainrings"
+    ],
+    "taboo": [
+      "front",
+      "teeth",
+      "crank",
+      "pedals",
+      "cassette"
+    ],
+    "drawability": 3
+  },
+  {
+    "id": "term-004",
+    "type": "term",
+    "conceptIds": [
+      "c-02"
+    ],
+    "difficulty": 1,
+    "bloom": "remember",
+    "slideRefs": [
+      5
+    ],
+    "evidence": [
+      {
+        "slide": 5,
+        "quote": "The rear cogs together form the cassette."
+      }
+    ],
+    "explanation": "The rear cogs together form the cassette.",
+    "origin": "ai",
+    "word": "Cassette",
+    "acceptedAnswers": [
+      "cassettes"
+    ],
+    "taboo": [
+      "rear",
+      "cogs",
+      "back",
+      "sprockets",
+      "gears"
+    ],
+    "drawability": 3
+  },
+  {
+    "id": "term-005",
+    "type": "term",
+    "conceptIds": [
+      "c-02"
+    ],
+    "difficulty": 1,
+    "bloom": "remember",
+    "slideRefs": [
+      5
+    ],
+    "evidence": [
+      {
+        "slide": 5,
+        "quote": "A toothed wheel that the chain runs on."
+      }
+    ],
+    "explanation": "A toothed wheel that the chain runs on.",
+    "origin": "ai",
+    "word": "Cog",
+    "acceptedAnswers": [
+      "cogs",
+      "sprocket",
+      "sprockets"
+    ],
+    "taboo": [
+      "teeth",
+      "rear",
+      "chain",
+      "wheel",
+      "cassette"
+    ],
+    "drawability": 3
+  },
+  {
+    "id": "term-006",
+    "type": "term",
+    "conceptIds": [
+      "c-05"
+    ],
+    "difficulty": 1,
+    "bloom": "remember",
+    "slideRefs": [
+      6
+    ],
+    "evidence": [
+      {
+        "slide": 6,
+        "quote": "The mechanism that moves the chain from one cog or chainring to the next."
+      }
+    ],
+    "explanation": "The mechanism that moves the chain between cogs or chainrings.",
+    "origin": "ai",
+    "word": "Derailleur",
+    "acceptedAnswers": [
+      "derailleurs",
+      "derailer",
+      "deraileur",
+      "front derailleur",
+      "rear derailleur"
+    ],
+    "taboo": [
+      "shift",
+      "chain",
+      "gear",
+      "mechanism",
+      "cog"
+    ],
+    "drawability": 2
+  },
+  {
+    "id": "term-007",
+    "type": "term",
+    "conceptIds": [
+      "c-02"
+    ],
+    "difficulty": 1,
+    "bloom": "remember",
+    "slideRefs": [
+      5
+    ],
+    "evidence": [
+      {
+        "slide": 7,
+        "quote": "The chain is pushed against the side of the bigger cog."
+      }
+    ],
+    "explanation": "The chain runs on the toothed wheels of the drivetrain.",
+    "origin": "ai",
+    "word": "Chain",
+    "acceptedAnswers": [
+      "the chain"
+    ],
+    "taboo": [
+      "cog",
+      "teeth",
+      "pedal",
+      "chainring",
+      "cassette"
+    ],
+    "drawability": 3
+  },
+  {
+    "id": "term-008",
+    "type": "term",
+    "conceptIds": [
+      "c-02"
+    ],
+    "difficulty": 1,
+    "bloom": "remember",
+    "slideRefs": [
+      6
+    ],
+    "evidence": [
+      {
+        "slide": 6,
+        "quote": "A toothed wheel on the crank at the front."
+      }
+    ],
+    "explanation": "The chainring sits on the crank.",
+    "origin": "ai",
+    "word": "Crank",
+    "acceptedAnswers": [
+      "cranks"
+    ],
+    "taboo": [
+      "pedal",
+      "chainring",
+      "turn",
+      "rpm",
+      "cadence"
+    ],
+    "drawability": 3
+  },
+  {
+    "id": "term-009",
+    "type": "term",
+    "conceptIds": [
+      "c-08"
+    ],
+    "difficulty": 1,
+    "bloom": "remember",
+    "slideRefs": [
+      6
+    ],
+    "evidence": [
+      {
+        "slide": 6,
+        "quote": "Running the chain at a steep sideways angle"
+      }
+    ],
+    "explanation": "Running the chain at a steep sideways angle.",
+    "origin": "ai",
+    "word": "Cross-chaining",
+    "acceptedAnswers": [
+      "cross chaining",
+      "crosschaining",
+      "cross-chain"
+    ],
+    "taboo": [
+      "angle",
+      "sideways",
+      "wear",
+      "noisy",
+      "big"
+    ],
+    "drawability": 1
+  },
+  {
+    "id": "term-010",
+    "type": "term",
+    "conceptIds": [
+      "c-05"
+    ],
+    "difficulty": 1,
+    "bloom": "remember",
+    "slideRefs": [
+      7
+    ],
+    "evidence": [
+      {
+        "slide": 7,
+        "quote": "You press the shifter, which changes the cable tension."
+      }
+    ],
+    "explanation": "You press the shifter, which changes the cable tension.",
+    "origin": "ai",
+    "word": "Shifter",
+    "acceptedAnswers": [
+      "shifters"
+    ],
+    "taboo": [
+      "cable",
+      "tension",
+      "press",
+      "gear",
+      "derailleur"
+    ],
+    "drawability": 2
+  },
+  {
+    "id": "term-011",
+    "type": "term",
+    "conceptIds": [
+      "c-02"
+    ],
+    "difficulty": 1,
+    "bloom": "remember",
+    "slideRefs": [
+      4
+    ],
+    "evidence": [
+      {
+        "slide": 4,
+        "quote": "The drivetrain"
+      }
+    ],
+    "explanation": "The slide shows the drivetrain: chainring, chain, cassette, crank and derailleurs.",
+    "origin": "ai",
+    "word": "Drivetrain",
+    "acceptedAnswers": [
+      "drive train",
+      "the drivetrain"
+    ],
+    "taboo": [
+      "chain",
+      "pedals",
+      "wheel",
+      "gears",
+      "cassette"
+    ],
+    "drawability": 2
+  },
+  {
+    "id": "term-012",
+    "type": "term",
+    "conceptIds": [
+      "c-01"
+    ],
+    "difficulty": 1,
+    "bloom": "remember",
+    "slideRefs": [
+      3
+    ],
+    "evidence": [
+      {
+        "slide": 3,
+        "quote": "A high gear is harder to pedal and gives more speed per pedal turn."
+      }
+    ],
+    "explanation": "A high gear is harder to pedal and gives more speed per pedal turn.",
+    "origin": "ai",
+    "word": "High gear",
+    "acceptedAnswers": [
+      "high gears"
+    ],
+    "taboo": [
+      "hard",
+      "speed",
+      "pedal",
+      "ratio",
+      "fast"
+    ],
+    "drawability": 2
+  },
+  {
+    "id": "term-013",
+    "type": "term",
+    "conceptIds": [
+      "c-06"
+    ],
+    "difficulty": 1,
+    "bloom": "remember",
+    "slideRefs": [
+      8
+    ],
+    "evidence": [
+      {
+        "slide": 8,
+        "quote": "Wheel circumference 2.1 m."
+      }
+    ],
+    "explanation": "The deck uses a wheel circumference of 2.1 m.",
+    "origin": "ai",
+    "word": "Wheel circumference",
+    "acceptedAnswers": [
+      "circumference"
+    ],
+    "taboo": [
+      "metres",
+      "distance",
+      "around",
+      "roll",
+      "2.1"
+    ],
+    "drawability": 2
+  },
+  {
+    "id": "term-014",
+    "type": "term",
+    "conceptIds": [
+      "c-05"
+    ],
+    "difficulty": 1,
+    "bloom": "remember",
+    "slideRefs": [
+      7
+    ],
+    "evidence": [
+      {
+        "slide": 7,
+        "quote": "You press the shifter, which changes the cable tension."
+      }
+    ],
+    "explanation": "The hardest gear is meant for descents.",
+    "origin": "ai",
+    "word": "Cable",
+    "acceptedAnswers": [
+      "cables"
+    ],
+    "taboo": [
+      "shifter",
+      "tension",
+      "derailleur",
+      "wire",
+      "pull"
+    ],
+    "drawability": 2
+  },
+  {
+    "id": "term-015",
+    "type": "term",
+    "conceptIds": [
+      "c-04"
+    ],
+    "difficulty": 1,
+    "bloom": "remember",
+    "slideRefs": [
+      5
+    ],
+    "evidence": [
+      {
+        "slide": 5,
+        "quote": "Chainring teeth divided by cog teeth."
+      }
+    ],
+    "explanation": "Teeth counts of the chainring and the cog give the gear ratio.",
+    "origin": "ai",
+    "word": "Teeth",
+    "acceptedAnswers": [
+      "tooth"
+    ],
+    "taboo": [
+      "gear",
+      "cog",
+      "chainring",
+      "chain",
+      "count"
+    ],
+    "drawability": 3
+  }
+]

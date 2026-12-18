@@ -1,0 +1,43 @@
+.cache/
+.ansible/
+node_modules/
+.devcontainer/.env
+.playwright-browsers/
+
+# build output
+dist/
+coverage/
+*.tsbuildinfo
+.vite/
+
+# env
+.env
+.env.*
+!.env.example
+
+# local AI models and llama-server builds (T7.10, MODELS_DIR)
+models/
+
+# content (presenter data stays local)
+content/inbox/*
+!content/inbox/.gitkeep
+!content/inbox/README.md
+content/packs/*
+!content/packs/.gitkeep
+content/sessions/*
+!content/sessions/.gitkeep
+content/sprites/
+# saved external engines (T7.14): may hold API keys, never commit
+content/engines.json
+# player accounts (T7.15): password hashes, never commit
+content/accounts.json*
+content/.accounts.json.*
+
+# test output
+playtest-output/
+test-results/
+playwright-report/
+
+# logs / OS
+*.log
+.DS_Store

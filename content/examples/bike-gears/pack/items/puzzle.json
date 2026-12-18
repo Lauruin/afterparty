@@ -1,0 +1,48 @@
+[
+  {
+    "id": "puz-001",
+    "type": "puzzle",
+    "conceptIds": [
+      "c-02"
+    ],
+    "difficulty": 2,
+    "bloom": "remember",
+    "slideRefs": [
+      4
+    ],
+    "evidence": [
+      {
+        "slide": 4,
+        "visual": "Drivetrain diagram"
+      }
+    ],
+    "explanation": "The drivetrain diagram shows chainring, chain, cassette, crank and derailleurs.",
+    "origin": "ai",
+    "slide": 4,
+    "cols": 3,
+    "rows": 2
+  },
+  {
+    "id": "puz-002",
+    "type": "puzzle",
+    "conceptIds": [
+      "c-06"
+    ],
+    "difficulty": 2,
+    "bloom": "understand",
+    "slideRefs": [
+      9
+    ],
+    "evidence": [
+      {
+        "slide": 9,
+        "visual": "Bar chart of speed at 80 rpm in three gears"
+      }
+    ],
+    "explanation": "The chart shows speed rising with the ratio.",
+    "origin": "ai",
+    "slide": 9,
+    "cols": 3,
+    "rows": 2
+  }
+]

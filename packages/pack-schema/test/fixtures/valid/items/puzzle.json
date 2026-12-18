@@ -1,0 +1,21 @@
+[
+  {
+    "id": "puz-001",
+    "type": "puzzle",
+    "conceptIds": ["c-03"],
+    "difficulty": 2,
+    "bloom": "understand",
+    "slideRefs": [4],
+    "evidence": [
+      {
+        "slide": 4,
+        "visual": "Photo of a bike"
+      }
+    ],
+    "explanation": "Because the slide says so.",
+    "origin": "ai",
+    "slide": 4,
+    "cols": 3,
+    "rows": 2
+  }
+]

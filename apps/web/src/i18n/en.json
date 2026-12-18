@@ -1,0 +1,1341 @@
+{
+  "common": {
+    "loading": "Loading…",
+    "language": "Language",
+    "back": "Back",
+    "retry": "Try again",
+    "appName": "Afterparty"
+  },
+  "join": {
+    "title": "Join the party",
+    "codeLabel": "Room code",
+    "codePlaceholder": "ABCD",
+    "nameLabel": "Your name",
+    "namePlaceholder": "Name",
+    "button": "Join",
+    "subtitle": "Type the code from the big screen."
+  },
+  "play": {
+    "nameTitle": "What's your name?",
+    "joining": "Joining…",
+    "reconnecting": "Connection lost, reconnecting…",
+    "timeLeft_one": "{{count}} second left",
+    "timeLeft_other": "{{count}} seconds left",
+    "kicked": "You were removed from this game.",
+    "errorTitle": "Could not join",
+    "errorLocked": "This room is locked.",
+    "errorNotFound": "Room not found. Check the code.",
+    "errorName": "Please choose another name.",
+    "errorOther": "Something went wrong ({{message}}).",
+    "youreIn": "You're in!",
+    "waitForHost": "Waiting for the host to start…",
+    "reroll": "New look",
+    "getReady": "Get ready!",
+    "roundOf": "Round {{n}} of {{total}}",
+    "roundPoints": "+{{points}} this round",
+    "quickRecap": "Quick recap: {{name}}",
+    "rank": "You are #{{rank}} of {{total}}",
+    "finalRank": "You finished #{{rank}}!",
+    "thanks": "Thanks for playing!",
+    "paused": "Paused",
+    "planning": "Planning the session…",
+    "lateJoin": "You'll join in with the next question.",
+    "score": "Score",
+    "lookUp": "Look at the big screen!",
+    "map": {
+      "next": "Next up"
+    }
+  },
+  "host": {
+    "noSecret": "This screen needs the host key. Start the session from Studio on this computer.",
+    "connecting": "Connecting…",
+    "joinAt": "Join at",
+    "code": "Code",
+    "players_one": "{{count}} player",
+    "players_other": "{{count}} players",
+    "waitingForPlayers": "Waiting for players…",
+    "begin": "Begin",
+    "lock": "Lock room",
+    "unlock": "Unlock room",
+    "locked": "Room locked",
+    "loopbackWarning": "Only localhost is available: phones cannot join. Set PUBLIC_URL or connect to a network.",
+    "planning": "Planning the session…",
+    "roundOf": "Round {{n}} of {{total}}",
+    "quickRecap": "Quick recap",
+    "recapSlide": "Slide {{n}}",
+    "roundResults": "Round results",
+    "finalResults": "Final results",
+    "playAgain": "Play again",
+    "pause": "Pause",
+    "resume": "Resume",
+    "next": "Next",
+    "skipRound": "Skip round",
+    "soundOn": "Sound on",
+    "soundOff": "Sound off",
+    "paused": "Paused",
+    "modeMissing": "This mode cannot be shown here.",
+    "noPoints": "No points this round",
+    "joinTitle": "Join on your phone",
+    "category": {
+      "speed": "Speed round",
+      "slide": "Slide round",
+      "social": "Social round",
+      "creative": "Creative round",
+      "coop": "Team round",
+      "breather": "Breather"
+    },
+    "map": {
+      "title": "The road so far",
+      "next": "Next: {{mode}}",
+      "done": "finished"
+    },
+    "voiceOn": "Voice on",
+    "voiceOff": "Voice off",
+    "voiceVolume": "Voice volume",
+    "levelShort": "Lv {{level}}",
+    "pace": {
+      "value": "Time {{value}}",
+      "more": "More time",
+      "less": "Less time",
+      "hint": "Time limits {{value}}: more time for everyone, or less. Keys + and −.",
+      "hintTouch": "Time limits {{value}}: more time for everyone, or less."
+    }
+  },
+  "sprites": {
+    "title": "Sprites",
+    "back": "Studio",
+    "packs": "Sprite packs",
+    "packActions": "Pack actions",
+    "new": "New",
+    "rename": "Rename",
+    "duplicate": "Duplicate",
+    "delete": "Delete",
+    "deleteAsk": "Delete “{{name}}”? This cannot be undone.",
+    "deleteYes": "Delete",
+    "cancel": "Cancel",
+    "noPacks": "No sprite packs yet. Press New to draw your first one.",
+    "noSelection": "Select or create a sprite pack to start drawing.",
+    "meta_one": "{{size}} px, {{count}} frame",
+    "meta_other": "{{size}} px, {{count}} frames",
+    "copyName": "{{name}} copy",
+    "canvas": "Drawing canvas",
+    "fps": "{{fps}} fps",
+    "fpsLabel": "Animation speed in frames per second",
+    "retry": "Retry",
+    "status": {
+      "saved": "Saved",
+      "saving": "Saving…",
+      "pending": "Saving…",
+      "error": "Error, retrying"
+    },
+    "draft": {
+      "found": "Unsaved changes from an earlier session were found for this pack.",
+      "restore": "Restore",
+      "discard": "Discard"
+    },
+    "dialog": {
+      "newTitle": "New sprite pack",
+      "renameTitle": "Rename sprite pack",
+      "newConfirm": "Create",
+      "renameConfirm": "Rename",
+      "name": "Name",
+      "namePlaceholder": "e.g. Robot",
+      "defaultName": "My sprites",
+      "size": "Size in pixels",
+      "sizeNote": "The size is fixed once the pack is created. 32 is a good start."
+    },
+    "tools": {
+      "title": "Drawing tools",
+      "pencil": "Pencil",
+      "eraser": "Eraser",
+      "fill": "Fill",
+      "picker": "Pick colour",
+      "line": "Line",
+      "rect": "Rectangle",
+      "rectFilled": "Filled rectangles",
+      "brush": "Brush size {{n}}",
+      "mirror": "Mirror: draw symmetrically",
+      "grid": "Show grid",
+      "onion": "Onion skin: show the previous frame",
+      "swap": "Swap colours"
+    },
+    "actions": {
+      "title": "Frame actions",
+      "undo": "Undo",
+      "redo": "Redo",
+      "flip": "Flip left to right",
+      "shiftLeft": "Move left",
+      "shiftRight": "Move right",
+      "shiftUp": "Move up",
+      "shiftDown": "Move down",
+      "clear": "Clear frame"
+    },
+    "palette": {
+      "title": "Colours",
+      "primary": "Colour 1 (left click)",
+      "secondary": "Colour 2 (right click)",
+      "custom": "Pick a custom colour",
+      "recent": "Recent",
+      "hint": "Click: colour 1. Right click or Shift+click: colour 2."
+    },
+    "anim": {
+      "title": "Animations",
+      "idle": "Idle",
+      "walk": "Walk",
+      "cheer": "Cheer",
+      "fall": "Fall",
+      "idleHint": "Idle: standing around, used when nothing else fits.",
+      "walkHint": "Walk: moving across the map.",
+      "cheerHint": "Cheer: a correct answer or a win.",
+      "fallHint": "Fall: a wrong answer or being knocked out.",
+      "required": "Required.",
+      "add": "Add the {{name}} animation",
+      "remove": "Remove this animation"
+    },
+    "frames": {
+      "title": "Frames",
+      "frame": "Frame {{n}}",
+      "add": "Add blank frame",
+      "duplicate": "Duplicate frame",
+      "moveLeft": "Move frame left",
+      "moveRight": "Move frame right",
+      "delete": "Delete frame",
+      "full": "Up to {{max}} frames per animation"
+    },
+    "preview": {
+      "title": "Preview",
+      "play": "Play",
+      "pause": "Pause (shows the selected frame)",
+      "big": "Preview at {{n}}×",
+      "small": "Preview at 1× on {{bg}}",
+      "frame": "Frame {{n}} of {{total}}",
+      "background": "Preview background",
+      "bg": {
+        "checker": "Transparent",
+        "paper": "Paper",
+        "dark": "Dark"
+      },
+      "ring": "Player colour ring",
+      "ringColor": "Ring colour",
+      "note": "In the game the ring shows each player's colour under the sprite."
+    }
+  },
+  "theme": {
+    "names": {
+      "scribble": "Hand-drawn",
+      "clean": "Clean",
+      "neon": "Neon"
+    },
+    "descriptions": {
+      "scribble": "playful sketch look on warm paper",
+      "clean": "flat and modern, very readable on projectors",
+      "neon": "dark with fine glowing lines, for dimmed rooms"
+    }
+  },
+  "studio": {
+    "title": "Studio",
+    "optionsPage": {
+      "intro": {
+        "ai": "Afterparty is local-first: everything on this page is optional, and nothing leaves this computer unless you connect an online model. An online model receives the slide images of the deck it works on.",
+        "voice": "Choose how questions are read aloud, per language.",
+        "players": "Players who signed in on their phones. You can remove accounts here."
+      }
+    },
+    "optionsAi": {
+      "local": {
+        "title": "Local (on this computer)",
+        "intro": "Runs on your own machine: free, private and offline once downloaded.",
+        "managed": "Built-in model",
+        "status": {
+          "ready": "Ready: {{model}} is downloaded and the runtime is installed.",
+          "noActive": "No model selected yet.",
+          "notInstalled": "{{model}} is selected but not downloaded yet.",
+          "noBinary": "{{model}} is selected, but the runtime is not installed yet."
+        },
+        "checking": "Checking the built-in model …",
+        "unknown": "Status unknown: the server did not answer.",
+        "runtime": {
+          "stopped": "The model server is stopped and starts when a generation begins.",
+          "starting": "The model server is starting.",
+          "ready": "The model server is running.",
+          "failed": "The model server failed to start. Open the manager for details."
+        },
+        "manage": "Manage local models",
+        "servers": "Local servers:",
+        "serversHint": "Ollama, LM Studio, llama.cpp or any OpenAI-compatible address are added on the same page.",
+        "serversLink": "Add a local server"
+      },
+      "online": {
+        "title": "Online (API)",
+        "intro": "Connect a hosted model with your own API key. The slide images are sent to that provider.",
+        "presets": "Provider"
+      },
+      "preset": {
+        "anthropic": "Anthropic (Claude)",
+        "openai": "OpenAI",
+        "openrouter": "OpenRouter",
+        "gemini": "Google Gemini",
+        "mistral": "Mistral",
+        "groq": "Groq",
+        "custom": "Other OpenAI-compatible"
+      },
+      "form": {
+        "url": "Base URL",
+        "model": "Model",
+        "modelPlaceholder": "model name from your provider",
+        "modelOptional": "leave empty for the default",
+        "visionHint": "Type the name of a model that can read images (vision). Questions are made from slide images, a text-only model will not work.",
+        "anthropicModelHint": "Optional. Leave empty to use the server's default Claude model.",
+        "anthropicKeyHint": "Anthropic keys start with sk-ant-.",
+        "anthropicKeyShape": "This does not look like an Anthropic key (it should start with sk-ant-). You can still save it.",
+        "keyOptional": "Needed by hosted providers; stays empty for servers without a key.",
+        "remember": "Remember on this device",
+        "privacy": "Stored in this browser on this device only: do not use it on a shared computer. The key is sent to the Afterparty server only when a generation starts, and the server does not save it. Without this box, the key is gone when you leave the page.",
+        "save": "Save",
+        "saved": "Saved. New packs start with this model."
+      },
+      "problem": {
+        "key": "Enter an API key (at least 8 characters).",
+        "url": "Enter a valid address starting with http:// or https://.",
+        "model": "Enter a model name (letters, digits and . _ : / @ + - only)."
+      },
+      "test": {
+        "label": "Connection test result",
+        "button": "Test connection",
+        "busy": "Testing …",
+        "failed": "The test could not run. Is the Afterparty server reachable?",
+        "auth": "The provider refused the key. Check that it is correct and allowed to use this model.",
+        "unreachable": "Could not reach this address. Check the URL and your internet connection.",
+        "reachable": "Connected.",
+        "models_one": "The provider lists {{count}} model.",
+        "models_other": "The provider lists {{count}} models.",
+        "noModels": "No model list received. Type the model name yourself.",
+        "pickModel": "Type a vision-capable model above and test again to check text and images.",
+        "textFailed": "The model did not answer a text request. Check the model name.",
+        "textOk": "The model answers (in {{seconds}} s).",
+        "imageYes": "The model can read images.",
+        "imageUnsure": "The model answered an image request, but not correctly. It may be too weak for slides.",
+        "imageNo": "The model refused images. Pick a vision-capable model.",
+        "imageError": "The image test failed, so image support is unknown."
+      },
+      "default": {
+        "title": "Default for new packs",
+        "intro": "The Generate page starts with this model. You can still change it there for a single pack.",
+        "choice": {
+          "managed": "Local: built-in model",
+          "ollama": "Local: server",
+          "anthropic": "Online: Anthropic",
+          "openai": "Online: OpenAI-compatible"
+        },
+        "engine": "A saved local server is selected",
+        "engineChoice": "Local server: {{name}}"
+      },
+      "ready": {
+        "ready": "Ready to use.",
+        "keyMissing": "API key missing.",
+        "urlInvalid": "The address is not valid.",
+        "modelMissing": "Model name missing.",
+        "engineMissing": "The saved server is gone. Pick another model.",
+        "localChecking": "Checking the built-in model …",
+        "noActive": "No local model selected yet.",
+        "notInstalled": "The selected local model is not downloaded yet.",
+        "noBinary": "The local runtime is not installed yet."
+      }
+    },
+    "nav": {
+      "label": "Studio menu",
+      "home": "Home"
+    },
+    "menu": {
+      "categories": {
+        "create": {
+          "label": "Create",
+          "hint": "Make a new quiz game from a deck or bring one in."
+        },
+        "play": {
+          "label": "Play",
+          "hint": "Start a game with a pack you made, or look at past sessions."
+        },
+        "options": {
+          "label": "Options",
+          "hint": "AI models, read aloud, player accounts and characters."
+        }
+      },
+      "items": {
+        "generate": {
+          "label": "Generate from a deck",
+          "hint": "Upload slides and let an AI model write the quiz."
+        },
+        "import": {
+          "label": "Import from another agent",
+          "hint": "Let Claude, Codex or opencode write the pack, then import it."
+        },
+        "start": {
+          "label": "Start a game",
+          "hint": "Pick a pack, set it up and open the host screen."
+        },
+        "history": {
+          "label": "Past sessions",
+          "hint": "Reports of the games you already played."
+        },
+        "ai": {
+          "label": "AI models",
+          "hint": "Local first, or connect an online model via API."
+        },
+        "voice": {
+          "label": "Read aloud",
+          "hint": "Let the host screen read questions aloud."
+        },
+        "players": {
+          "label": "Player accounts",
+          "hint": "Names and accounts of regular players."
+        },
+        "characters": {
+          "label": "Characters",
+          "hint": "Draw and choose the player sprites."
+        },
+        "review": {
+          "label": "Review items",
+          "hint": "Look at every question, switch some off or fix a text."
+        }
+      }
+    },
+    "home": {
+      "heading": "Studio",
+      "intro": "Create a quiz, play it with your room, and adjust the options."
+    },
+    "playPage": {
+      "newPack": "New pack",
+      "empty": "No packs yet. Create your first one:",
+      "historyIntro": "Open the report of a game you already played."
+    },
+    "forbidden": "Studio is only available on the computer running the server.",
+    "packs": "Packs",
+    "noPacks": "No packs yet. Put a PDF into content/inbox and run the generate-pack skill.",
+    "itemCount": "{{count}} items",
+    "setup": "Session setup",
+    "auto": "Auto",
+    "autoHint": "The director picks modes and questions for you.",
+    "manual": "Choose rounds",
+    "manualHint": "Pick modes in order; questions are filled in automatically.",
+    "duration": "Duration (minutes)",
+    "timeScale": "Time per answer",
+    "qte": "Timing mini-game in Boss Battle",
+    "phoneText": "Show answer texts on phones",
+    "addRound": "Add",
+    "remove": "Remove",
+    "noRounds": "No rounds yet.",
+    "start": "Start session",
+    "starting": "Starting…",
+    "startError": "Could not start: {{message}}",
+    "started": "Session {{code}} is ready. The host screen opened in a new tab.",
+    "openHost": "Open host screen",
+    "joinUrl": "Players join at {{url}}",
+    "notEnough": "not enough items",
+    "time": {
+      "modeNote": "Slide modes (Label It, Spot the Mistake) automatically get about 1.6× this time, Put in Order and Piece Together about 1.3×, every other mode a little extra.",
+      "fast": {
+        "label": "Fast",
+        "hint": "Hard: for groups who know the content well"
+      },
+      "normal": {
+        "label": "Normal",
+        "hint": "Balanced for most groups"
+      },
+      "relaxed": {
+        "label": "Relaxed",
+        "hint": "Easier: first-timers, long questions"
+      },
+      "veryRelaxed": {
+        "label": "Very relaxed",
+        "hint": "Easiest: reading aloud, accessibility, mixed languages"
+      }
+    },
+    "slides": "Only ask about these slides",
+    "slidesOf": "(deck has {{count}} slides)",
+    "slidesPlaceholder": "e.g. 1-5, 8, 10-12 (empty = all)",
+    "slidesHint": "Leave empty to use the whole deck.",
+    "slidesInvalid": "Use numbers and ranges like 1-5, 8 within the deck.",
+    "heading": "Set up a quiz session",
+    "intro": "Pick a pack, choose how to play, then start. The host screen opens in a new tab.",
+    "slideCount_one": "{{count}} slide",
+    "slideCount_other": "{{count}} slides",
+    "options": "Game options",
+    "characters": "Characters",
+    "charactersStick": "Stick figures (default)",
+    "charactersNone": "No sprite packs yet.",
+    "charactersDraw": "Draw sprites",
+    "look": "Look",
+    "lookHint": "For the big screen, the phones and the remote. This page shows a preview.",
+    "summaryAuto": "Auto · {{min}} min",
+    "summaryManual_one": "{{count}} round",
+    "summaryManual_other": "{{count}} rounds",
+    "pastTitle": "Past sessions",
+    "pastEmpty": "No saved sessions yet. They appear here after a session ends.",
+    "pastOpen": "Open report",
+    "pastLoadError": "Could not load the report.",
+    "pastSummary": "{{players}} players · {{rounds}} rounds",
+    "showMap": "Show the session map between rounds",
+    "powerUps": "Power-ups: coins and a shop between rounds",
+    "allIn": "All-in wagers in a final pop-quiz round",
+    "bets": "High Stakes bets before player-vs-player rounds",
+    "adapt": "Quick recap after a weak round, and swap in a matching question",
+    "tts": {
+      "title": "Read aloud",
+      "intro": "The host screen can read round intros and questions aloud. Switch it on in the host header. The text always stays on screen. Settings are saved in this browser.",
+      "modesHint": "Questions are read in the modes that show a question text. Picture modes (Label It, Spot the Mistake, Piece Together) and secret-word modes (Sketch It, Don't Say It) read only the round intro: there is no question text, or the word must stay secret.",
+      "serverUrl": "Natural voice server (optional)",
+      "serverHint": "Address of a local OpenAI-compatible TTS server, e.g. Qwen3-TTS. Empty = robot voice only. See docs/tts.md.",
+      "urlInvalid": "Enter a web address starting with http:// or https://.",
+      "model": "Server model",
+      "modelHint": "{lang} is replaced by en or de, e.g. tts-1-{lang}.",
+      "language": {
+        "en": "English",
+        "de": "German"
+      },
+      "robotVoice": "Robot voice",
+      "serverVoice": "Server voice",
+      "automatic": "Automatic",
+      "testRobot": "Test robot",
+      "testServer": "Test server",
+      "sample": "Hello! This is the Afterparty voice.",
+      "testOk": "Played. If you heard nothing, check the volume and the host header switch.",
+      "error": {
+        "unconfigured": "No server address set.",
+        "network": "The server is not reachable. Is it running, and does it allow requests from this page (CORS)?",
+        "timeout": "The server took longer than {{seconds}} s to answer. In a game the robot voice reads instead.",
+        "http": "The server answered with an error. Check the model and voice names.",
+        "empty": "The server returned no playable audio.",
+        "other": "The voice could not be played."
+      }
+    },
+    "createPage": {
+      "generateIntro": "Upload a deck and let a model write the questions. You choose the slides, the model and what to pay attention to.",
+      "importIntro": "Let another agent write the questions (Claude Code, Codex, opencode or any chat agent) and bring the result back here.",
+      "modelLink": "Change the default AI model in Options",
+      "reviewIntro": "Every question of a pack with its slide and evidence. Switch items off or fix a text; the AI's original stays untouched."
+    },
+    "import": {
+      "deckTitle": "Choose the deck",
+      "deckIntro": "The agent writes questions for one deck. Pick one you uploaded before or upload a new one.",
+      "deckList": "Uploaded decks",
+      "hasQuestions": "has questions",
+      "noDecks": "No deck uploaded yet. Upload one below to continue.",
+      "replaceWarning": "{{slug}} already has questions. Importing replaces them. Your edits to single questions (hidden or changed) stay.",
+      "uploadNew": "Upload a new deck",
+      "needDeck": "Choose or upload a deck first (step 1).",
+      "filesTitle": "Bring the result back",
+      "filesIntro": "Add the files the agent wrote: pack.json and the items files, a zip, or one combined JSON file. Afterparty checks them against the deck before saving.",
+      "dropZone": "Drop the files here or press to choose",
+      "chooseFiles": "Choose files",
+      "chooseFolder": "Choose a folder",
+      "filesHint": "Accepted: pack.json, items/<type>.json (or <type>.json), one combined JSON file, or one zip. Other files are skipped.",
+      "recognised": "Recognised files",
+      "ignored": "Skipped:",
+      "moreIgnored": "+{{count}} more",
+      "problem": {
+        "noFiles": "No pack files found. Add pack.json and the items files, a zip or one combined JSON.",
+        "tooManyFiles": "Too many files (at most {{max}}).",
+        "fileTooBig": "{{name}} is larger than {{maxMb}} MB.",
+        "totalTooBig": "The files together are larger than {{maxMb}} MB.",
+        "zipTooBig": "The zip is larger than {{maxMb}} MB.",
+        "zipMixed": "Send either one zip or JSON files, not both.",
+        "multiZip": "Send one zip at a time."
+      },
+      "replaceConfirm": "Yes, replace the questions of {{slug}}",
+      "checking": "Checking…",
+      "go": "Check and import",
+      "requestError": "Import failed: {{message}}",
+      "success": "{{slug}} is imported.",
+      "successTotal_one": "{{count}} question is ready.",
+      "successTotal_other": "{{count}} questions are ready.",
+      "warnings_one": "{{count}} warning",
+      "warnings_other": "{{count}} warnings",
+      "play": "Play it",
+      "again": "Import another",
+      "failed_one": "Not imported: {{count}} problem to fix.",
+      "failed_other": "Not imported: {{count}} problems to fix.",
+      "copyErrors": "Copy errors for the agent",
+      "errorsCopied": "Copied",
+      "failedHint": "Paste the errors to the agent, let it fix the files, then import them again.",
+      "generalIssues": "General",
+      "moreIssues": "+{{count}} more (the agent gets the full list when you copy)",
+      "types": {
+        "mcq": "Multiple choice",
+        "truefalse": "True or false",
+        "oddOneOut": "Odd one out",
+        "ordering": "Ordering",
+        "matching": "Matching",
+        "term": "Terms",
+        "bluff": "Bluff",
+        "misconception": "Misconceptions",
+        "label": "Labels",
+        "spotError": "Spot the error",
+        "puzzle": "Puzzles",
+        "opinion": "Opinions"
+      }
+    },
+    "agent": {
+      "title": "Hand it to an agent",
+      "intro": "Copy the prompt and give it, together with the deck, to the agent of your choice. The prompt contains everything it needs to know about the quiz format.",
+      "notes": "Notes for the agent (optional)",
+      "notesPlaceholder": "e.g. focus on chapters 2 and 3, keep the questions easy, write in English",
+      "notesHint": "Added to the end of the prompt. Up to {{max}} characters.",
+      "copy": "Copy agent prompt",
+      "copied": "Copied",
+      "copiedHint": "The prompt is on your clipboard.",
+      "copyFailed": "Copying was blocked by the browser. Open the preview below and copy the text by hand.",
+      "loadError": "Could not load the prompt: {{message}}",
+      "bundle": "Download deck bundle",
+      "bundleHint": "The bundle is a zip with the slides and their text, for agents that read files.",
+      "preview": "Show the prompt",
+      "howTitle": "How it works",
+      "how": {
+        "open": "Open a new session in Claude Code, Codex, opencode or any chat agent that can read files.",
+        "paste": "Paste the prompt.",
+        "bundle": "Give it the deck bundle (unzipped in its working folder) or the PDF.",
+        "save": "Save the files it writes: pack.json and the items files.",
+        "back": "Come back here and add them in step 3."
+      }
+    },
+    "gen": {
+      "title": "New pack from a deck",
+      "intro": "Upload a presentation. Afterparty reads the slides, then a model writes and checks the questions. You choose the slides, the model and what it should pay attention to.",
+      "file": "Deck (PDF or PPTX)",
+      "pickFile": "Choose a file",
+      "slug": "Pack name (optional)",
+      "upload": "Upload and read slides",
+      "uploading": "Uploading…",
+      "fileHint": "Up to {{max}}. PPTX needs LibreOffice on this computer; scanned slides are read with OCR.",
+      "tooBig": "This file is larger than {{max}}.",
+      "slugInvalid": "Use lowercase letters, digits and dashes (max 40).",
+      "uploadError": "Upload failed: {{message}}",
+      "offline": "Cannot reach the server; retrying.",
+      "waiting": "Uploaded decks without questions yet",
+      "setUp": "Set up questions",
+      "useAgent": "Use another agent",
+      "usePack": "Use this pack",
+      "close": "Close",
+      "generateTitle": "Questions for {{slug}}",
+      "regenerateTitle": "Regenerate “{{title}}”",
+      "regenerateHint": "Replaces the questions of this pack. Your edits in overrides.json stay; edits of items that no longer exist show up as orphaned.",
+      "slides": "Slides that get questions",
+      "slidesHint": "Empty = all slides. The other slides are still read as context.",
+      "instructions": "Instructions for the generator (optional)",
+      "instructionsPlaceholder": "e.g. Audience: first-year students. Focus on slides 4–9. No questions about names or dates.",
+      "instructionsHint": "{{used}} / {{max}} characters. Saved with the pack for the next regeneration.",
+      "provider": "Model",
+      "choice": {
+        "anthropic": {
+          "label": "Cloud (Claude)",
+          "hint": "Best quality. Needs your own Anthropic API key."
+        },
+        "managed": {
+          "label": "Local (managed)",
+          "hint": "Runs on this computer with the model chosen on the Local AI page."
+        },
+        "ollama": {
+          "label": "Ollama",
+          "hint": "A vision model in your running Ollama."
+        },
+        "openai": {
+          "label": "Custom server",
+          "hint": "Any OpenAI-compatible server: llama-server, LM Studio, vLLM."
+        },
+        "engine": {
+          "label": "Saved engine"
+        }
+      },
+      "apiKey": "Anthropic API key",
+      "apiKeyHint": "Sent only with this request and kept in the server's memory for this one job. Never saved on the server or written to logs.",
+      "apiKeyOptional": "API key (optional)",
+      "model": "Model",
+      "modelDefault": "claude-sonnet-5-5 (default)",
+      "remember": "Remember the key on this device (stored in this browser only)",
+      "serverUrl": "Server address",
+      "ollamaModelHint": "Needs a vision model, e.g. qwen3-vl:8b (ollama pull qwen3-vl:8b).",
+      "customModelHint": "The model name the server expects; it must understand images.",
+      "managedReady": "Uses the model chosen on the Local AI page; Afterparty starts llama-server for you.",
+      "managedSetup": "Open Local AI",
+      "problem": {
+        "slides": "Check the slide selection.",
+        "key": "Enter your API key.",
+        "url": "Enter an address starting with http:// or https://.",
+        "model": "Enter the model name (no spaces).",
+        "managed": "No local model is ready yet: set one up on the Local AI page.",
+        "instructions": "The instructions are too long.",
+        "engine": "This saved engine does not exist any more: pick another one or add it again on the Local AI page."
+      },
+      "start": "Generate questions",
+      "startRegenerate": "Regenerate",
+      "starting": "Starting…",
+      "startError": "Could not start: {{message}}",
+      "jobs": "Jobs",
+      "kind": {
+        "ingest": "Reading slides: {{slug}}",
+        "generate": "Writing questions: {{slug}}"
+      },
+      "cancel": "Cancel",
+      "state": {
+        "queued": "Waiting for the job before it",
+        "running": "Running",
+        "cancelling": "Cancelling…",
+        "done": "Done",
+        "failed": "Failed",
+        "cancelled": "Cancelled"
+      },
+      "step": {
+        "reading": "Reading the deck…",
+        "page": "Reading slide {{page}} of {{pages}}",
+        "plan": "Planning the concepts",
+        "draft": "Writing questions",
+        "repair": "Repairing questions",
+        "review": "Reviewing questions",
+        "fix": "Fixing review findings",
+        "write": "Saving the pack",
+        "batch": "batch {{batch}} of {{batches}}",
+        "items_one": "{{count}} question so far",
+        "items_other": "{{count}} questions so far"
+      },
+      "slow": {
+        "ingest": "Still working: reading a slide or starting text recognition can take a couple of minutes. Cancel stops it.",
+        "generate": "Still working: a model can take a few minutes for one step, a local one longer.",
+        "cancel": "Stopping after the current step…"
+      },
+      "ingestDone_one": "{{count}} slide read from {{file}}",
+      "ingestDone_other": "{{count}} slides read from {{file}}",
+      "generateDone_one": "{{count}} question ({{dropped}} dropped)",
+      "generateDone_other": "{{count}} questions ({{dropped}} dropped)",
+      "validator": "check: {{errors}} errors, {{warnings}} warnings",
+      "error": {
+        "input": "The deck or the request does not fit",
+        "inputHint": "Check the details below, then try again.",
+        "auth": "The API key was rejected",
+        "authHint": "Check the key (and that the account has credit), then start again.",
+        "http": "The model server refused the request",
+        "httpHint": "Check the model name and the server's log.",
+        "network": "The model server cannot be reached",
+        "networkHint": "Is the server running, and is the address right?",
+        "timeout": "The model took too long",
+        "timeoutHint": "Try fewer slides or a faster model. Finished steps are reused on the next start.",
+        "refused": "The model declined the request",
+        "refusedHint": "Try other instructions or another model.",
+        "bad-response": "The model answered with something unreadable",
+        "bad-responseHint": "Small local models sometimes do this; try again or use a larger model.",
+        "failed": "A step failed after several attempts",
+        "failedHint": "Start again (finished steps are reused) or use a larger model.",
+        "internal": "Something went wrong on the server",
+        "internalHint": "See the server log for details."
+      },
+      "engineAdd": "Add an engine you already run"
+    },
+    "regenerate": "Regenerate questions",
+    "packBroken": "This pack does not load ({{error}}). Run pnpm pack:validate {{slug}}.",
+    "localAi": {
+      "link": "Local AI: run the generator on this computer",
+      "title": "Local AI",
+      "back": "Back to Studio",
+      "heading": "Local AI",
+      "intro": "Generate questions on this computer: no API key and no internet once the downloads are done. Afterparty downloads a vision model and llama.cpp's llama-server and starts it when a generation needs it.",
+      "loadError": "Could not load the local AI status: {{message}}",
+      "cancel": "Cancel",
+      "accel": {
+        "metal": "Metal (Apple Silicon)",
+        "vulkan": "Vulkan (GPU)",
+        "cpu": "CPU only"
+      },
+      "readiness": {
+        "ready": "Ready: “Local (managed)” in New pack uses {{name}}.",
+        "noActive": "Pick a model: download it, then press “Use this model”.",
+        "notInstalled": "The chosen model is not downloaded (yet).",
+        "noBinary": "Download llama-server below (or set LLAMA_SERVER_PATH)."
+      },
+      "hw": {
+        "title": "This computer",
+        "checking": "Checking the hardware…",
+        "ram": "Memory",
+        "ramValue": "{{total}} ({{free}} free right now)",
+        "cpu": "Processor",
+        "cpuValue": "{{model}} · {{cores}} threads",
+        "disk": "Free disk space for models",
+        "unknown": "unknown",
+        "gpu": "Graphics",
+        "noGpu": "No GPU found: the model runs on the processor (slower, a test takes minutes).",
+        "accel": "Best llama-server build",
+        "recommend": "Fits best: {{name}}",
+        "recommendNone": "Too little memory for a local vision model (at least 5 GB): use the cloud, or Ollama on a bigger computer."
+      },
+      "models": {
+        "title": "Models",
+        "intro": "Vision models that can read slide images (D53), all Apache-2.0. Downloads continue where they stopped and are checked with sha256.",
+        "role": {
+          "default": "Default",
+          "lowRam": "Low memory",
+          "compare": "To compare"
+        },
+        "size": "Download {{size}}",
+        "sizeApprox": "Download about {{size}}",
+        "ram": "Needs {{ram}} memory",
+        "germanLabel": "German",
+        "german": {
+          "good": "good",
+          "ok": "OK",
+          "weak": "weak",
+          "notRated": "not rated yet"
+        },
+        "tooBig": "Probably too big for this computer's memory.",
+        "recommended": "Recommended",
+        "download": "Download",
+        "resume": "Resume ({{done}} of {{total}})",
+        "delete": "Delete",
+        "deleteConfirm": "Delete {{name}} ({{size}}) from this computer?",
+        "use": "Use this model",
+        "active": "In use",
+        "busy": "Another download is running.",
+        "folder": "Models folder: {{dir}} (change it with MODELS_DIR)"
+      },
+      "task": {
+        "resolving": "Looking up the files…",
+        "downloading": "{{file}}: {{done}} of {{total}}",
+        "extracting": "Unpacking…",
+        "cancelled": "Download paused: resume it any time.",
+        "error": {
+          "http": "The download server refused the file.",
+          "network": "No connection to the download server.",
+          "checksum": "The file was damaged (checksum mismatch) and was deleted. Try again.",
+          "size": "The download is incomplete. Try again to resume it.",
+          "resolve": "The file could not be found or checked.",
+          "disk": "Not enough disk space.",
+          "internal": "The download failed."
+        }
+      },
+      "runtime": {
+        "title": "Model server (llama-server)",
+        "intro": "llama.cpp's llama-server (MIT) runs the model on this computer. Afterparty starts it when a generation or a test needs it and stops it when Afterparty stops.",
+        "binary": {
+          "env": "Uses the llama-server from LLAMA_SERVER_PATH: {{path}}",
+          "path": "Uses the llama-server found on PATH: {{path}}",
+          "downloaded": "Uses the downloaded llama-server ({{variant}}, release {{tag}}).",
+          "none": "llama-server is not installed yet."
+        },
+        "variant": "Build to download (llama.cpp release {{tag}})",
+        "noVariant": "There is no prebuilt llama-server for this system: install llama.cpp yourself and set LLAMA_SERVER_PATH.",
+        "download": "Download llama-server",
+        "redownload": "Download again",
+        "status": {
+          "stopped": "Stopped",
+          "starting": "Starting (loading the model)…",
+          "ready": "Running (port {{port}})",
+          "failed": "Failed: {{error}}"
+        },
+        "start": "Start now",
+        "stop": "Stop",
+        "log": "Server log"
+      },
+      "test": {
+        "title": "Test on my deck",
+        "intro": "Writes 5 questions from a few slides of a pack with the model in use, so you can judge it before a whole generation. The pack is not changed.",
+        "pack": "Pack",
+        "noPacks": "No packs yet: create one under “New pack from a deck”.",
+        "run": "Write 5 test questions",
+        "running": "{{name}} is writing questions… On a processor without GPU this takes a few minutes.",
+        "cancelled": "Test cancelled.",
+        "result_one": "{{count}} question from slides {{slides}} of “{{pack}}” by {{name}}:",
+        "result_other": "{{count}} questions from slides {{slides}} of “{{pack}}” by {{name}}:",
+        "none": "No question passed the checks. Try another model or a pack with more text on the slides.",
+        "dropped_one": "{{count}} more question failed the checks.",
+        "dropped_other": "{{count}} more questions failed the checks.",
+        "slides": "slides {{slides}}",
+        "true": "True",
+        "false": "False",
+        "notReady": "Set up a model first (sections 2 and 3).",
+        "engine": "Model source",
+        "builtIn": "Built-in model (downloaded)"
+      },
+      "ollama": {
+        "title": "Ollama (alternative)",
+        "intro": "Already use Ollama? Its vision models work too, through “Ollama” in New pack.",
+        "check": "Check again",
+        "checking": "Looking for Ollama…",
+        "unreachable": "Ollama is not running at {{url}}.",
+        "none": "Ollama is running but has no vision model. Example: ollama pull qwen3-vl:8b",
+        "use": "Use in New pack",
+        "used": "Selected for New pack"
+      },
+      "engines": {
+        "title": "Use an engine you already run",
+        "intro": "Already run Ollama, llama.cpp (llama-server), LM Studio or another OpenAI-compatible server such as Janas? Save it here and pick it when you generate questions or test on your deck. Nothing is downloaded.",
+        "resultLabel": "Test result",
+        "add": "Add an engine",
+        "editing": "Edit “{{name}}”",
+        "type": "Engine type",
+        "kind": {
+          "ollama": "Ollama",
+          "llamacpp": "llama.cpp server",
+          "lmstudio": "LM Studio",
+          "other": "Other (OpenAI-compatible, e.g. Janas)"
+        },
+        "name": "Name",
+        "namePlaceholder": "e.g. Ollama on my laptop",
+        "nameHint": "Shown when you choose a model for a generation.",
+        "address": "Address",
+        "addressHint": {
+          "ollama": "Where Ollama runs, usually http://localhost:11434.",
+          "llamacpp": "Where llama-server runs, usually http://localhost:8080.",
+          "lmstudio": "LM Studio’s local server, usually http://localhost:1234.",
+          "other": "The address of the API including /v1, e.g. http://localhost:8000/v1."
+        },
+        "key": "API key (optional)",
+        "keyHint": "Only needed if the engine asks for one. It is kept on the Afterparty server and is never shown again.",
+        "keyKept": "A key is saved. Leave this empty to keep it, or type a new one to replace it.",
+        "clearKey": "Remove the saved key",
+        "keySaved": "key saved",
+        "model": "Model",
+        "modelHint": "Pick one from the list after “Test connection”, or type its name. It must be able to see images.",
+        "pick": "Models this engine offers",
+        "test": "Test connection",
+        "testing": "Testing…",
+        "testingHint": "Asking the engine. The first answer can take a minute while it loads the model.",
+        "save": "Save engine",
+        "saveChanges": "Save changes",
+        "cancelEdit": "Cancel",
+        "saved": "“{{name}}” is saved. You can now choose it for a generation and for “Test on my deck”.",
+        "edit": "Edit",
+        "delete": "Remove",
+        "deleteConfirm": "Remove the saved engine “{{name}}”? The engine itself is not touched.",
+        "privacy": "The address and key are sent to the Afterparty server, which contacts the engine from there. Only the Studio can use saved engines.",
+        "problem": {
+          "name": "Enter a name (up to 40 characters).",
+          "nameTaken": "Another engine already has this name.",
+          "url": "Enter an address starting with http:// or https:// (no user name or password in it).",
+          "model": "Enter the model name (no spaces)."
+        },
+        "result": {
+          "models_one": "Connected: the engine offers {{count}} model.",
+          "models_other": "Connected: the engine offers {{count}} models.",
+          "noModels": "Connected, but the engine lists no models. Type the model name yourself.",
+          "noList": "Connected, but the model list could not be read.",
+          "pickModel": "Pick or type a model, then test again to check text and images.",
+          "text": "The model answered a text request in {{seconds}} s.",
+          "vision": {
+            "yes": "The model can see images, so it can write questions from your slides.",
+            "unsure": "The model answered but did not recognise a plain red picture. It may not see images; questions from slides need a vision model.",
+            "no": "The engine refused the picture: this model cannot see images, so it cannot write questions from slides.",
+            "error": "The picture check did not finish."
+          }
+        },
+        "error": {
+          "network": "The engine cannot be reached.",
+          "timeout": "The engine did not answer in time.",
+          "auth": "The engine refused the key.",
+          "http": "The engine answered with an error.",
+          "bad-response": "The answer was not what an engine sends."
+        }
+      }
+    },
+    "accounts": {
+      "title": "Player accounts",
+      "intro": "Optional player accounts keep levels and unlocks across phones. Delete an account here if its name is inappropriate.",
+      "count_one": "{{count}} account",
+      "count_other": "{{count}} accounts",
+      "empty": "No accounts yet.",
+      "row": "Level {{level}} · since {{date}}",
+      "delete": "Delete",
+      "deleteAsk": "Delete “{{name}}” for good?",
+      "deleteYes": "Yes, delete",
+      "deleteNo": "Keep",
+      "loadError": "Could not load the accounts."
+    },
+    "items": {
+      "title": "Items",
+      "review": "Review items",
+      "hint": "Disabled items are not played in the next session. Edits are saved next to the pack; the AI output stays as it was.",
+      "slide": "Slide {{n}}",
+      "slideAlt": "Slide {{n}}",
+      "explanation": "Explanation",
+      "disabled": "Disabled",
+      "edited": "Edited",
+      "disabledCount_one": "{{count}} disabled",
+      "disabledCount_other": "{{count}} disabled",
+      "disable": "Disable",
+      "enable": "Enable",
+      "edit": "Edit text",
+      "reset": "Undo edits",
+      "save": "Save",
+      "cancel": "Cancel",
+      "saveError": "Could not save: {{message}}",
+      "fields": {
+        "prompt": "Question",
+        "statement": "Statement",
+        "word": "Word",
+        "answer": "Answer",
+        "truth": "The truth",
+        "reason": "Reason",
+        "leftLabel": "Left label",
+        "rightLabel": "Right label",
+        "discussionPrompt": "Discussion prompt",
+        "hint": "Hint",
+        "explanation": "Explanation"
+      }
+    },
+    "plan": {
+      "title": "Plan preview",
+      "show": "Show the plan",
+      "again": "Another sample",
+      "hint": "See which rounds the director would pick with these settings, and why. Disabled items are left out.",
+      "summary": "{{rounds}} rounds, about {{minutes}} min. A sample: the real session picks its own order and items.",
+      "items_one": "{{count}} item",
+      "items_other": "{{count}} items",
+      "minutes_one": "{{count}} min",
+      "minutes_other": "{{count}} min",
+      "error": "No preview: {{message}}"
+    }
+  },
+  "runtime": {
+    "noRounds": "Not enough content for this setup. Try another one in Studio."
+  },
+  "director": {
+    "reason": {
+      "opener": "Warm-up: {{n}} easy questions on {{conceptNames}}",
+      "slide": "Slide round on “{{slideTitle}}”",
+      "social": "Social round: {{n}} items on {{conceptNames}}",
+      "creative": "Creative round: {{n}} items on {{conceptNames}}",
+      "speed": "Speed round: {{n}} items on {{conceptNames}}",
+      "breather": "Breather: {{n}} items",
+      "finale": "Finale: {{n}} of the hardest items",
+      "main": "{{n}} items on {{conceptNames}}",
+      "manual": "{{n}} items on {{conceptNames}}"
+    },
+    "warning": {
+      "limitedVariety": "Only one game mode fits this pack, so every round will look alike.",
+      "slotDropped": "A {{arg}} round was left out (not enough items).",
+      "notEnoughItems": "Not enough items for {{arg}}.",
+      "noRounds": "No round could be planned.",
+      "overBudget": "The plan is longer than the time asked for ({{arg}} s).",
+      "underBudget": "The plan is shorter than the time asked for ({{arg}} s).",
+      "unknownMode": "Unknown game mode {{arg}}.",
+      "notImplemented": "{{arg}} is not available yet.",
+      "disabledMode": "{{arg}} is switched off.",
+      "tooFewPlayers": "Too few players for {{arg}}.",
+      "tooManyPlayers": "Too many players for {{arg}}.",
+      "sameModeTwice": "{{arg}} twice in a row.",
+      "tooManyRounds": "Many rounds of {{arg}}.",
+      "unknownItem": "Unknown item {{arg}}.",
+      "itemReused": "Item {{arg}} is used twice.",
+      "wrongItemType": "Item {{arg}} does not fit its round.",
+      "tooFewItems": "Few items for {{arg}}.",
+      "tooManyItems": "Many items for {{arg}}."
+    }
+  },
+  "routes": {
+    "codeParam": "Room code: {{code}}",
+    "remote": {
+      "title": "Presenter remote"
+    },
+    "devTheme": {
+      "title": "Theme playground"
+    },
+    "notFound": {
+      "title": "Page not found"
+    }
+  },
+  "log": {
+    "show": "Show logs",
+    "hide": "Hide logs",
+    "copy": "Copy logs",
+    "copied": "Copied!",
+    "empty": "No events yet."
+  },
+  "feedback": {
+    "title": "How was it? Tell the presenter",
+    "rating": "Rating",
+    "stars_one": "{{count}} star",
+    "stars_other": "{{count}} stars",
+    "placeholder": "Too fast? Confusing question? Favourite round?",
+    "send": "Send feedback",
+    "thanks": "Thanks! The presenter can read it.",
+    "edit": "Change my feedback"
+  },
+  "report": {
+    "open": "Report & feedback",
+    "title": "Session report",
+    "copy": "Copy report + logs",
+    "copied": "Copied!",
+    "close": "Close",
+    "overview": "{{players}} players · {{answers}} answers · {{correct}} correct · {{noAnswer}} timed out",
+    "rounds": "Rounds",
+    "mode": "Mode",
+    "correct": "Correct",
+    "noAnswer": "No answer",
+    "skipped": "skipped",
+    "problems": "Questions to look at",
+    "noAnswerCount_one": "{{count}} no answer",
+    "noAnswerCount_other": "{{count}} no answer",
+    "feedback_one": "Feedback ({{count}})",
+    "feedback_other": "Feedback ({{count}})",
+    "noFeedback": "No feedback yet. Players can write it on their phones now.",
+    "misconceptions": "Common wrong answers",
+    "fooling": "Best fooling lies",
+    "heatmap": "Concept heatmap",
+    "followUps": "Slides to revisit",
+    "wrongShare": "{{share}} answered wrong",
+    "fooledCount_one": "fooled {{count}} player ({{share}})",
+    "fooledCount_other": "fooled {{count}} players ({{share}})",
+    "kind": {
+      "lie": "Player lie",
+      "decoy": "AI decoy",
+      "entry": "Player entry",
+      "seed": "AI entry"
+    },
+    "concept": "Concept",
+    "roundShort": "R{{n}}",
+    "all": "All",
+    "heatLegend": "Correct answers per concept and round. ▼ under 40 %, ● 40–69 %, ▲ 70 % or more. Unanswered counts as not correct.",
+    "slideN": "Slide {{n}}",
+    "wrongOption_one": "“{{text}}”: {{count}} player ({{share}})",
+    "wrongOption_other": "“{{text}}”: {{count}} players ({{share}})",
+    "calibration": "Confidence vs accuracy (all-in)",
+    "calibrationLine": "Average confidence {{avg}}× · {{accuracy}} % correct over {{count}} answers",
+    "calibrationLevel": "{{n}}×: {{accuracy}} % correct ({{count}})"
+  },
+  "remote": {
+    "title": "Presenter remote",
+    "noSecret": "This remote link is missing its key. Press R on the host screen while paused and scan the QR code.",
+    "pause": "Pause",
+    "resume": "Resume",
+    "next": "Next",
+    "skipRound": "Skip this round",
+    "buzz": "BUZZ! Forbidden word",
+    "moderation_one": "Entries to check ({{count}})",
+    "moderation_other": "Entries to check ({{count}})",
+    "noEntries": "Player-written entries appear here while they write.",
+    "hide": "Hide",
+    "hidden": "Hidden",
+    "players_one": "Players ({{count}})",
+    "players_other": "Players ({{count}})",
+    "kick": "Kick",
+    "kickConfirm": "Really kick",
+    "cancel": "Cancel",
+    "phase": {
+      "lobby": "Lobby",
+      "planning": "Planning",
+      "round-intro": "Round intro",
+      "round-results": "Round results",
+      "final": "Final results",
+      "ended": "Ended",
+      "bets": "High Stakes bets",
+      "map": "Map",
+      "shop": "Shop"
+    },
+    "qrTitle": "Presenter remote",
+    "qrHint": "Scan with your phone to control the game. Press R to hide.",
+    "removeFace": "Remove drawing",
+    "pace": {
+      "title": "Time per answer",
+      "hint": "Changes the running timer and every later question."
+    }
+  },
+  "teams": {
+    "name": "Team {{n}}",
+    "yours": "You play in a team this round:"
+  },
+  "face": {
+    "open": "Draw myself",
+    "title_face": "Draw your face (or anything that is you)!",
+    "title_body": "Draw your whole character!",
+    "undo": "Undo",
+    "clear": "Clear",
+    "color0": "Black",
+    "color1": "Orange",
+    "color2": "Blue",
+    "width0": "Thin pen",
+    "width1": "Medium pen",
+    "width2": "Thick pen",
+    "cancel": "Cancel",
+    "remove": "Remove my drawing",
+    "kind": "What do you draw?",
+    "kind_face": "Just the face",
+    "kind_body": "Whole character",
+    "hint_face": "It replaces your stick figure's head. The dashed circle is only a guide. Keep it friendly.",
+    "hint_body": "It replaces your whole stick figure. The dashed figure is only a guide. Keep it friendly.",
+    "save_face": "Use this face",
+    "save_body": "Use this character"
+  },
+  "powerUp": {
+    "used": "used",
+    "fifty-fifty": {
+      "name": "Fifty-fifty",
+      "desc": "Hides two wrong answers on every 4-option question, on your phone only."
+    },
+    "shield": {
+      "name": "Shield",
+      "desc": "Keeps your streak when you miss once."
+    },
+    "double": {
+      "name": "Double",
+      "desc": "Your next correct answer counts twice."
+    }
+  },
+  "shop": {
+    "title": "Power-up shop",
+    "coins_one": "{{count}} coin",
+    "coins_other": "{{count}} coins",
+    "forNext": "For the next round: {{mode}}",
+    "buy": "Buy",
+    "price_one": "{{count}} coin",
+    "price_other": "{{count}} coins",
+    "skip": "Skip, save my coins",
+    "notInMode": "Does not work in {{mode}}",
+    "tooExpensive": "Not enough coins",
+    "bought": "Bought: {{name}}",
+    "boughtHint": "It works in the next round only.",
+    "skipped": "Skipped. Your coins stay saved.",
+    "cantAfford": "Not enough coins this time.",
+    "earnHint": "1 coin per 100 points you score in a round.",
+    "open": "Power-up shop is open",
+    "ready": "{{ready}} of {{total}} ready",
+    "hostHint": "Buy one power-up on your phone for the next round, or skip.",
+    "roundCoins_one": "+{{count}} coin",
+    "roundCoins_other": "+{{count}} coins"
+  },
+  "bets": {
+    "title": "High Stakes",
+    "step_open": "Place your bets!",
+    "step_call": "Call or fold?",
+    "hint_open": "Bet a share of your points on yourself. The best round score among the players still in takes the pot.",
+    "hint_call": "Below the highest bet? Call it or fold.",
+    "pot": "Pot",
+    "points_one": "{{count}} point",
+    "points_other": "{{count}} points",
+    "decided": "{{ready}} of {{total}} decided",
+    "tier_10": "10 %",
+    "tier_25": "25 %",
+    "tier_50": "50 %",
+    "tier_100": "All-in",
+    "fold": "Fold",
+    "folded": "folded",
+    "thinking": "thinking…",
+    "more": "+{{count}} more",
+    "youHave": "You have {{points}} points",
+    "forMode": "Bet on yourself in {{mode}}",
+    "stake": "bet {{stake}}",
+    "callTitle": "The highest bet is {{tier}}",
+    "call": "Call +{{extra}}",
+    "callTotal": "{{total}} in total",
+    "foldLose": "Fold, lose my {{stake}}",
+    "locked": "You bet {{tier}}: {{stake}} points",
+    "lockedHint": "Stakes leave your score when the bets lock. Win the round to take the pot.",
+    "youFolded": "You folded",
+    "youFoldedLost": "You folded. Your {{stake}} stay in the pot.",
+    "out": "No points to bet yet",
+    "outHint": "Watch the table on the big screen.",
+    "wonPot": "{{name}} won the pot +{{points}}",
+    "youWon": "You won the pot +{{points}}",
+    "youLost": "Lost your bet −{{points}}",
+    "returned": "Bet returned +{{points}}",
+    "allReturned": "Nobody won a pot: bets returned"
+  },
+  "cosmetics": {
+    "title": "Wardrobe",
+    "colors": "Colour",
+    "accessories": "Accessory",
+    "level": "Level {{level}}",
+    "nextUnlock": "Next unlock: {{name}} at level {{level}}",
+    "allUnlocked": "Everything unlocked!",
+    "reset": "Reset profile",
+    "resetAsk": "Delete your level and unlocks on this device?",
+    "resetYes": "Yes, reset",
+    "resetNo": "Keep",
+    "xpGained": "+{{xp}} XP",
+    "levelUp": "Level up!",
+    "xpToNext": "{{into}} / {{span}} XP to the next level",
+    "unlocked": "Newly unlocked",
+    "open": "Wardrobe",
+    "color": {
+      "orange": "Orange",
+      "sky": "Sky blue",
+      "green": "Green",
+      "pink": "Pink",
+      "red": "Vermilion",
+      "blue": "Blue"
+    },
+    "accessory": {
+      "cap": "Cap",
+      "beanie": "Beanie",
+      "glasses": "Glasses",
+      "bow": "Bow",
+      "headphones": "Headphones",
+      "crown": "Crown",
+      "party-hat": "Party hat",
+      "scarf": "Scarf",
+      "mustache": "Moustache",
+      "flower": "Flower",
+      "antenna": "Antenna",
+      "bandana": "Bandana",
+      "cat-ears": "Cat ears",
+      "eyepatch": "Eyepatch",
+      "monocle": "Monocle",
+      "top-hat": "Top hat",
+      "halo": "Halo",
+      "star": "Star"
+    }
+  },
+  "account": {
+    "open": "Log in / create account",
+    "badge": "Account: {{name}}",
+    "title": "Your account",
+    "intro": "Optional: keeps your level and unlocked looks on every phone. No e-mail needed. You can always play without an account.",
+    "close": "Close",
+    "tab": {
+      "login": "Log in",
+      "register": "New account",
+      "import": "Import"
+    },
+    "username": "Name",
+    "usernameHint": "2 to 16 characters. Others see it only if you also play with it.",
+    "password": "Password",
+    "passwordPlaceholder": "at least 8 characters",
+    "passwordHint": "At least 8 characters. There is no reset by e-mail, so remember it.",
+    "passwordRepeat": "Password again",
+    "passwordMismatch": "The two passwords are not the same.",
+    "showPassword": "Show password",
+    "login": "Log in",
+    "register": "Create account",
+    "busy": "One moment …",
+    "bringDevice": "Take my level {{level}} from this phone along (only once)",
+    "loggedInAs": "Logged in as {{name}}",
+    "unlockedCount": "{{count}} of {{total}} looks unlocked",
+    "export": "Export account",
+    "exportHint": "Downloads a file to move your account to another Afterparty server. It holds your password only in scrambled form.",
+    "exported": "File downloaded.",
+    "changePassword": "Change password",
+    "currentPassword": "Current password",
+    "newPassword": "New password",
+    "passwordChanged": "Password changed. Other phones with this account are logged out.",
+    "logout": "Log out",
+    "delete": "Delete account",
+    "deleteAsk": "Delete the account “{{name}}” with its level and unlocks for good? Enter your password to confirm.",
+    "deleteYes": "Delete for good",
+    "cancel": "Cancel",
+    "importIntro": "Bring an account from another Afterparty server: pick the exported file and enter its password.",
+    "importFile": "Account file",
+    "importNewName": "New name on this server",
+    "importButton": "Import account",
+    "privacy": "This server stores only your name, your scrambled password, your level and your look.",
+    "error": {
+      "wrong-credentials": "Name or password is wrong.",
+      "wrong-password": "The password is wrong.",
+      "username-invalid": "Pick a name with 2 to 16 characters and no rude words.",
+      "username-taken": "This name is already taken. Pick another one.",
+      "password-short": "The password needs at least 8 characters.",
+      "password-long": "The password is too long (at most 200 characters).",
+      "rate-limited": "Too many tries. Wait a minute, then try again.",
+      "not-logged-in": "You were logged out. Please log in again.",
+      "invalid-file": "This is not an Afterparty account file.",
+      "file-too-large": "This file is too big to be an account file.",
+      "offline": "No connection to the server. Try again.",
+      "other": "Something went wrong. Try again."
+    },
+    "importChoose": "Choose the file"
+  }
+}

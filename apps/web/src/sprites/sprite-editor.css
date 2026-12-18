@@ -1,0 +1,579 @@
+/* Sprite editor (Studio > Sprites). The pixel canvas is plain DOM + CSS on purpose: crisp, no rough.js. */
+
+.sp-page {
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.sp-back {
+  color: var(--ink);
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-right: 12px;
+  font-size: 20px;
+  white-space: nowrap;
+}
+.sp-body {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: 240px minmax(0, 1fr) 300px;
+  gap: 12px;
+  padding: 10px 14px 12px;
+  width: 100%;
+}
+.sp-col {
+  min-height: 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.sp-col--right {
+  overflow-y: auto;
+}
+.sp-empty {
+  font-size: 20px;
+  padding: 24px;
+}
+
+/* ---- Panels ---- */
+.sp-panel {
+  background: var(--card, #fff);
+  border: 2.5px solid var(--ink);
+  border-radius: 8px 12px 7px 11px;
+  padding: 10px;
+  min-width: 0;
+}
+.sp-panel__title {
+  font-size: 22px;
+  margin: 0;
+}
+
+/* ---- Transparency checkerboard (8 px squares) ---- */
+.sp-checker {
+  background-color: #fff;
+  background-image: conic-gradient(#d6d1c4 25%, #fff 0 50%, #d6d1c4 0 75%, #fff 0);
+  background-size: 16px 16px;
+}
+.sp-pixels {
+  image-rendering: pixelated;
+  display: block;
+}
+
+/* ---- Tile (sprite on checker / paper / dark) ---- */
+.sp-tile {
+  position: relative;
+  display: inline-block;
+  line-height: 0;
+  overflow: hidden;
+  border: 2px solid var(--ink);
+  border-radius: 4px;
+  max-width: 100%;
+}
+.sp-tile--checker {
+  background-color: #fff;
+  background-image: conic-gradient(#d6d1c4 25%, #fff 0 50%, #d6d1c4 0 75%, #fff 0);
+  background-size: 16px 16px;
+}
+.sp-tile--paper {
+  background: var(--paper);
+}
+.sp-tile--dark {
+  background: #2b2a33;
+}
+.sp-tile .sp-pixels {
+  position: relative;
+}
+.sp-ring {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 50%;
+  border: 2px solid var(--ink);
+  opacity: 0.9;
+}
+
+/* ---- Pack list ---- */
+.sp-col--left .sp-packs {
+  flex: 1;
+  min-height: 150px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.sp-packs__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.sp-packs__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.sp-pack {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px;
+  min-height: 52px;
+  text-align: left;
+  background: transparent;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.sp-pack[aria-pressed="true"] {
+  background: var(--note, #fff3b0);
+  border-color: var(--ink);
+}
+.sp-pack__thumb {
+  flex: none;
+  width: 40px;
+  height: 40px;
+  border: 2px solid var(--ink);
+  border-radius: 4px;
+  overflow: hidden;
+  background-size: 10px 10px;
+}
+.sp-pack__thumb img {
+  width: 100%;
+  height: 100%;
+}
+.sp-pack__text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.sp-pack__name {
+  font-size: 19px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.sp-packs__actions {
+  display: flex;
+  gap: 6px;
+}
+.sp-confirm p {
+  margin: 0 0 6px;
+  font-size: 18px;
+}
+.sp-confirm__buttons {
+  display: flex;
+  gap: 6px;
+}
+
+/* ---- Buttons ---- */
+.sp-tool {
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--card, #fff);
+  border: 2px solid var(--ink);
+  border-radius: 8px 10px 7px 9px;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.sp-tool:disabled {
+  color: var(--muted);
+  border-color: var(--ghost, #b8b3a8);
+  cursor: default;
+}
+.sp-tool[aria-pressed="true"] {
+  background: var(--ink);
+  color: var(--paper);
+}
+.sp-tool__num {
+  line-height: 1;
+}
+.sp-tool__text {
+  font-size: 20px;
+  line-height: 1;
+}
+.sp-link {
+  background: none;
+  border: none;
+  padding: 0;
+  color: var(--accent);
+  text-decoration: underline;
+  cursor: pointer;
+  font-size: inherit;
+}
+
+/* ---- Palette ---- */
+.sp-palette {
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.sp-palette__current {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.sp-palette__pair {
+  position: relative;
+  width: 60px;
+  height: 52px;
+  flex: none;
+}
+.sp-palette__c1,
+.sp-palette__c2 {
+  position: absolute;
+  width: 36px;
+  height: 36px;
+  border: 2px solid var(--ink);
+  border-radius: 4px;
+}
+.sp-palette__c1 {
+  left: 0;
+  top: 0;
+  z-index: 1;
+}
+.sp-palette__c2 {
+  right: 0;
+  bottom: 0;
+}
+.sp-palette__custom input {
+  width: 44px;
+  height: 44px;
+  min-height: 44px;
+  padding: 2px;
+  border: 2px solid var(--ink);
+  border-radius: 8px;
+  background: #fff;
+  cursor: pointer;
+}
+.sp-palette__grid,
+.sp-palette__recent {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 4px;
+}
+.sp-palette__hint,
+.sp-palette__title {
+  margin: 0;
+  font-size: 15px;
+}
+.sp-swatch {
+  width: 100%;
+  aspect-ratio: 1;
+  min-height: 36px;
+  padding: 0;
+  border: 2px solid var(--ink);
+  border-radius: 4px;
+  cursor: pointer;
+}
+.sp-swatch[aria-pressed="true"] {
+  outline: 3px solid var(--ink);
+  outline-offset: 1px;
+}
+.sp-swatch--round {
+  width: 32px;
+  min-height: 32px;
+  border-radius: 50%;
+}
+
+/* ---- Centre: actions, rail + canvas ---- */
+.sp-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+.sp-actions__gap {
+  width: 10px;
+}
+.sp-work {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  gap: 12px;
+}
+.sp-rail {
+  flex: none;
+  display: grid;
+  grid-template-columns: repeat(3, 44px);
+  grid-auto-rows: 44px;
+  gap: 6px;
+  align-content: start;
+}
+.sp-canvas-area {
+  flex: 1;
+  min-width: 0;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+.sp-stage {
+  position: relative;
+  border: 3px solid var(--ink);
+  box-sizing: content-box;
+  flex: none;
+  margin: 3px;
+}
+.sp-draw {
+  position: absolute;
+  inset: 0;
+  cursor: crosshair;
+  touch-action: none;
+  user-select: none;
+}
+.sp-grid {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(to right, rgba(30, 30, 30, 0.22) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(30, 30, 30, 0.22) 1px, transparent 1px);
+}
+.sp-zoom {
+  position: absolute;
+  right: 4px;
+  bottom: 0;
+  font-size: 15px;
+  color: var(--muted);
+}
+
+/* ---- Animation area ---- */
+.sp-anim {
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.sp-anim__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.sp-tabs {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.sp-tab {
+  min-height: 44px;
+  padding: 0 14px;
+  background: var(--card, #fff);
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  cursor: pointer;
+  font-size: 19px;
+  touch-action: manipulation;
+}
+.sp-tab[aria-selected="true"] {
+  background: var(--ink);
+  color: var(--paper);
+}
+.sp-tab--missing {
+  border-style: dashed;
+  color: var(--muted);
+}
+.sp-fps {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 19px;
+  white-space: nowrap;
+}
+.sp-fps input[type="range"] {
+  width: 140px;
+  height: 44px;
+  accent-color: var(--ink);
+}
+.sp-anim__hint {
+  margin: 0;
+  font-size: 16px;
+}
+.sp-frames {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.sp-frames__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 6px;
+}
+.sp-frames__buttons {
+  display: flex;
+  gap: 6px;
+}
+.sp-frame {
+  position: relative;
+  padding: 3px;
+  background: transparent;
+  border: 2px solid transparent;
+  border-radius: 6px;
+  cursor: pointer;
+  line-height: 0;
+}
+.sp-frame[aria-pressed="true"] {
+  border-color: var(--ink);
+  background: var(--note, #fff3b0);
+}
+.sp-frame .sp-tile {
+  border-width: 1px;
+}
+.sp-frame__n {
+  position: absolute;
+  left: 6px;
+  top: 4px;
+  font-size: 13px;
+  line-height: 1;
+  background: var(--paper);
+  padding: 1px 3px;
+  border-radius: 3px;
+}
+
+/* ---- Preview ---- */
+.sp-preview {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+.sp-preview__head {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.sp-preview__count {
+  margin: 0;
+}
+.sp-preview__small {
+  display: flex;
+  gap: 6px;
+  align-items: flex-end;
+  justify-content: center;
+}
+.sp-preview__ring {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+.sp-preview__ringcheck {
+  font-size: 18px;
+}
+.sp-preview__dots {
+  display: flex;
+  gap: 4px;
+}
+
+/* ---- Dialog, banner, status ---- */
+.sp-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(30, 30, 30, 0.35);
+}
+.sp-dialog {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.sp-dialog__sizes .ap-segmented {
+  align-self: flex-start;
+}
+.sp-dialog__sizes {
+  border: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.sp-dialog__buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+.sp-draft {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  background: var(--note, #fff3b0);
+}
+.sp-draft span {
+  flex: 1;
+  min-width: 200px;
+}
+.sp-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* ---- Keyboard focus ---- */
+.sp-pack:focus-visible,
+.sp-tool:focus-visible,
+.sp-frame:focus-visible,
+.sp-tab:focus-visible,
+.sp-swatch:focus-visible {
+  outline: 3px dashed var(--accent);
+  outline-offset: 2px;
+}
+
+/* ---- Narrow screens (tablet portrait): drawing area first, the page scrolls ---- */
+@media (max-width: 900px) {
+  .sp-page {
+    height: auto;
+    min-height: 100dvh;
+    overflow: visible;
+  }
+  .sp-body {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: start;
+  }
+  .sp-col--centre {
+    grid-column: 1 / -1;
+    order: -1;
+  }
+  .sp-col--right {
+    overflow: visible;
+  }
+  .sp-work {
+    flex: none;
+    height: min(560px, 100vw - 80px);
+    min-height: 320px;
+  }
+}
+@media (max-width: 600px) {
+  .sp-body {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

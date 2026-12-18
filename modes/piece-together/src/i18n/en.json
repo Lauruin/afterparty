@@ -1,0 +1,14 @@
+{
+  "title": "Piece Together",
+  "rules": "Teamwork! Everyone holds a few pieces of a slide. Put them in the right cells.",
+  "puzzleOf": "Puzzle {{n}} of {{total}}",
+  "progress": "{{placed}} of {{total}} pieces",
+  "complete": "Done! The whole room did it.",
+  "timeUp": "Time's up!",
+  "yourPieces": "Your pieces: tap one",
+  "pickCell": "Now tap its cell",
+  "allPlaced": "All your pieces are in place. Help by shouting!",
+  "bounce": "Not there, try another cell!",
+  "placedByMe": "You placed {{count}}",
+  "lookUp": "Look at the big screen!"
+}

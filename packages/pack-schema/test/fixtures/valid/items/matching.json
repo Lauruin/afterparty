@@ -1,0 +1,37 @@
+[
+  {
+    "id": "mat-001",
+    "type": "matching",
+    "conceptIds": ["c-01"],
+    "difficulty": 2,
+    "bloom": "understand",
+    "slideRefs": [3],
+    "evidence": [
+      {
+        "slide": 3,
+        "visual": "Labelled drivetrain"
+      }
+    ],
+    "explanation": "Because the slide says so.",
+    "origin": "ai",
+    "prompt": "Match part and function.",
+    "pairs": [
+      {
+        "left": "Chainring",
+        "right": "Receives pedal force"
+      },
+      {
+        "left": "Cassette",
+        "right": "Rear gear stack"
+      },
+      {
+        "left": "Derailleur",
+        "right": "Moves the chain between gears"
+      },
+      {
+        "left": "Crank",
+        "right": "Connects pedal to chainring"
+      }
+    ]
+  }
+]

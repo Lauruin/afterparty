@@ -1,0 +1,38 @@
+{
+  "name": "afterparty",
+  "private": true,
+  "type": "module",
+  "description": "AI-first multiplayer quiz party game for after presentations",
+  "packageManager": "pnpm@12.29.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "lint": "biome check .",
+    "format": "biome check --write .",
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm -r test",
+    "check": "pnpm lint && pnpm typecheck && pnpm test",
+    "ingest": "tsx packages/ingest/src/cli.ts",
+    "pack:validate": "tsx packages/pack-schema/src/cli/validate.ts",
+    "generate": "tsx packages/generator/src/cli.ts",
+    "example:build": "tsx content/examples/bike-gears/build.ts",
+    "bots": "tsx apps/bots/src/cli.ts",
+    "dev": "pnpm --parallel --filter @afterparty/server --filter @afterparty/web dev",
+    "build": "pnpm --filter @afterparty/web build",
+    "start": "pnpm --filter @afterparty/server start",
+    "bots:host": "tsx apps/bots/src/host.ts",
+    "playtest": "tsx apps/bots/src/playtest.ts"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.11",
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.6.12",
+    "@vitest/coverage-v8": "^5.1.2",
+    "pdf-lib": "^1.17.1",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  },
+  "license": "Apache-2.0"
+}

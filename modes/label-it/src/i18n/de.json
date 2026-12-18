@@ -1,0 +1,17 @@
+{
+  "title": "Beschrifte es",
+  "rules": "Die Beschriftungen auf der Folie sind verdeckt. Bring jede zurück in ihr nummeriertes Feld.",
+  "taskOf": "Folie {{n}} von {{total}}",
+  "study": "Schau genau hin …",
+  "submitted": "{{count}} von {{total}} fertig",
+  "pickChip": "1. Tippe eine Beschriftung",
+  "pickSlot": "2. Tippe ihre Nummer",
+  "submit": "Abschicken",
+  "submittedMe": "Abgeschickt! Warte auf die anderen …",
+  "lookUp": "Schau dir die Folie auf dem großen Bildschirm an!",
+  "result": "{{right}} von {{total}} richtig",
+  "points": "+{{points}} Punkte",
+  "allRight": "Perfekt!",
+  "correctPerSlot": "{{count}} richtig",
+  "close": "Schließen"
+}

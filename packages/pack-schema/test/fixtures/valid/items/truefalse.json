@@ -1,0 +1,20 @@
+[
+  {
+    "id": "tf-001",
+    "type": "truefalse",
+    "conceptIds": ["c-01"],
+    "difficulty": 2,
+    "bloom": "understand",
+    "slideRefs": [2],
+    "evidence": [
+      {
+        "slide": 2,
+        "quote": "Pedalling turns the chainring"
+      }
+    ],
+    "explanation": "Because the slide says so.",
+    "origin": "ai",
+    "statement": "Pedalling turns the chainring.",
+    "isTrue": true
+  }
+]

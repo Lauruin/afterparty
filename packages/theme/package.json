@@ -1,0 +1,35 @@
+{
+  "name": "@afterparty/theme",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./phaser": "./src/phaser/index.ts",
+    "./sound": "./src/sound.ts",
+    "./global.css": "./src/global.css",
+    "./strokes": "./src/sketch/strokes.ts",
+    "./cosmetics": "./src/stickman/cosmetics.ts",
+    "./theme-ids": "./src/themes/ids.ts",
+    "./progress": "./src/stickman/progress.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run --passWithNoTests",
+    "make-sfx": "tsx scripts/make-sfx.ts"
+  },
+  "dependencies": {
+    "@afterparty/sprites": "workspace:*",
+    "howler": "^2.2.4",
+    "perfect-freehand": "^1.2.3",
+    "phaser": "^4.3.0",
+    "react": "^19.3.1",
+    "roughjs": "^4.6.6"
+  },
+  "devDependencies": {
+    "@types/howler": "^2.2.13",
+    "@types/react": "^19.3.3",
+    "vite": "^8.4.3"
+  },
+  "license": "Apache-2.0"
+}

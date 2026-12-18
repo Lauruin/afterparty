@@ -1,0 +1,224 @@
+[
+  {
+    "id": "mis-001",
+    "type": "misconception",
+    "conceptIds": [
+      "c-01"
+    ],
+    "difficulty": 2,
+    "bloom": "understand",
+    "slideRefs": [
+      3
+    ],
+    "evidence": [
+      {
+        "slide": 3,
+        "quote": "Your legs work best at a steady pedalling speed."
+      }
+    ],
+    "explanation": "Gears let you keep a steady pedalling speed on hills, flat roads and descents, because your legs work best at that speed.",
+    "origin": "ai",
+    "prompt": "Why do bicycles have gears?",
+    "truth": "Gears let you keep a steady pedalling speed on hills, flat roads and descents, because your legs work best at that speed.",
+    "seeds": [
+      "To make the bike look more technical.",
+      "To make the bike go faster on every road.",
+      "So riders can show off with more cogs."
+    ]
+  },
+  {
+    "id": "mis-002",
+    "type": "misconception",
+    "conceptIds": [
+      "c-02",
+      "c-04"
+    ],
+    "difficulty": 2,
+    "bloom": "understand",
+    "slideRefs": [
+      5,
+      13
+    ],
+    "evidence": [
+      {
+        "slide": 5,
+        "quote": "The rear cogs together form the cassette."
+      },
+      {
+        "slide": 13,
+        "quote": "A bigger rear cog gives a lower ratio"
+      }
+    ],
+    "explanation": "A cassette is the set of rear cogs taken together; each cog is a toothed wheel that the chain runs on.",
+    "origin": "ai",
+    "prompt": "How does the cassette change the gear ratio?",
+    "truth": "Each cog of the cassette gives a different ratio with the chainring; a bigger rear cog gives a lower ratio.",
+    "seeds": [
+      "The set of chainrings at the front sets it.",
+      "It adds extra teeth to the chainring.",
+      "It makes the chain longer or shorter."
+    ]
+  },
+  {
+    "id": "mis-003",
+    "type": "misconception",
+    "conceptIds": [
+      "c-03"
+    ],
+    "difficulty": 2,
+    "bloom": "understand",
+    "slideRefs": [
+      5
+    ],
+    "evidence": [
+      {
+        "slide": 5,
+        "quote": "How fast you pedal, in crank revolutions per minute (rpm)."
+      }
+    ],
+    "explanation": "You turn the cranks 80 times per minute. Cadence counts pedal turns, not the speed of the bike.",
+    "origin": "ai",
+    "prompt": "What does a cadence of 90 rpm tell you?",
+    "truth": "You turn the cranks 90 times per minute. Cadence counts pedal turns, not the speed of the bike.",
+    "seeds": [
+      "The bike moves at 90 km/h.",
+      "The wheel is 90 cm wide.",
+      "You have 90 teeth on the cog."
+    ]
+  },
+  {
+    "id": "mis-004",
+    "type": "misconception",
+    "conceptIds": [
+      "c-04"
+    ],
+    "difficulty": 2,
+    "bloom": "understand",
+    "slideRefs": [
+      5
+    ],
+    "evidence": [
+      {
+        "slide": 5,
+        "quote": "It tells how far the wheel turns per pedal turn."
+      }
+    ],
+    "explanation": "It is chainring teeth divided by cog teeth and tells how far the wheel turns per pedal turn.",
+    "origin": "ai",
+    "prompt": "What does the gear ratio tell you?",
+    "truth": "It is chainring teeth divided by cog teeth and tells how far the wheel turns per pedal turn.",
+    "seeds": [
+      "How heavy the chain is compared to the rider.",
+      "How many gears the bike has in total.",
+      "The wheel size divided by the cadence."
+    ]
+  },
+  {
+    "id": "mis-005",
+    "type": "misconception",
+    "conceptIds": [
+      "c-05"
+    ],
+    "difficulty": 2,
+    "bloom": "understand",
+    "slideRefs": [
+      7
+    ],
+    "evidence": [
+      {
+        "slide": 7,
+        "quote": "Teeth and ramps on the cog lift the chain onto it while you keep pedalling."
+      }
+    ],
+    "explanation": "The derailleur pushes the chain against the bigger cog, and teeth and ramps on the cog lift it on while you pedal.",
+    "origin": "ai",
+    "prompt": "How does the chain get onto a bigger cog when you shift?",
+    "truth": "The derailleur pushes the chain against the bigger cog, and teeth and ramps on the cog lift it on while you pedal.",
+    "seeds": [
+      "The rider lifts it on by hand.",
+      "The chain is lifted by the front derailleur.",
+      "The shifter pulls the cog sideways under it."
+    ]
+  },
+  {
+    "id": "mis-006",
+    "type": "misconception",
+    "conceptIds": [
+      "c-06"
+    ],
+    "difficulty": 2,
+    "bloom": "understand",
+    "slideRefs": [
+      9
+    ],
+    "evidence": [
+      {
+        "slide": 9,
+        "quote": "Speed = cadence x ratio x 2.1 m x 60 / 1000"
+      }
+    ],
+    "explanation": "Speed = cadence x ratio x wheel length, so with a higher ratio each pedal turn rolls the bike further.",
+    "origin": "ai",
+    "prompt": "Why does a higher ratio give more speed at the same cadence?",
+    "truth": "Speed = cadence x ratio x wheel circumference, so with a higher ratio each pedal turn rolls the bike further.",
+    "seeds": [
+      "Pedals get lighter at a higher ratio.",
+      "The chain gets longer and rolls faster.",
+      "Bigger numbers simply look quicker."
+    ]
+  },
+  {
+    "id": "mis-007",
+    "type": "misconception",
+    "conceptIds": [
+      "c-07"
+    ],
+    "difficulty": 2,
+    "bloom": "understand",
+    "slideRefs": [
+      11
+    ],
+    "evidence": [
+      {
+        "slide": 11,
+        "quote": "Shift down to an easier gear before the hill starts."
+      }
+    ],
+    "explanation": "Shifting early lets you keep a steady cadence of about 70 to 90 rpm; you also ease off the pedals while the chain moves.",
+    "origin": "ai",
+    "prompt": "Why shift to an easier gear before a hill instead of on it?",
+    "truth": "Shifting early keeps a steady cadence of about 70 to 90 rpm instead of shifting under heavy load mid-climb.",
+    "seeds": [
+      "The chain needs time to warm up.",
+      "Gears only work on flat ground.",
+      "The hill gets shorter in a low gear."
+    ]
+  },
+  {
+    "id": "mis-008",
+    "type": "misconception",
+    "conceptIds": [
+      "c-08"
+    ],
+    "difficulty": 2,
+    "bloom": "understand",
+    "slideRefs": [
+      12
+    ],
+    "evidence": [
+      {
+        "slide": 12,
+        "quote": "The chain runs at a sideways angle, which causes extra wear."
+      }
+    ],
+    "explanation": "The sideways chain angle causes extra wear, is noisier, can rub the front derailleur and may drop the chain under load.",
+    "origin": "ai",
+    "prompt": "Why is cross-chaining a bad idea?",
+    "truth": "The sideways chain angle causes extra wear, is noisier, can rub the front derailleur and may drop the chain under load.",
+    "seeds": [
+      "It makes pedalling much harder.",
+      "It shortens the chain until it snaps.",
+      "It stops the cranks turning."
+    ]
+  }
+]

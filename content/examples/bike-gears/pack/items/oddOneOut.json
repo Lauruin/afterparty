@@ -1,0 +1,103 @@
+[
+  {
+    "id": "odd-001",
+    "type": "oddOneOut",
+    "conceptIds": [
+      "c-02",
+      "c-05"
+    ],
+    "difficulty": 2,
+    "bloom": "analyze",
+    "slideRefs": [
+      4
+    ],
+    "evidence": [
+      {
+        "slide": 4,
+        "visual": "Drivetrain diagram labelling chainring, cassette and crank; no shifter is drawn"
+      },
+      {
+        "slide": 7,
+        "quote": "You press the shifter, which changes the cable tension."
+      }
+    ],
+    "explanation": "Chainring, cassette and crank are drawn on the drivetrain diagram; the shifter is a control you press.",
+    "origin": "ai",
+    "prompt": "Which one does not belong in the drivetrain diagram?",
+    "options": [
+      "Chainring",
+      "Cassette",
+      "Crank",
+      "Shifter"
+    ],
+    "oddIndex": 3,
+    "reason": "The others are drawn on the slide-4 drivetrain; the shifter is a control."
+  },
+  {
+    "id": "odd-002",
+    "type": "oddOneOut",
+    "conceptIds": [
+      "c-08"
+    ],
+    "difficulty": 2,
+    "bloom": "analyze",
+    "slideRefs": [
+      12
+    ],
+    "evidence": [
+      {
+        "slide": 12,
+        "quote": "The chain runs at a sideways angle, which causes extra wear."
+      },
+      {
+        "slide": 12,
+        "quote": "It is noisier and can rub on the front derailleur."
+      }
+    ],
+    "explanation": "Wear, noise and a dropped chain are listed problems of cross-chaining; a lower ratio is not.",
+    "origin": "ai",
+    "prompt": "Three are problems of cross-chaining. Which one is not?",
+    "options": [
+      "Extra chain wear",
+      "More noise",
+      "Chain may drop off",
+      "Lower gear ratio"
+    ],
+    "oddIndex": 3,
+    "reason": "The others are listed problems of cross-chaining."
+  },
+  {
+    "id": "odd-003",
+    "type": "oddOneOut",
+    "conceptIds": [
+      "c-07",
+      "c-08"
+    ],
+    "difficulty": 2,
+    "bloom": "understand",
+    "slideRefs": [
+      11
+    ],
+    "evidence": [
+      {
+        "slide": 11,
+        "quote": "Shift down to an easier gear before the hill starts."
+      },
+      {
+        "slide": 11,
+        "quote": "Prefer the middle of the cassette to the extreme cogs."
+      }
+    ],
+    "explanation": "Shifting early, 70 to 90 rpm and the middle cogs are slide-11 advice; the deck never says to use the biggest chainring.",
+    "origin": "ai",
+    "prompt": "Three are hill advice from the deck. Which one is not?",
+    "options": [
+      "Shift down early",
+      "About 70 to 90 rpm",
+      "Middle of the cassette",
+      "Use the biggest chainring"
+    ],
+    "oddIndex": 3,
+    "reason": "The others are advice from slide 11; the biggest chainring is not."
+  }
+]

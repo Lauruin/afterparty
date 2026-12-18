@@ -1,0 +1,14 @@
+{
+  "title": "Puzzle-Team",
+  "rules": "Teamwork! Alle haben ein paar Teile einer Folie. Setzt sie in die richtigen Felder.",
+  "puzzleOf": "Puzzle {{n}} von {{total}}",
+  "progress": "{{placed}} von {{total}} Teilen",
+  "complete": "Geschafft! Der ganze Raum hat's gelöst.",
+  "timeUp": "Die Zeit ist um!",
+  "yourPieces": "Deine Teile: tippe eins an",
+  "pickCell": "Jetzt tippe sein Feld",
+  "allPlaced": "Alle deine Teile liegen richtig. Hilf mit Zurufen!",
+  "bounce": "Da passt es nicht, probier ein anderes Feld!",
+  "placedByMe": "Du hast {{count}} gelegt",
+  "lookUp": "Schau auf den großen Bildschirm!"
+}
